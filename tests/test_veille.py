@@ -105,22 +105,30 @@ def test_controle_de_la_reponse():
 class Reponse:
     def __init__(self, code, contenu=None):
         self.status_code, self.contenu = code, contenu
-        self.ok, self.text = code < 400, "détail de l'erreur"
+        self.ok, self.text, self.headers = code < 400, "détail de l'erreur", {}
 
     def json(self):
         return {"choices": [{"message": {"content": self.contenu}}]}
 
 
-def test_appel_mistral_reprend_apres_429(monkeypatch):
+def test_appel_llm_reprend_apres_429(monkeypatch):
     reponses = [Reponse(429), Reponse(200, json.dumps({"resume": "ok"}))]
     monkeypatch.setattr(synthese.requests, "post", lambda *a, **k: reponses.pop(0))
     monkeypatch.setattr(synthese.time, "sleep", lambda s: None)
     assert synthese.synthetiser(art(), "texte", "cle", "m")["resume"] == "ok"
 
 
-def test_erreur_mistral_donne_le_code(monkeypatch):
+def test_erreur_llm_donne_le_code(monkeypatch):
     monkeypatch.setattr(synthese.requests, "post", lambda *a, **k: Reponse(400))
     with pytest.raises(RuntimeError, match="400"):
+        synthese.synthetiser(art(), "texte", "cle", "m")
+
+
+def test_quota_du_jour_arrete_les_syntheses(monkeypatch):
+    r = Reponse(429)
+    r.headers = {"retry-after": "7200"}
+    monkeypatch.setattr(synthese.requests, "post", lambda *a, **k: r)
+    with pytest.raises(synthese.QuotaEpuise):
         synthese.synthetiser(art(), "texte", "cle", "m")
 
 
@@ -136,7 +144,7 @@ def test_page_illisible_synthese_sur_extrait(monkeypatch):
 def test_syntheses_enregistrees_et_texte_en_attente_supprime(monkeypatch, tmp_path):
     monkeypatch.setattr(principal, "ATTENTE", tmp_path)
     monkeypatch.setattr(principal.time, "sleep", lambda s: None)
-    monkeypatch.setenv("MISTRAL_API_KEY", "factice")
+    monkeypatch.setenv("GROQ_API_KEY", "factice")
     articles = []
     nouveau = {**art(), "texte": "corps"}
     assert principal.ajouter(articles, [dict(nouveau), dict(nouveau)]) == 1
@@ -154,7 +162,7 @@ def test_une_source_en_panne_ne_bloque_pas(monkeypatch, tmp_path):
     monkeypatch.setattr(principal, "ARTICLES", tmp_path / "site/data/articles.json")
     monkeypatch.setattr(principal, "ETAT", tmp_path / "data/etat.json")
     monkeypatch.setattr(principal, "ATTENTE", tmp_path / "attente")
-    monkeypatch.delenv("MISTRAL_API_KEY", raising=False)
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
     monkeypatch.setattr(sources, "SOURCES", {"A": panne, "B": lambda: [{**art(), "texte": None}]})
     principal.collecter()
     d = json.loads((tmp_path / "site/data/articles.json").read_text("utf-8"))

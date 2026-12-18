@@ -1,4 +1,4 @@
-"""Synthèse par Mistral, puis contrôle de la réponse avant publication."""
+"""Synthèse par un LLM (Groq par défaut), puis contrôle de la réponse avant publication."""
 import json
 import re
 import time
@@ -8,7 +8,6 @@ import requests
 
 from . import config
 
-URL = "https://api.mistral.ai/v1/chat/completions"
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
 
@@ -36,6 +35,10 @@ Réponds par un objet JSON :
 
 
 class CleRefusee(Exception):
+    pass
+
+
+class QuotaEpuise(Exception):
     pass
 
 
@@ -88,17 +91,21 @@ def synthetiser(article, texte, cle, modele):
     demande = (f"Source : {article['source']}\nTitre : {article['titre']}\n"
                f"Publié le : {article['date']}\n\n<texte>\n{texte}\n</texte>")
     corps = {"model": modele, "temperature": 0.1, "max_tokens": 2000,
+             **({"reasoning_effort": "low"} if "gpt-oss" in modele else {}),
              "response_format": {"type": "json_object"},
              "messages": [{"role": "system", "content": CONSIGNE}, {"role": "user", "content": demande}]}
     for essai in range(4):
-        r = requests.post(URL, json=corps, headers={"Authorization": f"Bearer {cle}"}, timeout=120)
+        r = requests.post(config.API_URL, json=corps, headers={"Authorization": f"Bearer {cle}"}, timeout=120)
         if r.status_code in (401, 403):
-            raise CleRefusee(f"Mistral refuse la clé API (code {r.status_code})")
+            raise CleRefusee(f"Le LLM refuse la clé API (code {r.status_code})")
         if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(5 * 2 ** essai)
+            attente = float(r.headers.get("retry-after") or 5 * 2 ** essai)
+            if attente > 300:  # quota du jour atteint : on reprendra à la prochaine exécution
+                raise QuotaEpuise(f"quota atteint, reprise dans {attente / 60:.0f} min")
+            time.sleep(attente)
             continue
         if not r.ok:
-            raise RuntimeError(f"Mistral a répondu {r.status_code} : {r.text[:300]}")
+            raise RuntimeError(f"Le LLM a répondu {r.status_code} : {r.text[:300]}")
         contenu = r.json()["choices"][0]["message"]["content"]
         return {**controler(json.loads(contenu), article["titre"] + "\n" + texte), "modele": modele}
-    raise RuntimeError(f"Mistral indisponible (code {r.status_code})")
+    raise RuntimeError(f"LLM indisponible (code {r.status_code})")

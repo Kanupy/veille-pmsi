@@ -51,9 +51,13 @@ USER_AGENT = "Mozilla/5.0 (compatible; veille-pmsi/1.0)"
 DELAIS = {"www.ameli.fr": 10}
 DELAI_DEFAUT = 1
 
-MODELE = "mistral-small-latest"
-CARACTERES_MAX = 40_000   # texte transmis au LLM, par article
-SYNTHESES_MAX = 60        # par exécution
+# Groq, offre gratuite : 8 000 jetons par minute et 200 000 par jour pour gpt-oss-120b.
+# Toute API compatible OpenAI convient : changez l'adresse et le modèle.
+API_URL = "https://api.groq.com/openai/v1/chat/completions"
+MODELE = "openai/gpt-oss-120b"
+CARACTERES_MAX = 12_000   # texte transmis au LLM, par article (environ 3 500 jetons)
+SYNTHESES_MAX = 12        # par exécution : reste sous le quota quotidien
+PAUSE_SYNTHESE = 50       # secondes entre deux synthèses : reste sous le quota par minute
 
 
 def est_pertinent(texte):

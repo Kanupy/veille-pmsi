@@ -39,8 +39,8 @@ jobs:
       - name: Collecter et synthétiser
         run: python -m veille collecter
         env:
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-          MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
           SITE_URL: ${{ steps.pages.outputs.base_url }}
       - name: Enregistrer les nouveautés
         run: |

@@ -61,13 +61,13 @@ def lire_texte(article):
 
 
 def completer_syntheses(articles):
-    cle = os.environ.get("MISTRAL_API_KEY")
+    cle = os.environ.get("GROQ_API_KEY")
     attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5),
                      key=lambda a: a["date"], reverse=True)
     if not cle:
-        print(f"MISTRAL_API_KEY absente : {len(attente)} article(s) sans synthèse.")
+        print(f"GROQ_API_KEY absente : {len(attente)} article(s) sans synthèse.")
         return
-    modele, de_suite = os.environ.get("MISTRAL_MODEL") or config.MODELE, 0
+    modele, de_suite = os.environ.get("LLM_MODEL") or config.MODELE, 0
     for a in attente[:config.SYNTHESES_MAX]:
         fichier = ATTENTE / f"{a['id']}.txt"
         try:
@@ -81,13 +81,16 @@ def completer_syntheses(articles):
         except synthese.CleRefusee as e:
             print(f"::error::{e}")
             return
+        except synthese.QuotaEpuise as e:
+            print(f"::notice::Synthèses suspendues ({e}).")
+            return
         except Exception as e:
             a["echecs"] = a.get("echecs", 0) + 1
             de_suite += 1
             print(f"::warning::Synthèse impossible ({type(e).__name__} : {str(e)[:300]}) : {a['url']}")
             if de_suite == 3:  # panne probable : on réessaiera à la prochaine exécution
                 return
-        time.sleep(1.5)  # l'offre gratuite limite le débit
+        time.sleep(config.PAUSE_SYNTHESE)  # l'offre gratuite limite le débit
 
 
 def collecter():

@@ -1,6 +1,6 @@
 # Veille PMSI
 
-Site de veille réglementaire sur le PMSI. GitHub Actions lit les sources chaque jour, Mistral rédige une synthèse de chaque nouveau texte et GitHub Pages publie le site.
+Site de veille réglementaire sur le PMSI. GitHub Actions lit les sources chaque jour, un LLM gratuit (Groq) rédige une synthèse de chaque nouveau texte et GitHub Pages publie le site.
 
 ## Sources
 
@@ -19,11 +19,11 @@ Le tri se règle dans `veille/config.py`. La FEHAP n'est pas suivie : son site r
 
 1. Créez un dépôt **public** sur GitHub et envoyez-y ce dossier (branche `main`).
 2. Dans **Settings > Pages**, choisissez **GitHub Actions** comme source.
-3. Créez une clé API sur [console.mistral.ai](https://console.mistral.ai) avec l'offre gratuite « Experiment ».
-4. Dans **Settings > Secrets and variables > Actions**, ajoutez le secret `MISTRAL_API_KEY`.
+3. Créez un compte gratuit sur [console.groq.com](https://console.groq.com), sans carte bancaire, puis une clé dans **API Keys**.
+4. Dans **Settings > Secrets and variables > Actions**, ajoutez le secret `GROQ_API_KEY`.
 5. Dans **Actions > Collecte et publication**, cliquez sur **Run workflow**. Si une première exécution a échoué avant l'étape 2, c'est normal.
 
-Sans clé Mistral, le site fonctionne et les articles portent la mention « Synthèse en attente ».
+Sans clé, le site fonctionne et les articles portent la mention « Synthèse en attente ».
 
 ### E-mail du lundi (facultatif)
 
@@ -41,9 +41,11 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 ## À savoir
 
 - Le dépôt et le site sont publics. Le site demande aux moteurs de recherche de ne pas l'indexer, mais toute personne qui a le lien peut le lire. N'y mettez aucune donnée interne ou patient.
-- Avec l'offre gratuite, Mistral peut réutiliser les textes envoyés. Seuls des textes déjà publics lui sont transmis.
+- Seuls des textes déjà publics sont transmis au LLM.
+- L'offre gratuite de Groq permet environ 30 synthèses par jour (200 000 jetons). Un arriéré se résorbe donc en quelques jours.
+- Les textes longs sont tronqués à 12 000 caractères avant la synthèse.
 - Les dates absentes du texte source sont supprimées des synthèses. Le reste n'est pas vérifié automatiquement : le texte source fait foi.
-- Pour changer de modèle, créez la variable de dépôt `MISTRAL_MODEL` (par défaut `mistral-small-latest`).
+- Pour changer de modèle, créez la variable de dépôt `LLM_MODEL` (par défaut `openai/gpt-oss-120b`). Pour changer de fournisseur, modifiez `API_URL` dans `veille/config.py`.
 
 ## En local
 
