@@ -49,7 +49,7 @@ function carte(a) {
   const infos = el("p", { class: "infos" });
   const morceaux = [s && el("span", { class: s.importance }, IMPACT[s.importance]),
     s && !visible(a) && "Jugé hors sujet", s?.theme, a.champs.join(", ")].filter(Boolean);
-  morceaux.forEach((m, i) => infos.append(i ? " · " : "", m));
+  infos.append(...morceaux.map((m) => typeof m === "string" ? el("span", {}, m) : m));
   const contenu = el("div", { class: "contenu" }, el("h3", {}, lien(a.url, titre(a))), morceaux.length && infos);
   if (s) {
     contenu.append(el("p", {}, s.resume), el("details", {}, el("summary", {}, "Points clés et actions"),
@@ -59,9 +59,9 @@ function carte(a) {
       ...(titre(a) !== a.titre ? [el("h4", {}, "Titre officiel"), el("p", {}, a.titre)] : [])));
   } else {
     if (a.extrait) contenu.append(el("p", {}, a.extrait));
-    contenu.append(el("p", { class: "infos" }, "Synthèse en attente"));
+    contenu.append(el("p", { class: "infos" }, el("span", { class: "attente" }, "Synthèse en attente")));
   }
-  return el("article", {}, el("p", { class: "meta" }, el("strong", {}, a.source), " ",
+  return el("article", { "data-impact": s ? s.importance : "attente" }, el("p", { class: "meta" }, el("strong", {}, a.source), " ",
     el("time", { datetime: a.date }, jour(a.date))), contenu);
 }
 
