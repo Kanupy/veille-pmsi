@@ -8,6 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Veille PMSI</title>
 <link rel="icon" href="data:,">
+<link rel="preload" href="fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" type="application/rss+xml" title="Veille PMSI" href="feed.xml">
 <script src="app.js" defer></script>
@@ -16,8 +17,9 @@
 <a class="evitement" href="#liste">Aller aux articles</a>
 <header class="entete">
   <h1>Veille PMSI</h1>
+  <p class="sous-titre">Les textes de l'ATIH, du Journal officiel, de la HAS et des fédérations hospitalières qui touchent au codage, au recueil et au financement.</p>
   <p id="maj"></p>
-  <a href="feed.xml">Flux RSS</a>
+  <a class="rss" href="feed.xml">Flux RSS</a>
 </header>
 <p id="alerte" class="alerte" hidden></p>
 
