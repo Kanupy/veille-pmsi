@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>Veille PMSI</title>
-    <link />
+    <link>https://kanupy.github.io/veille-pmsi</link>
     <language>fr</language>
     <description>Textes et actualités PMSI, avec synthèse automatique</description>
     <item>
