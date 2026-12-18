@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-18T22:22:07+00:00",
+ "maj": "2026-12-18T22:23:53+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:21:58+00:00"
+   "derniere_reussite": "2026-12-18T22:23:43+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:21:58+00:00"
+   "derniere_reussite": "2026-12-18T22:23:43+00:00"
   },
   "Ministère / BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:21:58+00:00"
+   "derniere_reussite": "2026-12-18T22:23:43+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -19,15 +19,15 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:21:58+00:00"
+   "derniere_reussite": "2026-12-18T22:23:43+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:21:58+00:00"
+   "derniere_reussite": "2026-12-18T22:23:43+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:21:58+00:00"
+   "derniere_reussite": "2026-12-18T22:23:43+00:00"
   }
  },
  "articles": [
@@ -41,7 +41,7 @@
    "id": "f7c88083531a9400",
    "ajoute_le": "2026-12-18",
    "synthese": null,
-   "echecs": 1
+   "echecs": 2
   },
   {
    "source": "HAS",
@@ -53,7 +53,7 @@
    "id": "f59513454b2ace1f",
    "ajoute_le": "2026-12-18",
    "synthese": null,
-   "echecs": 1
+   "echecs": 2
   },
   {
    "source": "ATIH",
@@ -65,7 +65,7 @@
    "id": "ea2ee6b788d21ab6",
    "ajoute_le": "2026-12-18",
    "synthese": null,
-   "echecs": 1
+   "echecs": 2
   },
   {
    "source": "HAS",
