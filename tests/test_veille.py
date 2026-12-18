@@ -105,9 +105,7 @@ def test_controle_de_la_reponse():
 class Reponse:
     def __init__(self, code, contenu=None):
         self.status_code, self.contenu = code, contenu
-
-    def raise_for_status(self):
-        assert self.status_code < 400
+        self.ok, self.text = code < 400, "détail de l'erreur"
 
     def json(self):
         return {"choices": [{"message": {"content": self.contenu}}]}
@@ -118,6 +116,21 @@ def test_appel_mistral_reprend_apres_429(monkeypatch):
     monkeypatch.setattr(synthese.requests, "post", lambda *a, **k: reponses.pop(0))
     monkeypatch.setattr(synthese.time, "sleep", lambda s: None)
     assert synthese.synthetiser(art(), "texte", "cle", "m")["resume"] == "ok"
+
+
+def test_erreur_mistral_donne_le_code(monkeypatch):
+    monkeypatch.setattr(synthese.requests, "post", lambda *a, **k: Reponse(400))
+    with pytest.raises(RuntimeError, match="400"):
+        synthese.synthetiser(art(), "texte", "cle", "m")
+
+
+def test_page_illisible_synthese_sur_extrait(monkeypatch):
+    def echec(url):
+        raise OSError("403")
+    monkeypatch.setattr(principal.sources, "texte_integral", echec)
+    assert principal.lire_texte({"url": "u", "extrait": "résumé"}) == "résumé"
+    with pytest.raises(OSError):
+        principal.lire_texte({"url": "u", "extrait": ""})
 
 
 def test_syntheses_enregistrees_et_texte_en_attente_supprime(monkeypatch, tmp_path):

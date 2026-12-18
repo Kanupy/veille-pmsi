@@ -97,7 +97,8 @@ def synthetiser(article, texte, cle, modele):
         if r.status_code == 429 or r.status_code >= 500:
             time.sleep(5 * 2 ** essai)
             continue
-        r.raise_for_status()
+        if not r.ok:
+            raise RuntimeError(f"Mistral a répondu {r.status_code} : {r.text[:300]}")
         contenu = r.json()["choices"][0]["message"]["content"]
         return {**controler(json.loads(contenu), article["titre"] + "\n" + texte), "modele": modele}
     raise RuntimeError(f"Mistral indisponible (code {r.status_code})")

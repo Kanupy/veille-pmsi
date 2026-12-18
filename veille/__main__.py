@@ -48,6 +48,18 @@ def ajouter(articles, trouves):
     return nouveaux
 
 
+def lire_texte(article):
+    """Texte intégral de la page ; à défaut, le titre et l'extrait déjà collectés."""
+    try:
+        return sources.texte_integral(article["url"])
+    except Exception as e:
+        print(f"::warning::Page illisible ({type(e).__name__} : {str(e)[:200]}), "
+              f"synthèse sur l'extrait : {article['url']}")
+        if not article.get("extrait"):
+            raise
+        return article["extrait"]
+
+
 def completer_syntheses(articles):
     cle = os.environ.get("MISTRAL_API_KEY")
     attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5),
@@ -59,7 +71,7 @@ def completer_syntheses(articles):
     for a in attente[:config.SYNTHESES_MAX]:
         fichier = ATTENTE / f"{a['id']}.txt"
         try:
-            texte = fichier.read_text("utf-8") if fichier.exists() else sources.texte_integral(a["url"])
+            texte = fichier.read_text("utf-8") if fichier.exists() else lire_texte(a)
             a["synthese"] = synthese.synthetiser(a, texte, cle, modele)
             a["champs"] = [c for c in config.CHAMPS if c in a["champs"] + a["synthese"]["champs"]]
             a.pop("echecs", None)
@@ -72,7 +84,7 @@ def completer_syntheses(articles):
         except Exception as e:
             a["echecs"] = a.get("echecs", 0) + 1
             de_suite += 1
-            print(f"::warning::Synthèse impossible ({type(e).__name__}) : {a['url']}")
+            print(f"::warning::Synthèse impossible ({type(e).__name__} : {str(e)[:300]}) : {a['url']}")
             if de_suite == 3:  # panne probable : on réessaiera à la prochaine exécution
                 return
         time.sleep(1.5)  # l'offre gratuite limite le débit
