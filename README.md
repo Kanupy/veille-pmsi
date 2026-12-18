@@ -1,0 +1,56 @@
+# Veille PMSI
+
+Site de veille réglementaire sur le PMSI. GitHub Actions lit les sources chaque jour, Mistral rédige une synthèse de chaque nouveau texte et GitHub Pages publie le site.
+
+## Sources
+
+| Source | Accès | Tri |
+|---|---|---|
+| ATIH | Actualités et rubriques « Mise en ligne du… » des guides | Tout est conservé |
+| Journal officiel | Archives quotidiennes en open data de la DILA, sans clé | Mots-clés |
+| Ministère / BO Santé | Flux RSS | Mots-clés |
+| Assurance Maladie | Actualités d'ameli.fr, espace établissement | Mots-clés |
+| HAS | Flux RSS « établissements et indicateurs » et « Bulletin officiel » | Mots-clés |
+| FHF, FHP | Actualités et flux RSS | Mots-clés |
+
+Le tri se règle dans `veille/config.py`. La FEHAP n'est pas suivie : son site refuse les robots d'IA.
+
+## Mise en service
+
+1. Créez un dépôt **public** sur GitHub et envoyez-y ce dossier (branche `main`).
+2. Dans **Settings > Pages**, choisissez **GitHub Actions** comme source.
+3. Créez une clé API sur [console.mistral.ai](https://console.mistral.ai) avec l'offre gratuite « Experiment ».
+4. Dans **Settings > Secrets and variables > Actions**, ajoutez le secret `MISTRAL_API_KEY`.
+5. Dans **Actions > Collecte et publication**, cliquez sur **Run workflow**. Si une première exécution a échoué avant l'étape 2, c'est normal.
+
+Sans clé Mistral, le site fonctionne et les articles portent la mention « Synthèse en attente ».
+
+### E-mail du lundi (facultatif)
+
+Ajoutez ces secrets, fournis par votre service d'envoi (Brevo ou Gmail avec un mot de passe d'application, par exemple) :
+
+| Secret | Contenu |
+|---|---|
+| `SMTP_HOST`, `SMTP_PORT` | Serveur et port (587 par défaut) |
+| `SMTP_USER`, `SMTP_PASSWORD` | Identifiants d'envoi |
+| `MAIL_FROM` | Adresse d'expédition |
+| `MAIL_TO` | Destinataires, séparés par des virgules |
+
+Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
+
+## À savoir
+
+- Le dépôt et le site sont publics. Le site demande aux moteurs de recherche de ne pas l'indexer, mais toute personne qui a le lien peut le lire. N'y mettez aucune donnée interne ou patient.
+- Avec l'offre gratuite, Mistral peut réutiliser les textes envoyés. Seuls des textes déjà publics lui sont transmis.
+- Les dates absentes du texte source sont supprimées des synthèses. Le reste n'est pas vérifié automatiquement : le texte source fait foi.
+- Pour changer de modèle, créez la variable de dépôt `MISTRAL_MODEL` (par défaut `mistral-small-latest`).
+
+## En local
+
+```
+pip install -r requirements.txt pytest
+python -m veille collecter
+python -m veille courriel --apercu
+python -m pytest
+python -m http.server -d site
+```

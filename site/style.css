@@ -1,0 +1,80 @@
+:root {
+  color-scheme: light dark;
+  --fond: light-dark(#ffffff, #12191b);
+  --plan: light-dark(#eef3f3, #1b2528);
+  --encre: light-dark(#172326, #e6eded);
+  --discret: light-dark(#536367, #a0b0b3);
+  --trait: light-dark(#cdd8d9, #35454a);
+  --accent: light-dark(#0a5f63, #77cfcf);
+  --fort: light-dark(#a3320b, #ffab86);
+  font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 1240px; padding: 0 clamp(16px, 4vw, 40px); background: var(--fond); color: var(--encre); }
+a { color: var(--accent); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+main:focus { outline: none; }
+h1, h2, h3, p, ol, ul { margin: 0; }
+h1 { font-size: 2rem; line-height: 1.1; letter-spacing: -.02em; }
+h2 { font-size: 1.125rem; line-height: 1.3; }
+
+.evitement { position: absolute; left: -999px; }
+.evitement:focus { left: 16px; top: 8px; padding: 8px 12px; background: var(--fond); }
+.entete { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 28px 0 20px; }
+.entete p { color: var(--discret); margin-right: auto; }
+.alerte { margin-bottom: 16px; padding: 10px 14px; background: var(--plan); color: var(--fort); border-radius: 6px; }
+
+.filtres { display: flex; flex-wrap: wrap; align-items: end; gap: 14px 16px; padding: 18px; background: var(--plan); border-radius: 8px; }
+.champ, legend { font-size: .875rem; color: var(--discret); }
+.champ { display: grid; gap: 4px; flex: 1 1 108px; min-width: 0; }
+.large { flex: 2 1 200px; }
+fieldset { border: 0; margin: 0; padding: 0; }
+legend { padding: 0 0 4px; }
+input[type=search], select, button, .choix span {
+  font: inherit; color: var(--encre); background: var(--fond); border: 1px solid var(--trait); border-radius: 6px; min-height: 42px; padding: 7px 12px;
+}
+input[type=search], select { width: 100%; }
+button { cursor: pointer; color: var(--accent); }
+button:hover, .choix label:hover span { border-color: var(--accent); }
+.choix { display: flex; flex-wrap: wrap; gap: 6px; }
+.choix label { position: relative; cursor: pointer; }
+.choix input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.choix span { display: block; }
+.choix input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--fond); }
+.choix input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+.case { flex-basis: 100%; font-size: .875rem; color: var(--discret); }
+
+.corps { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; padding: 28px 0 48px; align-items: start; }
+aside { order: 2; position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow: auto; }
+#dates { list-style: none; padding: 0; margin-top: 12px; display: grid; gap: 16px; }
+#dates time { display: block; font-weight: 600; }
+#dates .vide { color: var(--discret); }
+.bilan { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; min-height: 42px; color: var(--discret); }
+
+#articles > h2 { margin: 28px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--trait); }
+article { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 2px 24px; padding: 20px 0; border-bottom: 1px solid var(--trait); }
+.meta { font-size: .875rem; line-height: 1.5; color: var(--discret); }
+.meta strong { display: block; color: var(--encre); }
+.contenu { display: grid; gap: 8px; max-width: 70ch; overflow-wrap: anywhere; }
+h3 { font-size: 1.125rem; line-height: 1.35; font-weight: 600; }
+h3 a { color: inherit; text-decoration-color: var(--trait); }
+h3 a:hover { color: var(--accent); }
+.infos { font-size: .875rem; color: var(--discret); }
+.infos .forte { color: var(--fort); font-weight: 600; }
+.attente { color: var(--discret); }
+summary { cursor: pointer; color: var(--accent); width: fit-content; padding: 4px 0; }
+details h4 { margin: 12px 0 2px; font-size: 1rem; }
+details ul { padding-left: 20px; }
+#plus { margin-top: 24px; }
+#toutes { margin-top: 16px; }
+footer, noscript { display: block; padding: 20px 0 40px; border-top: 1px solid var(--trait); color: var(--discret); font-size: .875rem; }
+
+@media (max-width: 860px) {
+  .corps { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 24px; }
+  aside { order: 0; position: static; max-height: none; }
+  article { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .meta strong { display: inline; }
+  .champ { flex-basis: 130px; }
+  .large { flex-basis: 100%; }
+}

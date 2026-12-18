@@ -1,0 +1,883 @@
+{
+ "maj": "2026-12-18T21:59:48+00:00",
+ "sources": {
+  "ATIH": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  },
+  "Journal officiel": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  },
+  "Ministère / BO Santé": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  },
+  "Assurance Maladie": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  },
+  "HAS": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  },
+  "FHF": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  },
+  "FHP": {
+   "ok": true,
+   "derniere_reussite": "2026-12-18T21:59:48+00:00"
+  }
+ },
+ "articles": [
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0083/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
+   "url": "https://www.has-sante.fr/jcms/p_4640951/fr/avis-n2026-0083/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
+   "champs": [],
+   "id": "f7c88083531a9400",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0075/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’obturation d’un trajet de fistule anale sans destruction de sa paroi, par injection (instillation) locale dans le trajet d’un agent physique ou biologique",
+   "url": "https://www.has-sante.fr/jcms/p_4640775/fr/avis-n2026-0075/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-obturation-d-un-trajet-de-fistule-anale-sans-destruction-de-sa-paroi-par-injection-instillation-locale-dans-le-trajet-d-un-agent-physique-ou-biologique",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’obturation d’un trajet de fistule anale sans destruction de sa paroi, par injection…",
+   "champs": [],
+   "id": "f59513454b2ace1f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Indicateurs de vigilance en chirurgie - Informations",
+   "url": "https://www.atih.sante.fr/actualites/indicateurs-de-vigilance-en-chirurgie-informations",
+   "date": "2026-12-18",
+   "extrait": "",
+   "champs": [],
+   "id": "ea2ee6b788d21ab6",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0080/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la myorraphie rétro-anale des muscles élévateurs de l'anus",
+   "url": "https://www.has-sante.fr/jcms/p_4641006/fr/avis-n2026-0080/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-retro-anale-des-muscles-elevateurs-de-l-anus",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la myorraphie rétro-anale des muscles élévateurs de l'anus",
+   "champs": [],
+   "id": "e9f256b920b326ea",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0077/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, du traitement d’un sinus pilonidal périnéo-fessier par excision d’une ou plusieurs fossettes cutanées, puis curetage et sclérose du ou des kystes sous-jacents, avec ou sans procédé physique (laser ou autre)",
+   "url": "https://www.has-sante.fr/jcms/p_4640836/fr/avis-n2026-0077/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-traitement-d-un-sinus-pilonidal-perineo-fessier-par-excision-d-une-ou-plusieurs-fossettes-cutanees-puis-curetage-et-sclerose-du-ou-des-kystes-sous-jacents-avec-ou-sans-procede-physique-laser-ou-autre",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, du traitement d’un sinus pilonidal périnéo-fessier par excision d’une ou plusieurs fossettes…",
+   "champs": [],
+   "id": "e678f9b1a9d3af50",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Programme de Groupage MCO,HAD,SMR 2027",
+   "url": "https://www.atih.sante.fr/actualites/programme-de-groupage-mcohadsmr-2027",
+   "date": "2026-12-18",
+   "extrait": "",
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD"
+   ],
+   "id": "e3b4a8ede65c2632",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0092/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la chirurgie d’exérèse d’une hernie discale lombaire par endoscopie",
+   "url": "https://www.has-sante.fr/jcms/p_4641596/fr/avis-n2026-0092/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-chirurgie-d-exerese-d-une-hernie-discale-lombaire-par-endoscopie",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la chirurgie d’exérèse d’une hernie discale lombaire par endoscopie",
+   "champs": [],
+   "id": "e295ec3d45544761",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0076/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle postérieure de la musculeuse par voie anale",
+   "url": "https://www.has-sante.fr/jcms/p_4640796/fr/avis-n2026-0076/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-posterieure-de-la-musculeuse-par-voie-anale",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la résection de la muqueuse rectale avec plicature hémicirconférentielle postérieure de la…",
+   "champs": [],
+   "id": "ad7e20ae2a09776a",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0089/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’anuscopie haute résolution",
+   "url": "https://www.has-sante.fr/jcms/p_4640702/fr/avis-n2026-0089/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-anuscopie-haute-resolution",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’anuscopie haute résolution",
+   "champs": [],
+   "id": "a6b41aeef8840520",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0086/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des tumeurs kystiques pancréatiques",
+   "url": "https://www.has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des…",
+   "champs": [],
+   "id": "9d3753a2875a69cf",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0079/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’injection sous-fissuraire de l'anus",
+   "url": "https://www.has-sante.fr/jcms/p_4640990/fr/avis-n2026-0079/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-injection-sous-fissuraire-de-l-anus",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’injection sous-fissuraire de l'anus",
+   "champs": [],
+   "id": "7b613409e98a9e8b",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0078/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la thermoablation hémorroïdaire par radiofréquence ou laser",
+   "url": "https://www.has-sante.fr/jcms/p_4640863/fr/avis-n2026-0078/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-thermoablation-hemorroidaire-par-radiofrequence-ou-laser",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la thermoablation hémorroïdaire par radiofréquence ou laser",
+   "champs": [],
+   "id": "6d89cd0f90ecbc9f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0088/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, du recouvrement ou élargissement du canal anal par abaissement d’un lambeau muqueux rectal (anoplastie muqueuse)",
+   "url": "https://www.has-sante.fr/jcms/p_4640687/fr/avis-n2026-0088/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-recouvrement-ou-elargissement-du-canal-anal-par-abaissement-d-un-lambeau-muqueux-rectal-anoplastie-muqueuse",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, du recouvrement ou élargissement du canal anal par abaissement d’un lambeau muqueux rectal…",
+   "champs": [],
+   "id": "69784d7b1377f35c",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0081/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la musculeuse par voie anale, avec anoplastie muqueuse postérieure",
+   "url": "https://www.has-sante.fr/jcms/p_4641036/fr/avis-n2026-0081/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-anterieure-de-la-musculeuse-par-voie-anale-avec-anoplastie-muqueuse-posterieure",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la…",
+   "champs": [],
+   "id": "5bd37c28bec2dbed",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0074/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’interruption par résection entre deux ligatures du trajet d'une fistule anale par un abord inter-sphinctérien (LIFT)",
+   "url": "https://www.has-sante.fr/jcms/p_4640744/fr/avis-n2026-0074/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-interruption-par-resection-entre-deux-ligatures-du-trajet-d-une-fistule-anale-par-un-abord-inter-sphincterien-lift",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’interruption par résection entre deux ligatures du trajet d'une fistule anale par un abord…",
+   "champs": [],
+   "id": "583a8370a7d2971b",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Fonctions Groupages MCO,HAD,SMR 2027",
+   "url": "https://www.atih.sante.fr/actualites/fonctions-groupages-mcohadsmr-2027",
+   "date": "2026-12-18",
+   "extrait": "",
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD"
+   ],
+   "id": "4f76bbd838f95a77",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0082/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus",
+   "url": "https://www.has-sante.fr/jcms/p_4641024/fr/avis-n2026-0082/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-pre-anale-et-retro-anale-des-muscles-elevateurs-de-l-anus",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus",
+   "champs": [],
+   "id": "3a97e0a4acc64e0f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Synthèse activité Urgences 2025",
+   "url": "https://www.atih.sante.fr/actualites/synthese-activite-urgences-2025",
+   "date": "2026-12-17",
+   "extrait": "",
+   "champs": [],
+   "id": "b6df58d359bd1a54",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 15 décembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273284",
+   "date": "2026-12-17",
+   "extrait": "",
+   "champs": [],
+   "id": "686c72cdd41cdbbc",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Guide méthodologique HAD 2027 : Fichier GHPC",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-17-12-26-fichier-ghpc",
+   "date": "2026-12-17",
+   "extrait": "En complément de la version provisoire guide méthodologique, le fichier de la classification GHPC au format Excel est également mis en ligne.",
+   "champs": [
+    "HAD"
+   ],
+   "id": "2cff43a1bd6fdb1f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Regroupement GHM en 2027 : mise en ligne",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/regroupement-ghm-en-2027#section-mise-en-ligne-du-17-12-2026",
+   "date": "2026-12-17",
+   "extrait": "Dans le cadre des regroupements de racines, des modifications ont été réalisées pour les données 2027 en lien avec la refonte de la CMD06K, et les réformes de radiothérapie et dialyse.",
+   "champs": [
+    "MCO"
+   ],
+   "id": "10286f7052471c2f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 14 décembre 2026 modifiant l'arrêté du 2 mars 2005 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260469",
+   "date": "2026-12-16",
+   "extrait": "",
+   "champs": [],
+   "id": "e13bebfa72947ab5",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Fonctions Groupages MCO,HAD,SMR 2026",
+   "url": "https://www.atih.sante.fr/actualites/fonctions-groupages-mcohadsmr-2026",
+   "date": "2026-12-15",
+   "extrait": "",
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD"
+   ],
+   "id": "f4f704e8790c415b",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Ministère / BO Santé",
+   "titre": "Note d’information n° DGS/PP2/2026/179 du 11 décembre 2026 relative à l’enquête achat et consommation des médicaments à l’hôpital menée par l’Agence technique de l’information sur l’hospitalisation (ATIH)",
+   "url": "https://bulletins-officiels.social.gouv.fr/note-dinformation-ndeg-dgspp22026179-du-11-decembre-2026-relative-lenquete-achat-et-consommation-des-medicaments-lhopital-menee-par-lagence-technique-de-linformation-sur-lhospitalisation-atih",
+   "date": "2026-12-15",
+   "extrait": "",
+   "champs": [],
+   "id": "da8804ee4ff47b95",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Guide Méthodologique Psychiatrie 2027 : Version provisoire",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-psychiatrie-2027#section-mise-en-ligne-du-15-12-26-version-provisoire-nbsp",
+   "date": "2026-12-15",
+   "extrait": "Le document ci-joint est la version provisoire du Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie applicable au 1er janvier 2027. Pour faciliter la lecture, les modifications intervenues par rapport à la version de 2026 sont signalées par un surlignage jaune.",
+   "champs": [
+    "Psychiatrie"
+   ],
+   "id": "991df5fe83668d67",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Programme de Groupage MCO,HAD,SMR 2026",
+   "url": "https://www.atih.sante.fr/actualites/programme-de-groupage-mcohadsmr-2026",
+   "date": "2026-12-15",
+   "extrait": "",
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD"
+   ],
+   "id": "693cef3b9fdce017",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Campagne PMSI 2027 : mise en ligne des publications",
+   "url": "https://www.atih.sante.fr/actualites/campagne-pmsi-2027-mise-en-ligne-des-publications",
+   "date": "2026-12-15",
+   "extrait": "",
+   "champs": [],
+   "id": "46231e61710d5172",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0073/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, des actes d’amplification des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes",
+   "url": "https://www.has-sante.fr/jcms/p_4633235/fr/avis-n2026-0073/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-des-actes-d-amplification-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes",
+   "date": "2026-12-11",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, des actes d’amplification des acides nucléiques (TAAN) dans la prise en charge médicale des…",
+   "champs": [],
+   "id": "e33f94be9cef50cd",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0072/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la fluorocholine couplée à une tomodensitométrie (TDM) sans injection de produit de contraste iodé",
+   "url": "https://www.has-sante.fr/jcms/p_4633219/fr/avis-n2026-0072/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-tomographie-par-emission-de-positons-tep-des-glandes-parathyroides-a-la-fluorocholine-couplee-a-une-tomodensitometrie-tdm-sans-injection-de-produit-de-contraste-iode",
+   "date": "2026-12-11",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la…",
+   "champs": [],
+   "id": "b18194b91f35c010",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Réformes dialyse et radiothérapie 2027",
+   "url": "https://www.atih.sante.fr/actualites/reformes-dialyse-et-radiotherapie-2027",
+   "date": "2026-12-11",
+   "extrait": "",
+   "champs": [],
+   "id": "af3b80e14fd8ef25",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Décision n°2026.0240/DC/MD du 10 décembre 2026 du collège de la Haute Autorité de santé approuvant le projet de convention de coopération 2027 entre la Haute Autorité de santé et l’Agence technique de l’information sur l’hospitalisation",
+   "url": "https://www.has-sante.fr/jcms/p_4633250/fr/decision-n2026-0240/dc/md-du-10-decembre-2026-du-college-de-la-haute-autorite-de-sante-approuvant-le-projet-de-convention-de-cooperation-2027-entre-la-haute-autorite-de-sante-et-l-agence-technique-de-l-information-sur-l-hospitalisation",
+   "date": "2026-12-11",
+   "extrait": "",
+   "champs": [],
+   "id": "984efb1ced7c00ce",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0071/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez les apparentés lors du diagnostic de maladies rares",
+   "url": "https://www.has-sante.fr/jcms/p_4633202/fr/avis-n2026-0071/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-sequencage-par-methode-de-sanger-en-genetique-constitutionnelle-post-natale-chez-les-apparentes-lors-du-diagnostic-de-maladies-rares",
+   "date": "2026-12-11",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez…",
+   "champs": [],
+   "id": "0f2f3ed0ba160705",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Guide méthodologique HAD 2027 : Version Provisoire",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-10-12-26-version-provisoire-nbsp",
+   "date": "2026-12-10",
+   "extrait": "Le document ci-joint est la version provisoire du Guide méthodologique de production des recueils d'information standardisés de l'hospitalisation à domicile applicable le 1er janvier 2027. Il est l’annexe de l’arrêté du 23 décembre 2016 modifié relatif au recueil et au traitement des données…",
+   "champs": [
+    "HAD"
+   ],
+   "id": "f41b9bc09f469480",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Guide méthodologique MCO 2027 : Version provisoire",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-mco-2027#section-mise-en-ligne-du-10-12-26-nbsp-version-provisoire-nbsp",
+   "date": "2026-12-10",
+   "extrait": "Le document ci-joint est la version provisoire du Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en médecine, chirurgie, obstétrique et odontologie applicable le 1er janvier 2027. Il est l’annexe de l’arrêté du 23 décembre 2016 modifié…",
+   "champs": [
+    "MCO"
+   ],
+   "id": "d69813d3103010c3",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "CSAR 2027 : mise en ligne",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/csar-2027#section-mise-en-ligne-du-10-12-26-nbsp",
+   "date": "2026-12-10",
+   "extrait": "La version 2027 du catalogue CSAR présente un certain nombre d’ajustements mineurs par rapport à la version 2026 : modification de la liste des intervenants attendus pour 7 actes Ce catalogue est divisé en deux principales parties : Le guide de codage CSAR Le fichier associé Aucune nouveauté n’est…",
+   "champs": [
+    "SMR"
+   ],
+   "id": "43a2eb029a60d9b1",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Ministère / BO Santé",
+   "titre": "Les indicateurs de vigilance en chirurgie : de nouveaux outils au service de la qualité et de la sécurité des soins",
+   "url": "https://sante.gouv.fr/les-indicateurs-de-vigilance-en-chirurgie-de-nouveaux-outils-au-service-de-la-qualite-et-de-la-securite-des-soins",
+   "date": "2026-12-09",
+   "extrait": "",
+   "champs": [],
+   "id": "a9d3a7f445e937b0",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Guide Méthodologique SMR 2027 : Version provisoire",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-smr-2027#section-mise-en-ligne-09-12-26-version-provisoire-nbsp",
+   "date": "2026-12-09",
+   "extrait": "Le document ci-joint est la version provisoire du Guide méthodologique de production des informations relatives à l’activité médicale à sa facturation en soins médicaux et de réadaptation applicable à partir du 1er janvier 2027. Pour faciliter la lecture, les modifications intervenues par rapport…",
+   "champs": [
+    "SMR"
+   ],
+   "id": "50c2a15d19a43d9b",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "CCAM Descriptive au format NX V8500",
+   "url": "https://www.atih.sante.fr/actualites/ccam-descriptive-au-format-nx-v8500",
+   "date": "2026-12-09",
+   "extrait": "",
+   "champs": [],
+   "id": "0dc9dd11e8c5d05b",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202037",
+   "date": "2026-12-08",
+   "extrait": "",
+   "champs": [],
+   "id": "fe6787bc74eb9a84",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 3 décembre 2026 modifiant l'arrêté du 28 octobre 2025 fixant les montants de reversement et l'imputation de ce reversement sur le concours mentionné au a du 3° de l'article L. 223-8 du code de la sécurité sociale, prévus à l'article 79 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201981",
+   "date": "2026-12-08",
+   "extrait": "",
+   "champs": [],
+   "id": "e51adb446b12becc",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202051",
+   "date": "2026-12-08",
+   "extrait": "",
+   "champs": [],
+   "id": "cdd5e6b706f41e32",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Référentiels de coûts ENC MCO 2024 - Publication",
+   "url": "https://www.atih.sante.fr/actualites/referentiels-de-couts-enc-mco-2024-publication",
+   "date": "2026-12-08",
+   "extrait": "",
+   "champs": [
+    "MCO"
+   ],
+   "id": "949c12004291c763",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0069/AC/SEAP du 3 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs, et anti-infectieux",
+   "url": "https://www.has-sante.fr/jcms/p_4630234/fr/avis-n2026-0069/ac/seap-du-3-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-du-sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-des-immunomodulateurs-immunosuppresseurs-et-anti-infectieux",
+   "date": "2026-12-08",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des…",
+   "champs": [],
+   "id": "549aa88342835746",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202020",
+   "date": "2026-12-08",
+   "extrait": "",
+   "champs": [],
+   "id": "4f06effcc935d6ac",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202002",
+   "date": "2026-12-08",
+   "extrait": "",
+   "champs": [],
+   "id": "3bab5f680a21d40f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/medicament-en-aap-aac-et-cpc-ex-atu-et-post-atu#section-mise-en-ligne-du-08-12-26-mise-a-jour-des-referentiels-aap-aac-medatu",
+   "date": "2026-12-08",
+   "extrait": "Vous pouvez télécharger les référentiels mis à jour pour le M11 : au format csv au format xlsx",
+   "champs": [],
+   "id": "087b7f3689cd882d",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Transmission DRUIDES M11 2026",
+   "url": "https://www.atih.sante.fr/node/6/transmission-druides-m11-2026",
+   "date": "2026-12-07",
+   "extrait": "",
+   "champs": [],
+   "id": "f90241c5add95c51",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 4 décembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194716",
+   "date": "2026-12-05",
+   "extrait": "",
+   "champs": [],
+   "id": "09eb784bc8f4cd0b",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHP",
+   "titre": "Édito de Lamine Gharbi (Président de la FHP) – PLFSS, l’enjeu de la copie finale",
+   "url": "https://fhp.fr/edito-de-lamine-gharbi-president-de-la-fhp-plfss-lenjeu-de-la-copie-finale/",
+   "date": "2026-12-04",
+   "extrait": "Des incertitudes demeurent sur les voies d'adoption du PLFSS 2027. Pour les acteurs de santé, il est essentiel qu'un texte soit voté, et que le flou artistique actuel laisse place à un cap stratégique. L’enjeu du contenu de la copie finale est donc majeur et impose un esprit de responsabilité.…",
+   "champs": [],
+   "id": "a2f39ba9aa09cd00",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 1er décembre 2026 modifiant l'arrêté du 8 juin 2026 fixant pour l'année 2026 le montant des crédits attribués aux agences régionales de santé au titre du fonds d'intervention régional et le montant des transferts prévus à l'article L. 174-1-2 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181990",
+   "date": "2026-12-04",
+   "extrait": "",
+   "champs": [],
+   "id": "478e699ec605c218",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 2 décembre 2026 fixant pour l'année 2026 le montant des dotations régionales mentionnées aux 1°, 3°, 5°, 6° et 8° de l'article R. 162-31-1 du code de la sécurité sociale, aux articles L. 162-22-8-2, R. 162-32-2, R. 162-33-17 et R. 162-34-4 du code de la sécurité sociale, ainsi que le montant des transferts prévus à l'article L. 174-1-2 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182010",
+   "date": "2026-12-04",
+   "extrait": "",
+   "champs": [],
+   "id": "196a17a85bd03707",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 2 décembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177591",
+   "date": "2026-12-03",
+   "extrait": "",
+   "champs": [],
+   "id": "c2e45aa4c501c769",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 1er décembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177550",
+   "date": "2026-12-03",
+   "extrait": "",
+   "champs": [],
+   "id": "39ffdbf50237d7ba",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "RTC 2026 - Préparer sa campagne",
+   "url": "https://www.atih.sante.fr/actualites/rtc-2026-preparer-sa-campagne",
+   "date": "2026-12-03",
+   "extrait": "",
+   "champs": [],
+   "id": "368696ac5aafb722",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 1er décembre 2026 modifiant l'arrêté du 23 octobre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175353",
+   "date": "2026-12-02",
+   "extrait": "",
+   "champs": [],
+   "id": "635916a58494dd06",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 24 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168408",
+   "date": "2026-12-01",
+   "extrait": "",
+   "champs": [],
+   "id": "ca7970d23871d47d",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décision du 3 novembre 2026 de l'Union nationale des caisses d'assurance maladie relative à la liste des actes et prestations pris en charge par l'assurance maladie",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168477",
+   "date": "2026-12-01",
+   "extrait": "",
+   "champs": [],
+   "id": "81e79ca7a8b11584",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 23 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168394",
+   "date": "2026-12-01",
+   "extrait": "",
+   "champs": [],
+   "id": "51224d24974755d5",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 26 novembre 2026 modifiant l'arrêté du 2 juin 2026 fixant pour l'année 2026 le montant des dotations des régimes obligatoires de base d'assurance maladie au fonds d'intervention régional des agences régionales de santé",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160246",
+   "date": "2026-11-29",
+   "extrait": "",
+   "champs": [],
+   "id": "8f94dd3223e65908",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 25 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150643",
+   "date": "2026-11-27",
+   "extrait": "",
+   "champs": [],
+   "id": "6ac75d9fe767418f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHF",
+   "titre": "PLFSS 2027 / Autonomie : les établissements et services médico-sociaux oubliés, les départements crédités de 400 M€ supplémentaires",
+   "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027/autonomie-les-etablissements-et-services-medico-sociaux-oublies-les-departements-credites",
+   "date": "2026-11-26",
+   "extrait": "Suite à l’échec de la CMP sur le PLFSS 2027, les fédérations alertent sur l’insuffisance persistante...",
+   "champs": [],
+   "id": "f220901557facbc1",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 25 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055144444",
+   "date": "2026-11-26",
+   "extrait": "",
+   "champs": [],
+   "id": "235543e53d4b4350",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHP",
+   "titre": "Le domicile au cœur des parcours de santé",
+   "url": "https://fhp.fr/le-domicile-au-coeur-des-parcours-de-sante/",
+   "date": "2026-11-25",
+   "extrait": "2026 marque une étape importante dans l’histoire des différents services intervenant à domicile dans les Hauts de France que sont le GCS HADOS (groupement de coopération sanitaire-hospitalisation à domicile de l'Ouest Somme), le pôle domicile du CHIMR (Centre Hospitalier Intercommunal Montdidier…",
+   "champs": [
+    "HAD"
+   ],
+   "id": "3c6294de67d3e6bc",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 23 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137425",
+   "date": "2026-11-25",
+   "extrait": "",
+   "champs": [],
+   "id": "320851f00e86054f",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 19 novembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129708",
+   "date": "2026-11-24",
+   "extrait": "",
+   "champs": [],
+   "id": "04104a51c6d446cb",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 18 novembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055111793",
+   "date": "2026-11-20",
+   "extrait": "",
+   "champs": [],
+   "id": "f207eec119b6e15c",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHF",
+   "titre": "PLFSS 2027 : une nouvelle ponction de 100 millions d’euros qui fragilise des établissements de santé déjà sous forte tension financière",
+   "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-nouvelle-ponction-de-100-millions-deuros-qui-fragilise-des-etablissements-de-sante",
+   "date": "2026-11-19",
+   "extrait": "Les fédérations représentant l’ensemble des établissements de santé publics, privés à but non...",
+   "champs": [],
+   "id": "a6a82c7a08dd78f9",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0064/AC/SEAP du 12 novembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales",
+   "url": "https://www.has-sante.fr/jcms/p_4611911/fr/avis-n2026-0064/ac/seap-du-12-novembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-relatif-au-dosage-serique-des-chaines-legeres-libres-kappa-et-lambda-dans-les-gammapathies-monoclonales",
+   "date": "2026-11-18",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les…",
+   "champs": [],
+   "id": "c0b489a3f96faa36",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/medicament-en-aap-aac-et-cpc-ex-atu-et-post-atu#section-mise-en-ligne-du-04-11-26-mise-a-jour-des-referentiels-aap-aac-medatu",
+   "date": "2026-11-04",
+   "extrait": "Vous pouvez télécharger les référentiels mis à jour pour le M10 : au format csv au format xlsx",
+   "champs": [],
+   "id": "9f1866e4d4173648",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHF",
+   "titre": "Efficience hospitalière : dans le prolongement des rapports IGAS et IGF, la FHF et les Conférences hospitalières appellent à des réformes structurelles et un ONDAM 2027 qui n’aggrave pas la situation",
+   "url": "https://www.fhf.fr/actualites/communiques-de-presse/efficience-hospitaliere-dans-le-prolongement-des-rapports-igas-et-igf-la-fhf-et-les-conferences",
+   "date": "2026-10-27",
+   "extrait": "Alors que le Gouvernement a annoncé la préparation de nouvelles mesures d’efficience hospitalière...",
+   "champs": [],
+   "id": "f8212bea7841c9a1",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHF",
+   "titre": "Campagne budgétaire 2026 du secteur médico-social : des orientations qui ne suffiront pas à sécuriser l’avenir des ESMS publics",
+   "url": "https://www.fhf.fr/actualites/communiques-de-presse/campagne-budgetaire-2026-du-secteur-medico-social-des-orientations-qui-ne-suffiront-pas-securiser",
+   "date": "2026-10-27",
+   "extrait": "La Fédération Hospitalière de France (FHF) prend acte des grandes lignes de la campagne budgétaire...",
+   "champs": [],
+   "id": "eb7c0c29e407a733",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHF",
+   "titre": "PLFSS 2027 – Autonomie : des moyens insuffisants, une réforme essentielle repoussée",
+   "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-autonomie-des-moyens-insuffisants-une-reforme-essentielle-repoussee",
+   "date": "2026-10-27",
+   "extrait": "Alors que les besoins des personnes âgées et des personnes en situation de handicap progressent, les...",
+   "champs": [],
+   "id": "c1b85a8cfff5375d",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "FHF",
+   "titre": "PLFSS 2027 : en l’état, il manque 1,3 milliard d’euros aux établissements de santé pour couvrir les besoins croissants de soins des Français, faire face à la hausse des charges et répondre aux enjeux d’accès aux soins.",
+   "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-en-letat-il-manque-13-milliard-deuros-aux-etablissements-de-sante-pour-couvrir-les",
+   "date": "2026-10-27",
+   "extrait": "Les fédérations représentant l’ensemble des établissements de santé publics, privés à but non...",
+   "champs": [],
+   "id": "7932daadba43eb54",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0062/AC/SEAP du 22 octobre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, d’une consultation infirmière pour les patients diabétiques de type 2 nouvellement insulino-traités",
+   "url": "https://www.has-sante.fr/jcms/p_4586683/fr/avis-n2026-0062/ac/seap-du-22-octobre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-d-une-consultation-infirmiere-pour-les-patients-diabetiques-de-type-2-nouvellement-insulino-traites",
+   "date": "2026-10-27",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, d’une consultation infirmière pour les patients diabétiques de type 2 nouvellement…",
+   "champs": [],
+   "id": "319c9066c84d8f9e",
+   "ajoute_le": "2026-12-18",
+   "synthese": null
+  }
+ ]
+}

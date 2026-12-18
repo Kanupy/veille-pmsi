@@ -1,0 +1,57 @@
+name: Collecte et publication
+
+on:
+  schedule:
+    - cron: "17 5 * * *"    # chaque matin (heures UTC)
+    - cron: "17 12 * * 1-5" # et le midi en semaine
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "veille/**", "requirements.txt", ".github/workflows/veille.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Collecter et synthétiser
+        run: python -m veille collecter
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          MISTRAL_MODEL: ${{ vars.MISTRAL_MODEL }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Enregistrer les nouveautés
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data site/feed.xml
+          git diff --cached --quiet || git commit -m "Mise à jour de la veille"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: publication
+        uses: actions/deploy-pages@v5

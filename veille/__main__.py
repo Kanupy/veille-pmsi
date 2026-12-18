@@ -1,0 +1,122 @@
+"""Utilisation : python -m veille collecter | courriel [--apercu]"""
+import hashlib
+import json
+import os
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+from . import config, sorties, sources, synthese
+
+RACINE = Path(__file__).resolve().parent.parent
+ARTICLES = RACINE / "site/data/articles.json"
+ETAT = RACINE / "data/etat.json"
+ATTENTE = RACINE / "data/attente"
+
+
+def lire(chemin, defaut):
+    return json.loads(chemin.read_text("utf-8")) if chemin.exists() else defaut
+
+
+def ecrire(chemin, donnees):
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    temporaire = chemin.with_suffix(".tmp")
+    temporaire.write_text(json.dumps(donnees, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    temporaire.replace(chemin)
+
+
+def maintenant():
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def ajouter(articles, trouves):
+    connus, nouveaux = {a["id"] for a in articles}, 0
+    for a in trouves:
+        a["id"] = hashlib.sha256(a["url"].encode()).hexdigest()[:16]
+        texte = a.pop("texte")
+        if a["id"] in connus:
+            continue
+        connus.add(a["id"])
+        a.update(ajoute_le=maintenant()[:10], synthese=None)
+        if texte:  # rubrique ATIH ou texte du JO : gardé jusqu'à la synthèse
+            ATTENTE.mkdir(parents=True, exist_ok=True)
+            (ATTENTE / f"{a['id']}.txt").write_text(texte[:config.CARACTERES_MAX], "utf-8")
+        articles.append(a)
+        nouveaux += 1
+    return nouveaux
+
+
+def completer_syntheses(articles):
+    cle = os.environ.get("MISTRAL_API_KEY")
+    attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5),
+                     key=lambda a: a["date"], reverse=True)
+    if not cle:
+        print(f"MISTRAL_API_KEY absente : {len(attente)} article(s) sans synthèse.")
+        return
+    modele, de_suite = os.environ.get("MISTRAL_MODEL") or config.MODELE, 0
+    for a in attente[:config.SYNTHESES_MAX]:
+        fichier = ATTENTE / f"{a['id']}.txt"
+        try:
+            texte = fichier.read_text("utf-8") if fichier.exists() else sources.texte_integral(a["url"])
+            a["synthese"] = synthese.synthetiser(a, texte, cle, modele)
+            a["champs"] = [c for c in config.CHAMPS if c in a["champs"] + a["synthese"]["champs"]]
+            a.pop("echecs", None)
+            fichier.unlink(missing_ok=True)
+            de_suite = 0
+            print(f"  Synthèse : {a['titre'][:80]}")
+        except synthese.CleRefusee as e:
+            print(f"::error::{e}")
+            return
+        except Exception as e:
+            a["echecs"] = a.get("echecs", 0) + 1
+            de_suite += 1
+            print(f"::warning::Synthèse impossible ({type(e).__name__}) : {a['url']}")
+            if de_suite == 3:  # panne probable : on réessaiera à la prochaine exécution
+                return
+        time.sleep(1.5)  # l'offre gratuite limite le débit
+
+
+def collecter():
+    base, etat = lire(ARTICLES, {"articles": []}), lire(ETAT, {})
+    articles, suivi = base["articles"], base.get("sources", {})
+    # Chaque source a son propre site : les lire en parallèle ne surcharge personne.
+    with ThreadPoolExecutor(len(sources.SOURCES)) as pool:
+        lectures = {nom: pool.submit(f, etat) if f is sources.journal_officiel else pool.submit(f)
+                    for nom, f in sources.SOURCES.items()}
+    for nom, lecture in lectures.items():
+        try:
+            trouves = lecture.result()
+            print(f"{nom} : {len(trouves)} retenu(s), {ajouter(articles, trouves)} nouveau(x)")
+            suivi[nom] = {"ok": True, "derniere_reussite": maintenant()}
+        except Exception as e:  # une source en panne ne bloque pas les autres
+            print(f"::warning::{nom} : {type(e).__name__} {e}")
+            suivi[nom] = {**suivi.get(nom, {}), "ok": False}
+    completer_syntheses(articles)
+    articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
+    ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "articles": articles})
+    ecrire(ETAT, etat)
+    (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(articles, os.environ.get("SITE_URL", "")))
+    if not any(s["ok"] for s in suivi.values()):
+        sys.exit("Toutes les sources ont échoué.")
+
+
+def courriel(apercu):
+    message = sorties.composer(lire(ARTICLES, {"articles": []})["articles"], os.environ.get("SITE_URL", ""))
+    if not message:
+        print("Rien de nouveau cette semaine : aucun e-mail.")
+    elif apercu:
+        (RACINE / "apercu-courriel.html").write_text('<meta charset="utf-8">' + message[2], "utf-8")
+        print("Aperçu écrit dans apercu-courriel.html : " + message[0])
+    else:
+        sorties.envoyer(*message)
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["collecter"]:
+        collecter()
+    elif sys.argv[1:] in (["courriel"], ["courriel", "--apercu"]):
+        courriel("--apercu" in sys.argv)
+    else:
+        sys.exit(__doc__)

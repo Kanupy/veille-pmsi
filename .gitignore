@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.taste-skill/
+apercu-courriel.html
+.env

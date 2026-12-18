@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Veille PMSI</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Veille PMSI" href="feed.xml">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#liste">Aller aux articles</a>
+<header class="entete">
+  <h1>Veille PMSI</h1>
+  <p id="maj"></p>
+  <a href="feed.xml">Flux RSS</a>
+</header>
+<p id="alerte" class="alerte" hidden></p>
+
+<form id="filtres" class="filtres" role="search" aria-label="Filtrer les articles">
+  <label class="champ large">Rechercher
+    <input type="search" name="q" placeholder="Mot, acte, référence de texte" autocomplete="off">
+  </label>
+  <fieldset>
+    <legend>Champ</legend>
+    <div class="choix" id="champs"></div>
+  </fieldset>
+  <label class="champ">Source <select name="source"><option value="">Toutes</option></select></label>
+  <label class="champ">Thème <select name="theme"><option value="">Tous</option></select></label>
+  <label class="champ">Impact
+    <select name="impact">
+      <option value="">Tous</option><option value="forte">Fort</option>
+      <option value="moyenne">Moyen</option><option value="faible">Faible</option>
+    </select>
+  </label>
+  <label class="champ">Période
+    <select name="periode">
+      <option value="">Toute</option><option value="7">7 derniers jours</option>
+      <option value="30">30 derniers jours</option><option value="90">90 derniers jours</option>
+    </select>
+  </label>
+  <label class="case"><input type="checkbox" name="ecartes" value="1"> Afficher les textes jugés hors sujet</label>
+</form>
+
+<div class="corps">
+  <aside aria-labelledby="t-dates">
+    <h2 id="t-dates">Prochaines échéances</h2>
+    <ol id="dates"></ol>
+    <button type="button" id="toutes" hidden>Toutes les échéances</button>
+  </aside>
+  <main id="liste" tabindex="-1">
+    <div class="bilan"><p id="bilan" role="status">Chargement des articles.</p>
+      <button type="button" id="effacer" hidden>Effacer les filtres</button></div>
+    <div id="articles"></div>
+    <button type="button" id="plus" hidden>Afficher la suite</button>
+  </main>
+</div>
+<footer>Les synthèses sont produites automatiquement et peuvent contenir des erreurs. Seul le texte source fait foi.</footer>
+<noscript>Ce site a besoin de JavaScript. Les articles restent disponibles dans le <a href="feed.xml">flux RSS</a>.</noscript>
+</body>
+</html>
