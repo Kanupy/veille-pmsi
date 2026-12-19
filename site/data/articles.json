@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-19T05:44:01+00:00",
+ "maj": "2026-12-19T07:25:58+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T05:44:01+00:00"
+   "derniere_reussite": "2026-12-19T06:53:51+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T05:44:01+00:00"
+   "derniere_reussite": "2026-12-19T06:53:51+00:00"
   },
   "Ministère / BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T05:44:01+00:00"
+   "derniere_reussite": "2026-12-19T06:53:51+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -19,15 +19,15 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T05:44:01+00:00"
+   "derniere_reussite": "2026-12-19T06:53:51+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T05:44:01+00:00"
+   "derniere_reussite": "2026-12-19T06:53:51+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T05:44:01+00:00"
+   "derniere_reussite": "2026-12-19T06:53:51+00:00"
   }
  },
  "articles": [
@@ -37,10 +37,37 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296380",
    "date": "2026-12-19",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "5d8739cfd9c62c7a",
    "ajoute_le": "2026-12-19",
-   "synthese": null
+   "synthese": {
+    "pertinent": false,
+    "titre_court": "Arrêté modifiant le nom d'un médecin cardiologue autorisé",
+    "resume": "Un arrêté du 15 décembre 2026 modifie la liste des médecins autorisés à exercer en France dans la spécialité médecine cardiovasculaire. La seule modification concernée est l'ajout du patronyme complet 'M'Badia Fetoutou' pour le docteur Simwetaire.",
+    "points_cles": [
+     "Modification de l'arrêté du 27 octobre 2026",
+     "Spécialité concernée : médecine cardiovasculaire",
+     "Ajout du patronyme complet M'Badia Fetoutou",
+     "Date d'échéance : non applicable",
+     "Publication au Journal officiel prévue"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Autre",
+    "importance": "faible",
+    "justification": "Il s'agit d'une information administrative sur un professionnel de santé, sans impact direct sur le codage, la facturation ou les indicateurs hospitaliers.",
+    "dates": [],
+    "actions": [
+     "Vérifier l'orthographe complète du nom dans les dossiers",
+     "Mettre à jour les registres des médecins autorisés",
+     "Publier l'arrêté au Journal officiel",
+     "Informer les établissements de la modification"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -48,10 +75,43 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060",
    "date": "2026-12-19",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD",
+    "Psychiatrie"
+   ],
    "id": "597dd402237bcca1",
    "ajoute_le": "2026-12-19",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Décret 2026-1210 actualise le financement et la transmission des données",
+    "resume": "Ce décret modifie les textes réglementaires pour aligner le financement des établissements de santé sur la loi de financement 2026. Il renforce la transmission et la valorisation des données d'activité vers les ARS avec possibilité de contrôle et régularisations financières. Des ajustements rédactionnels sont apportés aux groupements de coopération sanitaire et la pénalité liée aux indicateurs de qualité est supprimée.",
+    "points_cles": [
+     "Actualisation des références législatives liées au financement 2026",
+     "Renforcement du contrôle sur les données d'activité transmises aux ARS",
+     "Possibilité de régularisations financières en cas d'anomalies",
+     "Suppression de la pénalité financière pour les indicateurs de qualité",
+     "Précision des modalités de fixation des dotations populationnelles"
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD",
+     "Psychiatrie"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Le texte impacte directement les recettes via la dotation populationnelle et supprime une pénalité financière majeure.",
+    "dates": [],
+    "actions": [
+     "Vérifier l'alignement des références législatives dans les logiciels de gestion",
+     "Préparer la transmission et la valorisation des données d'activité aux ARS",
+     "Mettre à jour les procédures de contrôle sur les données transmises",
+     "Supprimer toute mention de pénalité financière liée aux indicateurs de qualité"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -59,11 +119,45 @@
    "url": "https://www.has-sante.fr/jcms/p_4640951/fr/avis-n2026-0083/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "f7c88083531a9400",
    "ajoute_le": "2026-12-18",
-   "synthese": null,
-   "echecs": 2
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "HAS valide l'inscription d'un examen proctologique sous anesthésie",
+    "resume": "Le collège de la HAS donne un avis favorable à l'inscription sur la liste des actes et prestations (LAP) du code de la sécurité sociale pour l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale. Cette inscription s'applique aux patients pour lesquels un examen proctologique en consultation sans anesthésie est impossible à réaliser, dans les conditions des recommandations de la SFAR.",
+    "points_cles": [
+     "Avis favorable n°2026.0083/AC/SEAP du 17 décembre 2026",
+     "Inscription sur la liste des actes et prestations (LAP)",
+     "Indication : impossibilité d'examen sans anesthésie en consultation",
+     "Respect des recommandations de la SFAR pour l'anesthésie locorégionale"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription sur la LAP impacte directement le codage, le recueil des données et la facturation de ce service médical rendu IV.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS validant l'inscription"
+     },
+     {
+      "date": "2026-12-18",
+      "objet": "Publication de l'avis au Bulletin officiel de la HAS"
+     }
+    ],
+    "actions": [
+     "Intégrer le nouveau code dans les logiciels de codage et d'affichage des actes",
+     "Mettre à jour les dossiers patients pour identifier cette indication spécifique",
+     "Former le personnel aux protocoles d'anesthésie locorégionale recommandés par la SFAR",
+     "Vérifier l'équipement disponible pour assurer le service attendu de niveau IV"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -74,8 +168,25 @@
    "champs": [],
    "id": "f59513454b2ace1f",
    "ajoute_le": "2026-12-18",
-   "synthese": null,
-   "echecs": 2
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Avis HAS défavorable à l'inscription d'une obturation fistule anale",
+    "resume": "Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) de l'obturation d'un trajet de fistule anale par injection locale, sauf en cas d'utilisation de colle de fibrine. Cet avis s'applique aux injections d'agents physiques ou biologiques autres que la colle de fibrine, jugées insuffisamment évaluées techniquement.",
+    "points_cles": [
+     "Avis n°2026.0075/AC/SEAP du 17 décembre 2026",
+     "Défaut d'inscription sur la LAP pour l'obturation par agents physiques ou biologiques (sauf colle de fibrine)",
+     "Motif : service attendu insuffisant selon le rapport d'évaluation technologique",
+     "Absence d'avis possible pour les injections de colle de fibrine faute d'évaluation par la Commission de transparence",
+     "Saisine initiale de l'Union nationale des caisses d'assurance maladie du 21 septembre 2026"
+    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "moyenne",
+    "justification": "",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -83,11 +194,37 @@
    "url": "https://www.atih.sante.fr/actualites/indicateurs-de-vigilance-en-chirurgie-informations",
    "date": "2026-12-18",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "ea2ee6b788d21ab6",
    "ajoute_le": "2026-12-18",
-   "synthese": null,
-   "echecs": 2
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "ATIH lance 5 indicateurs de vigilance en chirurgie",
+    "resume": "L'ATIH produit avec la DGOS et la HAS cinq nouveaux indicateurs de vigilance en chirurgie pour améliorer la sécurité des soins. Deux indicateurs sont déjà disponibles depuis le 7 décembre sur les plateformes eTransfert et DATA Expert, tandis que les trois autres seront prochainement mis à disposition.",
+    "points_cles": [
+     "L'ATIH développe conjointement avec la DGOS et la HAS cinq indicateurs de vigilance en chirurgie (IVC).",
+     "Ces indicateurs visent à permettre aux équipes hospitalières de se repérer dans leurs pratiques via un mécanisme d'alerte.",
+     "Les deux premiers indicateurs (RH3 CA et RH7 MCO) sont disponibles depuis le 7 décembre sur eTransfert et DATA Expert.",
+     "La documentation complète et le replay du webinaire de présentation sont accessibles sur les plateformes officielles.",
+     "Ces indicateurs s'inscrivent dans un dispositif plus large incluant le suivi des résultats, l'analyse des EIGS et la certification HAS."
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Qualité et indicateurs",
+    "importance": "moyenne",
+    "justification": "L'information concerne un dispositif d'alerte en cours de déploiement avec des résultats partiellement disponibles.",
+    "dates": [],
+    "actions": [
+     "Accéder à la documentation des indicateurs de vigilance en chirurgie via Restituer et Analyser.",
+     "Consultation du replay du webinaire de présentation organisé par la HAS le 2 décembre 2026.",
+     "Suivi des résultats sur les plateformes eTransfert (pour les établissements) et DATA Expert (pour les ARS).",
+     "Intégrer ces indicateurs dans les dispositifs existants de qualité et de sécurité des soins."
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -95,10 +232,42 @@
    "url": "https://www.has-sante.fr/jcms/p_4641006/fr/avis-n2026-0080/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-retro-anale-des-muscles-elevateurs-de-l-anus",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la myorraphie rétro-anale des muscles élévateurs de l'anus",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "e9f256b920b326ea",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Désinscription HAS du code LAP myorraphie rétro-anale 2026",
+    "resume": "Le collège de la HAS a donné un avis favorable à la désinscription du code HKCA002 (myorraphie rétro-anale) de la liste des actes et prestations. Cette décision repose sur l'évaluation technologique qualifiant le service rendu comme insuffisant.",
+    "points_cles": [
+     "Avis n°2026.0080/AC/SEAP du 17 décembre 2026",
+     "Désinscription du code HKCA002 de la liste CSS",
+     "Motif : service rendu insuffisant selon l'évaluation technologique",
+     "Saisine initiée par les caisses d'assurance maladie",
+     "Publication prévue au Bulletin officiel de la HAS"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "La suppression d'un code tarifé impacte directement les recettes hospitalières et le remboursement des actes concernés.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS donnant l'avis favorable à la désinscription"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les logiciels de codage et les nomenclatures internes pour retirer le code HKCA002",
+     "Informer les équipes médicales et chirurgicales de la suppression du remboursement de cet acte",
+     "Vérifier les factures déjà émises concernées par ce code pour leur traitement spécifique",
+     "Préparer l'information des patients sur l'évolution du statut de cette procédure"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -106,10 +275,37 @@
    "url": "https://www.has-sante.fr/jcms/p_4640836/fr/avis-n2026-0077/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-traitement-d-un-sinus-pilonidal-perineo-fessier-par-excision-d-une-ou-plusieurs-fossettes-cutanees-puis-curetage-et-sclerose-du-ou-des-kystes-sous-jacents-avec-ou-sans-procede-physique-laser-ou-autre",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, du traitement d’un sinus pilonidal périnéo-fessier par excision d’une ou plusieurs fossettes…",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "e678f9b1a9d3af50",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Avis HAS défavorable à l'inscription d'un acte chirurgical spécifique",
+    "resume": "Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) du traitement d'un sinus pilonidal périnéo-fessier par excision, curetage et sclérose. Cette décision repose sur le service attendu insuffisant lorsque la sclérose utilise des procédés physiques autres que le laser ou des agents chimiques/biologiques.",
+    "points_cles": [
+     "Avis n°2026.0077/AC/SEAP du 17 décembre 2026",
+     "Défaut d'inscription sur la LAP pour l'acte chirurgical visé",
+     "Motif principal : service attendu insuffisant",
+     "Exclusion des procédés physiques autres que le laser",
+     "Incapacité à rendre avis sans évaluation du laser par la CNEDMTS"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "faible",
+    "justification": "L'acte ne sera pas codé sur la LAP, ce qui impacte uniquement les établissements pratiquant cette procédure spécifique.",
+    "dates": [],
+    "actions": [
+     "Ne pas coder l'acte sur la LAP si la sclérose n'est pas au laser ou par agents chimiques/biologiques",
+     "Informer les praticiens de l'absence d'évaluation du procédé laser",
+     "Préparer la publication de l'avis au Bulletin officiel",
+     "Documenter le refus pour justification future"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -124,7 +320,34 @@
    ],
    "id": "e3b4a8ede65c2632",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Publication des programmes de groupage MCO HAD SMR 2027",
+    "resume": "L'ATIH publie les documents officiels relatifs aux nouveaux programmes de groupage pour les secteurs MCO, HAD et SMR en 2027. Ces ressources techniques sont disponibles sur le site officiel pour permettre la mise à jour des logiciels d'établissement.",
+    "points_cles": [
+     "L'ATIH publie les documents officiels relatifs aux nouveaux programmes de groupage pour les secteurs MCO, HAD et SMR en 2027.",
+     "Ces ressources techniques sont disponibles sur le site officiel pour permettre la mise à jour des logiciels d'établissement.",
+     "Le programme concerne spécifiquement les secteurs MCO, HAD et SMR.",
+     "La publication vise à fournir les guides et documentation nécessaires aux établissements.",
+     "Aucune date d'entrée en vigueur précise n'est mentionnée dans le texte fourni."
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD"
+    ],
+    "theme": "Groupage et logiciels",
+    "importance": "moyenne",
+    "justification": "Le texte informe de la disponibilité des documents sans prescrire d'action immédiate ni contenir de dates d'échéance précises.",
+    "dates": [],
+    "actions": [
+     "Accéder aux liens fournis pour télécharger les programmes de groupage 2027.",
+     "Mettre à jour les logiciels internes selon les nouveaux guides techniques.",
+     "Vérifier la compatibilité des outils actuels avec les nouvelles règles de groupage.",
+     "Préparer l'adaptation du codage et du recueil de données pour 2027."
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -132,10 +355,42 @@
    "url": "https://www.has-sante.fr/jcms/p_4641596/fr/avis-n2026-0092/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-chirurgie-d-exerese-d-une-hernie-discale-lombaire-par-endoscopie",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la chirurgie d’exérèse d’une hernie discale lombaire par endoscopie",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "e295ec3d45544761",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "HAS refuse l'inscription LAP pour la chirurgie lombaire endoscopique sauf PTED",
+    "resume": "Le collège de la HAS a donné un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) de trois techniques d'exérèse de hernie discale lombaire par endoscopie (UBET, PIED, UBEI). Seul l'acte PTED peut être inscrit sous réserve du respect de conditions strictes relatives au cadre programmé et aux indications cliniques.",
+    "points_cles": [
+     "Avis défavorable pour les actes UBET, PIED et UBEI (SA insuffisant)",
+     "Avis favorable pour l'acte PTED avec SA suffisant",
+     "L'acte doit être réalisé uniquement en cadre programmé",
+     "Indications strictes : douleurs radiculaires résistantes depuis 6 à 12 semaines",
+     "Localisation de la hernie entre L1-L2 et L5-S1"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription sur la LAP impacte directement le remboursement des actes par les mutuelles et l'assurance maladie.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS adoptant l'avis"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les logiciels de codage pour exclure les actes UBET, PIED et UBEI des listes remboursables",
+     "Former le personnel médical aux critères stricts d'indication du PTED (durée des douleurs, localisation)",
+     "Vérifier que les interventions programmées sont réalisées dans des centres spécialisés disposant de l'expertise requise",
+     "Documenter rigoureusement le respect des conditions de réalisation pour chaque acte PTED réalisé"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -146,7 +401,25 @@
    "champs": [],
    "id": "ad7e20ae2a09776a",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Avis HAS défavorable à l'inscription d'un acte chirurgie digestive",
+    "resume": "Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) du code de la sécurité sociale pour une résection rectale spécifique. Cette décision repose sur un service attendu jugé insuffisant selon le rapport d'évaluation technologique publié simultanément.",
+    "points_cles": [
+     "Avis n°2026.0076/AC/SEAP rendu par le collège de la HAS",
+     "Objet : résection de la muqueuse rectale avec plicature hémicirconférentielle postérieure",
+     "Motif principal : service attendu insuffisant",
+     "Décision : non inscription sur la liste des actes et prestations (LAP)",
+     "Base légale : article L. 162-1-7 du code de la sécurité sociale"
+    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "moyenne",
+    "justification": "",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -154,10 +427,46 @@
    "url": "https://www.has-sante.fr/jcms/p_4640702/fr/avis-n2026-0089/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-anuscopie-haute-resolution",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’anuscopie haute résolution",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "a6b41aeef8840520",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "HAS valide l'inscription de l'anuscopie haute résolution sur la LAP",
+    "resume": "Le collège de la HAS donne un avis favorable à l'inscription de l'anuscopie haute résolution sur la liste des actes et prestations (LAP) du code de la sécurité sociale. Cet acte est destiné au guidage de la recherche initiale chez les patients avec test HPV16 anal positif et anomalies cytologiques, ainsi qu'au traitement et suivi des lésions précancéreuses anales de haut grade.",
+    "points_cles": [
+     "Avis favorable à l'inscription sur la LAP",
+     "Indications : guidage recherche initiale, traitement et surveillance HSIL",
+     "Service attendu de niveau IV requis",
+     "Formation rigoureuse obligatoire (50 actes/an minimum)",
+     "Respect des recommandations SNFCP et IANS"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription sur la LAP impacte directement le recueil, le codage et la facturation de cet acte médical.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS"
+     },
+     {
+      "date": "2026-12-18",
+      "objet": "Publication de l'avis"
+     }
+    ],
+    "actions": [
+     "Inscrire l'anuscopie haute résolution sur les listes d'actes et prestations (LAP)",
+     "Définir les indications précises pour le guidage, le traitement et la surveillance",
+     "Assurer la formation rigoureuse des opérateurs (volume minimal de 50 actes/an)",
+     "Respecter les recommandations de la SNFCP et de l'IANS"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -165,10 +474,44 @@
    "url": "https://www.has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des…",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR"
+   ],
    "id": "9d3753a2875a69cf",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription LAP endomicroscopie confocale pancréas HAS avis",
+    "resume": "La HAS donne un avis favorable à l'inscription de l'endomicroscopie confocale sur la liste des actes et prestations (LAP) du code de la sécurité sociale. Cet acte, classé en service attendu suffisant avec amélioration du service attendu de niveau IV, s'adresse aux tumeurs kystiques pancréatiques ≥ 2 cm dont la caractérisation reste indéterminée après les examens d'imagerie et d'écho-endoscopie standards. Son recours est réservé aux situations où le diagnostic impacte significativement la prise en charge, posé en réunion de concertation pluridisciplinaire (RCP) bilio-pancréatique.",
+    "points_cles": [
+     "Avis favorable à l'inscription sur la LAP du code de la sécurité sociale",
+     "Indication réservée aux tumeurs kystiques ≥ 2 cm non caractérisées par imagerie ou écho-endoscopie",
+     "Prise en charge obligatoire en RCP bilio-pancréatique avec radiologue spécialisé",
+     "Acte réservé aux centres experts et gastroentérologues formés (40 vidéos + 25 procédures)",
+     "Durée de l'imagerie limitée à 10 minutes et arrêt des anticoagulants requis"
+    ],
+    "champs": [
+     "MCO",
+     "SMR"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription sur la LAP modifie le codage des actes, impacte directement la facturation et les recettes hospitalières.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS adoptant l'avis d'inscription"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les logiciels de codage et les nomenclatures pour inclure cet acte",
+     "Former le personnel gastroentérologue aux conditions spécifiques (vidéos, procédures)",
+     "Vérifier que l'établissement dispose des ressources matérielles et humaines d'un centre expert",
+     "Intégrer la procédure de RCP bilio-pancréatique dans les protocoles de prise en charge"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -176,10 +519,42 @@
    "url": "https://www.has-sante.fr/jcms/p_4640990/fr/avis-n2026-0079/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-injection-sous-fissuraire-de-l-anus",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’injection sous-fissuraire de l'anus",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "7b613409e98a9e8b",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Désinscription HAS injection sous-fissuraire anus service insuffisant",
+    "resume": "Le collège de la HAS valide la désinscription du code LAP pour l'injection sous-fissuraire de l'anus au titre du service rendu insuffisant. Cette décision s'appuie sur un rapport d'évaluation technologique favorable et répond à une saisine des professionnels.",
+    "points_cles": [
+     "Désinscription du code LAP (injection sous-fissuraire de l'anus)",
+     "Motif : service rendu insuffisant",
+     "Avis n°2026.0079/AC/SEAP",
+     "Saisine du CNPCV et CNCGE le 6 février 2026",
+     "Rapport d'évaluation technologique adopté en décembre 2026"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "La modification du codage impacte directement le recueil, la facturation et les recettes des établissements.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS validant la désinscription"
+     }
+    ],
+    "actions": [
+     "Mettre à jour le logiciel de codage pour retirer le code LAP",
+     "Informer les équipes médicales et administratives de l'arrêt de facturation",
+     "Vérifier les dossiers en cours pour éviter toute erreur de codage",
+     "Préparer la communication interne sur ce changement de nomenclature"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -187,10 +562,32 @@
    "url": "https://www.has-sante.fr/jcms/p_4640863/fr/avis-n2026-0078/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-thermoablation-hemorroidaire-par-radiofrequence-ou-laser",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la thermoablation hémorroïdaire par radiofréquence ou laser",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "6d89cd0f90ecbc9f",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Avis HAS défavorable à l'inscription LAP thermoablation hémorroïdaire",
+    "resume": "Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) de la thermoablation hémorroïdaire par radiofréquence, jugée insuffisamment attendue. Aucun avis n'est possible concernant la technique par laser en l'absence d'évaluation du dispositif médical concerné.",
+    "points_cles": [
+     "Avis défavorable à l'inscription LAP de la thermoablation hémorroïdaire par radiofréquence",
+     "Motif principal : service attendu insuffisant selon le rapport d'évaluation technologique",
+     "Aucun avis rendu pour la technique par laser faute d'évaluation du dispositif médical",
+     "Saisine de l'Union nationale des caisses d'assurance maladie du 21 septembre 2026",
+     "Publication prévue au Bulletin officiel de la Haute Autorité de santé"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Contrôle et facturation",
+    "importance": "faible",
+    "justification": "L'information concerne une procédure d'évaluation technologique sans impact direct sur le codage, le recueil ou les recettes financières immédiats.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -198,10 +595,42 @@
    "url": "https://www.has-sante.fr/jcms/p_4640687/fr/avis-n2026-0088/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-recouvrement-ou-elargissement-du-canal-anal-par-abaissement-d-un-lambeau-muqueux-rectal-anoplastie-muqueuse",
    "date": "2026-12-18",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, du recouvrement ou élargissement du canal anal par abaissement d’un lambeau muqueux rectal…",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "69784d7b1377f35c",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "HAS valide l'inscription de l'anoplastie muqueuse sur la LAP",
+    "resume": "Le collège de la HAS a donné un avis favorable à l'inscription du recouvrement ou élargissement du canal anal par abaissement d'un lambeau muqueux rectal (anoplastie muqueuse) sur la liste des actes et prestations. Cette procédure est considérée comme ayant un service attendu suffisant et une amélioration de niveau IV, avec des indications précises pour les fissures anales chroniques ou sténoses non cancéreuses.",
+    "points_cles": [
+     "Avis favorable à l'inscription sur la LAP",
+     "Niveau d'amélioration du service attendu : IV",
+     "Indications : fissures chroniques résistantes ou sténoses",
+     "Contre-indications : suppuration, maladie de Crohn active",
+     "Conditions précisées par la SNFCP"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription sur la LAP impacte directement le codage, le recueil des données et les recettes hospitalières.",
+    "dates": [
+     {
+      "date": "2026-12-17",
+      "objet": "Délibération du collège de la HAS validant l'inscription"
+     }
+    ],
+    "actions": [
+     "Mettre à jour le logiciel de codage pour inclure cette nouvelle procédure",
+     "Former les équipes médicales et auxiliaires aux indications spécifiques",
+     "Mettre en place un recueil rigoureux des données cliniques selon les critères définis",
+     "Vérifier la conformité des dossiers avec les contre-indications listées"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
