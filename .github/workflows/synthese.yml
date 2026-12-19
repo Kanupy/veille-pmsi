@@ -1,0 +1,68 @@
+name: Synthèses de nuit
+
+# Sans clé Groq, les synthèses sont rédigées la nuit par un modèle local (Ollama) sur la machine GitHub :
+# gratuit et sans compte, mais lent sans carte graphique. La collecte de jour publie les textes dans l'intervalle.
+on:
+  schedule:
+    - cron: "0 23 * * *" # minuit à Paris (heure d'hiver) ; terminé avant la collecte du matin
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Durée maximale consacrée aux synthèses des textes (minutes)"
+        default: "240"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  syntheses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    env:
+      MODELE: ${{ vars.LLM_MODEL || 'qwen3.5:9b' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Préparer le modèle local
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          curl -s localhost:11434 >/dev/null || (ollama serve > /tmp/ollama.log 2>&1 &)
+          for i in $(seq 30); do curl -s localhost:11434 >/dev/null && break; sleep 1; done
+          ollama pull "$MODELE" > /dev/null
+      - name: Rédiger les synthèses
+        run: python -m veille synthetiser
+        env:
+          LLM_LOCAL: "1"
+          LLM_MODEL: ${{ env.MODELE }}
+          SYNTHESE_MINUTES: ${{ inputs.minutes || '240' }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - name: Enregistrer les synthèses
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data site/feed.xml
+          git diff --cached --quiet || git commit -m "Synthèses de la nuit"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: publication
+        uses: actions/deploy-pages@v5

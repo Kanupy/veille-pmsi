@@ -1,4 +1,4 @@
-"""Utilisation : python -m veille collecter | courriel [--apercu]"""
+"""Utilisation : python -m veille collecter | synthetiser | courriel [--apercu]"""
 import hashlib
 import json
 import os
@@ -13,7 +13,7 @@ from . import config, hebdo, sorties, sources, synthese
 RACINE = Path(__file__).resolve().parent.parent
 ARTICLES = RACINE / "site/data/articles.json"
 ETAT = RACINE / "data/etat.json"
-ATTENTE = RACINE / "data/attente"
+ATTENTE = RACINE / "data/textes"  # texte de chaque article, gardé pour pouvoir refaire sa synthèse
 
 
 def lire(chemin, defaut):
@@ -69,26 +69,41 @@ def fournisseur():
     return cle, os.environ.get("LLM_MODEL") or (config.MODELE_LOCAL if local else config.MODELE), local
 
 
-def completer_syntheses(articles):
+def a_refaire(a):
+    return bool(a["synthese"]) and a["synthese"].get("modele") in config.MODELES_A_REFAIRE and a.get("echecs", 0) < 3
+
+
+def completer_syntheses(articles, minutes=None):
+    """Sans durée : un nombre fixe de synthèses. Avec une durée (collecte de nuit) : autant que possible."""
     cle, modele, local = fournisseur()
-    attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5),
-                     key=lambda a: a["date"], reverse=True)
+    recent = lambda a: a["date"]
+    attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5), key=recent, reverse=True)
     if not modele:
-        print(f"GROQ_API_KEY absente : {len(attente)} article(s) sans synthèse.")
+        print(f"Aucun LLM pour cette exécution : {len(attente)} article(s) sans synthèse.")
         return
-    maximum = config.SYNTHESES_MAX_LOCAL if local else config.SYNTHESES_MAX
+    if modele not in config.MODELES_A_REFAIRE:
+        attente += sorted((a for a in articles if a_refaire(a)), key=recent, reverse=True)
+    maximum = len(attente) if minutes else config.SYNTHESES_MAX_LOCAL if local else config.SYNTHESES_MAX
+    fin = time.monotonic() + minutes * 60 if minutes else None
     pause, de_suite = 0 if local else config.PAUSE_SYNTHESE, 0
-    print(f"Synthèses avec {modele} ({'local' if local else 'API'}) : {min(len(attente), maximum)} sur {len(attente)} en attente.")
+    print(f"Synthèses avec {modele} ({'local' if local else 'API'}) : {len(attente)} à faire"
+          + (f", pendant {minutes} min au plus." if minutes else f", {min(len(attente), maximum)} cette fois."))
     for a in attente[:maximum]:
-        fichier = ATTENTE / f"{a['id']}.txt"
+        if fin and time.monotonic() > fin:
+            print("::notice::Durée écoulée : la suite à la prochaine exécution.")
+            return
+        fichier, refaite = ATTENTE / f"{a['id']}.txt", bool(a["synthese"])
         try:
             texte = fichier.read_text("utf-8") if fichier.exists() else lire_texte(a)
+            debut = time.monotonic()
             a["synthese"] = synthese.synthetiser(a, texte, cle, modele)
             a["champs"] = [c for c in config.CHAMPS if c in a["champs"] + a["synthese"]["champs"]]
             a.pop("echecs", None)
-            fichier.unlink(missing_ok=True)
+            if not fichier.exists():
+                fichier.parent.mkdir(parents=True, exist_ok=True)
+                fichier.write_text(texte[:config.CARACTERES_MAX], "utf-8")
             de_suite = 0
-            print(f"  Synthèse : {a['titre'][:80]}")
+            print(f"  {'Refaite' if refaite else 'Synthèse'} ({time.monotonic() - debut:.0f} s) : {a['titre'][:80]}")
         except synthese.CleRefusee as e:
             print(f"::error::{e}")
             return
@@ -120,14 +135,25 @@ def collecter():
             print(f"::warning::{nom} : {type(e).__name__} {e}")
             suivi[nom] = {**suivi.get(nom, {}), "ok": False}
     completer_syntheses(articles)
-    articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
-    cle, modele, _ = fournisseur()
-    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, config.HEBDO_MAX)
-    ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})
+    publier(base, articles, suivi)
     ecrire(ETAT, etat)
-    (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(semaines, articles, os.environ.get("SITE_URL", "")))
     if not any(s["ok"] for s in suivi.values()):
         sys.exit("Toutes les sources ont échoué.")
+
+
+def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX):
+    articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
+    cle, modele, _ = fournisseur()
+    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines)
+    ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})
+    (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(semaines, articles, os.environ.get("SITE_URL", "")))
+
+
+def synthetiser():
+    """Collecte de nuit : synthèses des textes pendant SYNTHESE_MINUTES, puis celles des semaines."""
+    base = lire(ARTICLES, {"articles": []})
+    completer_syntheses(base["articles"], int(os.environ.get("SYNTHESE_MINUTES") or 240))
+    publier(base, base["articles"], base.get("sources", {}), maximum_semaines=8)
 
 
 def courriel(apercu):
@@ -145,6 +171,8 @@ def courriel(apercu):
 if __name__ == "__main__":
     if sys.argv[1:] == ["collecter"]:
         collecter()
+    elif sys.argv[1:] == ["synthetiser"]:
+        synthetiser()
     elif sys.argv[1:] in (["courriel"], ["courriel", "--apercu"]):
         courriel("--apercu" in sys.argv)
     else:

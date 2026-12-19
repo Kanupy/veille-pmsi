@@ -55,14 +55,17 @@ DELAI_DEFAUT = 1
 # Toute API compatible OpenAI convient : changez l'adresse et le modèle.
 API_URL = "https://api.groq.com/openai/v1/chat/completions"
 MODELE = "openai/gpt-oss-120b"
-CARACTERES_MAX = 12_000   # texte transmis au LLM, par article (environ 3 500 jetons)
+CARACTERES_MAX = 15_000   # texte conservé et transmis au LLM, par article
 SYNTHESES_MAX = 12        # par exécution : reste sous le quota quotidien
 PAUSE_SYNTHESE = 50       # secondes entre deux synthèses : reste sous le quota par minute
 
 # Sans clé GROQ_API_KEY : modèle local servi par Ollama sur la machine GitHub (sans carte graphique).
 OLLAMA_URL = "http://localhost:11434/api/chat"
-MODELE_LOCAL = "qwen3.5:4b"
-CARACTERES_MAX_LOCAL = 6_000   # le processeur seul lit lentement : texte plus court
+MODELE_LOCAL = "qwen3.5:9b"   # le plus gros modèle qui tient dans les 16 Go de la machine GitHub
+CARACTERES_MAX_LOCAL = 15_000
+REFLEXION_LOCALE = True        # le modèle raisonne avant de répondre : plus lent, plus juste
+# Synthèses refaites avec le modèle actuel quand elles viennent de ces modèles moins bons.
+MODELES_A_REFAIRE = {"qwen3.5:4b"}
 SYNTHESES_MAX_LOCAL = 15
 CARACTERES_MAX_HEBDO = 9_000   # synthèses des textes transmises pour rédiger celle de la semaine
 HEBDO_MAX = 3                  # synthèses hebdomadaires rédigées par exécution

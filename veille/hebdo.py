@@ -35,7 +35,7 @@ def _pertinent(a):
 
 
 def _empreinte(textes):
-    cle = "|".join(f"{a['id']}:{bool(a.get('synthese'))}" for a in sorted(textes, key=lambda a: a["id"]))
+    cle = "|".join(f"{a['id']}:{(a.get('synthese') or {}).get('modele')}" for a in sorted(textes, key=lambda a: a["id"]))
     return hashlib.sha256(cle.encode()).hexdigest()[:16]
 
 
@@ -66,11 +66,15 @@ def _controler(brut, textes):
             "points_cles": points[:6], "actions": synthese._liste(brut.get("actions"), 5)}
 
 
+def _verifier(r, demande):
+    return synthese.sans_nombres_inventes(r, demande, champs_texte=("titre",))
+
+
 def rediger(lundi_iso, textes, cle, modele):
     """Appelle le même LLM que pour les textes (Groq ou modèle local)."""
     demande = _demande(lundi_iso, textes)
     brut = synthese.appeler(CONSIGNE, demande, cle, modele)
-    return {**_controler(brut, textes), "modele": modele}
+    return {**_verifier(_controler(brut, textes), demande), "modele": modele}
 
 
 def semaines(articles, anciennes, cle, modele, maximum):

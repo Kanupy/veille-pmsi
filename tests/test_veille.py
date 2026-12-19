@@ -144,7 +144,7 @@ def test_synthese_locale_sans_cle(monkeypatch):
     monkeypatch.setattr(synthese.requests, "post", post)
     r = synthese.synthetiser(art(), "x" * 20000, None, "petit")
     assert r["resume"] == "local" and envoye["url"] == synthese.config.OLLAMA_URL
-    assert len(envoye["corps"]["messages"][1]["content"]) < 7000
+    assert len(envoye["corps"]["messages"][1]["content"]) < 16000
 
 
 def test_dates_de_publication_ecartees():
@@ -165,7 +165,7 @@ def test_page_illisible_synthese_sur_extrait(monkeypatch):
         principal.lire_texte({"url": "u", "extrait": ""})
 
 
-def test_syntheses_enregistrees_et_texte_en_attente_supprime(monkeypatch, tmp_path):
+def test_syntheses_enregistrees_et_texte_garde(monkeypatch, tmp_path):
     monkeypatch.setattr(principal, "ATTENTE", tmp_path)
     monkeypatch.setattr(principal.time, "sleep", lambda s: None)
     monkeypatch.setenv("GROQ_API_KEY", "factice")
@@ -176,7 +176,7 @@ def test_syntheses_enregistrees_et_texte_en_attente_supprime(monkeypatch, tmp_pa
     monkeypatch.setattr(synthese, "synthetiser", lambda a, t, c, m: synth(champs=["HAD"], resume=t))
     principal.completer_syntheses(articles)
     assert articles[0]["synthese"]["resume"] == "corps" and articles[0]["champs"] == ["HAD"]
-    assert not list(tmp_path.iterdir())
+    assert len(list(tmp_path.iterdir())) == 1  # texte gardé pour refaire la synthèse plus tard
 
 
 def test_une_source_en_panne_ne_bloque_pas(monkeypatch, tmp_path):
@@ -254,3 +254,24 @@ def test_periode_et_flux_hebdomadaire():
     sem = [{"lundi": "2026-12-14", "textes": ["a"], "synthese": {"titre": "Titre", "resume": "R <b>", "points_cles": [], "actions": []}}]
     xml = sorties.flux_rss(sem, [a], "https://s.fr/").decode()
     assert "Semaine du 14 au 20 décembre 2026 : Titre" in xml and "#semaine-2026-12-14" in xml and "<b>" not in xml
+
+
+def test_chiffres_inventes_retires():
+    source = "Le tarif passe à 1 500 euros au 1er mars 2027 pour le GHM 06K04."
+    r = {"titre_court": "Tarifs 2026", "justification": "", "resume": "Le tarif passe à 1500 euros. Il vaut 2 300 euros en 2026.",
+         "points_cles": ["GHM 06K04 concerné", "Hausse de 12 %"], "actions": ["Vérifier le GHM 06K04"]}
+    r = synthese.sans_nombres_inventes(r, source)
+    assert r["titre_court"] == "" and r["resume"] == "Le tarif passe à 1500 euros."
+    assert r["points_cles"] == ["GHM 06K04 concerné"] and r["actions"] == ["Vérifier le GHM 06K04"]
+
+
+def test_synthese_refaite_si_ancien_modele(monkeypatch, tmp_path):
+    monkeypatch.setattr(principal, "ATTENTE", tmp_path)
+    monkeypatch.setenv("LLM_LOCAL", "1")
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
+    monkeypatch.delenv("LLM_MODEL", raising=False)
+    (tmp_path / "x.txt").write_text("texte gardé", "utf-8")
+    ancien = art(synthese={**synth(), "modele": "qwen3.5:4b"})
+    monkeypatch.setattr(synthese, "synthetiser", lambda a, t, c, m: {**synth(resume=t), "modele": m})
+    principal.completer_syntheses([ancien], minutes=5)
+    assert ancien["synthese"]["resume"] == "texte gardé" and ancien["synthese"]["modele"] == "qwen3.5:9b"
