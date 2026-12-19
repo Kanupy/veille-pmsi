@@ -1,11 +1,11 @@
-"""Utilisation : python -m veille collecter | synthetiser | courriel [--apercu]"""
+"""Utilisation : python -m veille collecter | synthetiser | pannes | courriel [--apercu]"""
 import hashlib
 import json
 import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import config, hebdo, sorties, sources, synthese
@@ -133,7 +133,8 @@ def collecter():
             suivi[nom] = {"ok": True, "derniere_reussite": maintenant()}
         except Exception as e:  # une source en panne ne bloque pas les autres
             print(f"::warning::{nom} : {type(e).__name__} {e}")
-            suivi[nom] = {**suivi.get(nom, {}), "ok": False}
+            avant = suivi.get(nom, {})
+            suivi[nom] = {**avant, "ok": False, "echec_depuis": avant.get("echec_depuis") or maintenant()}
     completer_syntheses(articles)
     publier(base, articles, suivi)
     ecrire(ETAT, etat)
@@ -157,6 +158,32 @@ def synthetiser():
     publier(base, base["articles"], base.get("sources", {}), maximum_semaines=8, fin=fin)
 
 
+def pannes(suivi, heures=config.PANNE_HEURES, instant=None):
+    """Sources en échec depuis plus de `heures` heures : [(nom, dernière réussite ou None)]."""
+    limite = (instant or datetime.now(timezone.utc)) - timedelta(hours=heures)
+    sortie = []
+    for nom, s in sorted(suivi.items()):
+        depuis = s.get("derniere_reussite") or s.get("echec_depuis")
+        if not s["ok"] and depuis and datetime.fromisoformat(depuis) <= limite:
+            sortie.append((nom, s.get("derniere_reussite")))
+    return sortie
+
+
+def rapport_pannes():
+    """Corps de l'issue GitHub ouverte par le workflow ; rien s'il n'y a pas de panne durable."""
+    liste = pannes(lire(ARTICLES, {}).get("sources", {}))
+    if not liste:
+        return
+    print(f"Ces sources ne répondent plus depuis plus de {config.PANNE_HEURES} heures. "
+          "Leurs nouveaux textes ne sont pas collectés.\n")
+    for nom, reussite in liste:
+        quand = (datetime.fromisoformat(reussite).astimezone(config.FUSEAU).strftime("%d/%m/%Y à %H h %M")
+                 if reussite else "jamais")
+        print(f"- **{nom}** : dernière collecte réussie {'le ' if reussite else ''}{quand}")
+    print("\nLe détail de l'erreur figure dans le journal de l'étape « Collecter et synthétiser » "
+          "du workflow « Collecte et publication ». Cette issue se ferme seule quand tout répond de nouveau.")
+
+
 def courriel(apercu):
     base = lire(ARTICLES, {"articles": []})
     message = sorties.composer(base["articles"], os.environ.get("SITE_URL", ""), semaines=base.get("semaines", []))
@@ -174,6 +201,8 @@ if __name__ == "__main__":
         collecter()
     elif sys.argv[1:] == ["synthetiser"]:
         synthetiser()
+    elif sys.argv[1:] == ["pannes"]:
+        rapport_pannes()
     elif sys.argv[1:] in (["courriel"], ["courriel", "--apercu"]):
         courriel("--apercu" in sys.argv)
     else:

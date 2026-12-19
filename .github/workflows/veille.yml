@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -50,6 +51,21 @@ jobs:
           git diff --cached --quiet || git commit -m "Mise à jour de la veille"
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Signaler les sources en panne depuis plus de 24 h
+        if: ${{ !cancelled() }}
+        continue-on-error: true # une alerte manquée ne doit pas empêcher la publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITRE: "Veille PMSI : source(s) en panne"
+        run: |
+          python -m veille pannes > pannes.md
+          numero=$(gh issue list --state open --limit 100 --json number,title --jq '.[] | select(.title == env.TITRE) | .number' | head -n 1)
+          if [ -s pannes.md ]; then
+            if [ -z "$numero" ]; then gh issue create --title "$TITRE" --body-file pannes.md
+            else gh issue edit "$numero" --body-file pannes.md; fi
+          elif [ -n "$numero" ]; then
+            gh issue close "$numero" --comment "Toutes les sources répondent de nouveau."
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

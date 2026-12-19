@@ -40,6 +40,9 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 
 ## À savoir
 
+- Si une source ne répond plus depuis plus de 24 heures, le workflow ouvre une issue GitHub « Veille PMSI : source(s) en panne » (GitHub vous prévient par e-mail) et la ferme quand tout répond de nouveau. Le seuil se règle avec `PANNE_HEURES` dans `veille/config.py`.
+- Le site retient, dans votre navigateur seulement, les textes déjà lus et ceux parus depuis votre dernière visite. Rien n'est envoyé : un autre navigateur ou appareil repart de zéro.
+
 - Le dépôt et le site sont publics. Le site demande aux moteurs de recherche de ne pas l'indexer, mais toute personne qui a le lien peut le lire. N'y mettez aucune donnée interne ou patient.
 - Sans clé Groq, les synthèses sont rédigées chaque nuit (workflow « Synthèses de nuit ») par Qwen 3.5 9B, qui tourne directement sur la machine GitHub : gratuit, sans compte, environ 6 minutes par texte. Une synthèse paraît donc le lendemain matin.
 - Les chiffres (années, montants, codes) absents du texte source sont retirés des synthèses, comme les dates.

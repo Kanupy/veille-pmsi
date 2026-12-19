@@ -191,6 +191,7 @@ def test_une_source_en_panne_ne_bloque_pas(monkeypatch, tmp_path):
     principal.collecter()
     d = json.loads((tmp_path / "site/data/articles.json").read_text("utf-8"))
     assert len(d["articles"]) == 1 and d["sources"]["A"]["ok"] is False and d["sources"]["B"]["ok"] is True
+    assert d["sources"]["A"]["echec_depuis"] and "echec_depuis" not in d["sources"]["B"]
     assert b"<item>" in (tmp_path / "site/feed.xml").read_bytes()
 
 
@@ -275,3 +276,22 @@ def test_synthese_refaite_si_ancien_modele(monkeypatch, tmp_path):
     monkeypatch.setattr(synthese, "synthetiser", lambda a, t, c, m: {**synth(resume=t), "modele": m})
     principal.completer_syntheses([ancien], minutes=5)
     assert ancien["synthese"]["resume"] == "texte gardé" and ancien["synthese"]["modele"] == "qwen3.5:9b"
+
+
+def test_pannes_durables_seulement(monkeypatch, tmp_path, capsys):
+    from datetime import datetime, timezone
+    instant = datetime(2026, 12, 19, 12, tzinfo=timezone.utc)
+    suivi = {"A": {"ok": False, "derniere_reussite": "2026-12-18T10:00:00+00:00"},
+             "B": {"ok": False, "derniere_reussite": "2026-12-19T09:00:00+00:00"},
+             "C": {"ok": True, "derniere_reussite": "2026-12-19T11:00:00+00:00"},
+             "D": {"ok": False, "echec_depuis": "2026-12-17T08:00:00+00:00"}}
+    assert principal.pannes(suivi, instant=instant) == [("A", "2026-12-18T10:00:00+00:00"), ("D", None)]
+    monkeypatch.setattr(principal, "ARTICLES", tmp_path / "articles.json")
+    principal.ecrire(principal.ARTICLES, {"sources": {"C": suivi["C"]}})
+    principal.rapport_pannes()
+    assert capsys.readouterr().out == ""
+    principal.ecrire(principal.ARTICLES, {"sources": suivi})
+    principal.rapport_pannes()
+    sortie = capsys.readouterr().out
+    assert "**A** : dernière collecte réussie le 18/12/2026 à 11 h 00" in sortie and "**D** : dernière collecte réussie jamais" in sortie
+    assert "**B**" not in sortie
