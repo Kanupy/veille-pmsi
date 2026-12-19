@@ -1,6 +1,7 @@
 """Réglages de la veille : c'est le seul fichier à modifier pour ajuster le tri."""
 import json
 import re
+from zoneinfo import ZoneInfo
 
 # Un texte hors ATIH n'est retenu que si son titre ou son chapeau contient
 # l'une de ces expressions (majuscules ignorées). L'ATIH est conservée en entier.
@@ -72,6 +73,8 @@ MODELES_A_REFAIRE = {"qwen3.5:4b"}
 SYNTHESES_MAX_LOCAL = 15
 CARACTERES_MAX_HEBDO = 9_000   # synthèses des textes transmises pour rédiger celle de la semaine
 HEBDO_MAX = 3                  # synthèses hebdomadaires rédigées par exécution
+PANNE_HEURES = 24              # au-delà, une source en échec fait ouvrir une issue GitHub
+FUSEAU = ZoneInfo("Europe/Paris")
 
 
 def est_pertinent(texte):

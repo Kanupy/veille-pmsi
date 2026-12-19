@@ -6,6 +6,54 @@ const $ = (s) => document.querySelector(s);
 const form = $("#filtres");
 let articles = [], semaines = new Map(), limite = PAR_PAGE;
 
+// Lu / nouveau : mémorisé dans ce navigateur seulement, rien n'est envoyé.
+const memoire = {
+  lire(cle, stockage = localStorage) { try { return JSON.parse(stockage.getItem("veille-pmsi." + cle)); } catch { return null; } },
+  ecrire(cle, valeur, stockage = localStorage) { try { stockage.setItem("veille-pmsi." + cle, JSON.stringify(valeur)); } catch { /* stockage refusé */ } },
+};
+let lus = new Set(), nouveaux = new Set();
+const estLu = (a) => lus.has(a.id);
+const estNouveau = (a) => nouveaux.has(a.id) && !estLu(a);
+
+function suivreVisites() {
+  lus = new Set(memoire.lire("lus") ?? []);
+  // Calculés une fois par session : recharger la page ne fait pas disparaître les nouveautés.
+  const session = memoire.lire("nouveaux", sessionStorage);
+  if (session) nouveaux = new Set(session);
+  else {
+    const vus = memoire.lire("vus");
+    nouveaux = new Set(vus ? articles.filter((a) => !vus.includes(a.id)).map((a) => a.id) : []);
+    memoire.ecrire("nouveaux", [...nouveaux], sessionStorage);
+  }
+  memoire.ecrire("vus", articles.map((a) => a.id));
+  const connus = new Set(articles.map((a) => a.id));  // oublie les textes qui ne sont plus publiés
+  lus = new Set([...lus].filter((id) => connus.has(id)));
+}
+
+function marquer(textes, lu) {
+  for (const a of textes) lu ? lus.add(a.id) : lus.delete(a.id);
+  memoire.ecrire("lus", [...lus]);
+  for (const a of textes) for (const n of document.querySelectorAll(`[data-id="${a.id}"]`)) etatLecture(n, a);
+  for (const section of document.querySelectorAll(".semaine")) etatSemaine(section);
+  bilanLecture();
+}
+
+function etatLecture(n, a) {
+  n.classList.toggle("lu", estLu(a));
+  n.querySelector(".nouveau")?.toggleAttribute("hidden", !estNouveau(a));
+  const bouton = n.querySelector(".basculer-lu");
+  if (bouton) bouton.textContent = estLu(a) ? "Marquer comme non lu" : "Marquer comme lu";
+}
+
+function etatSemaine(section) {
+  const textes = section.textes ?? [];
+  const neufs = textes.filter(estNouveau).length, nonLus = textes.filter((a) => !estLu(a)).length;
+  const marque = section.querySelector(".infos .nouveau");
+  marque.hidden = !neufs;
+  marque.textContent = `${neufs} nouveau${neufs > 1 ? "x" : ""}`;
+  section.querySelector(".tout-lu").hidden = !nonLus;
+}
+
 // Tout texte passe par textContent : le contenu des sources n'est jamais interprété comme du HTML.
 function el(nom, attributs = {}, ...enfants) {
   const n = document.createElement(nom);
@@ -41,14 +89,14 @@ function periode(l) {
 function lireFiltres() {
   const f = new FormData(form);
   return { q: f.get("q").trim(), champs: f.getAll("champ"), source: f.get("source"), theme: f.get("theme"),
-           impact: f.get("impact"), periode: f.get("periode"), ecartes: f.has("ecartes") };
+           impact: f.get("impact"), periode: f.get("periode"), ecartes: f.has("ecartes"), nonlus: f.has("nonlus") };
 }
 
 function filtrer(f) {
   const mots = simplifier(f.q).split(/\s+/).filter(Boolean);
   const debut = f.periode ? ilYA(Number(f.periode)) : "";
   return articles.filter((a) =>
-    (f.ecartes || visible(a)) && a.date >= debut
+    (f.ecartes || visible(a)) && a.date >= debut && (!f.nonlus || !estLu(a))
     && (!f.source || a.source === f.source)
     && (!f.theme || a.synthese?.theme === f.theme)
     && (!f.impact || a.synthese?.importance === f.impact)
@@ -64,7 +112,7 @@ function liste(intitule, elements) {
 function carteTexte(a) {
   const s = a.synthese;
   const resume = el("summary", {}, el("span", { class: "titre-texte" }, titre(a)),
-    el("span", { class: "infos" }, s ? el("span", { class: s.importance }, IMPACT[s.importance]) : el("span", { class: "attente" }, "Synthèse en attente"),
+    el("span", { class: "infos" }, el("span", { class: "nouveau" }, "Nouveau"), el("span", { class: "marque-lu" }, "✓ Lu"), s ? el("span", { class: s.importance }, IMPACT[s.importance]) : el("span", { class: "attente" }, "Synthèse en attente"),
       s && !visible(a) ? el("span", {}, "Jugé hors sujet") : null, el("time", { datetime: a.date }, jour(a.date))));
   const corps = el("div", { class: "contenu" });
   if (s) {
@@ -74,8 +122,16 @@ function carteTexte(a) {
   } else if (a.extrait) corps.append(el("p", {}, a.extrait));
   const infos = [s?.theme, a.champs.join(", ")].filter(Boolean);
   if (infos.length) corps.append(el("p", { class: "infos" }, ...infos.map((x) => el("span", {}, x))));
-  corps.append(el("p", {}, lien(a.url, titre(a) !== a.titre ? `Texte officiel : ${a.titre}` : "Lire le texte officiel")));
-  return el("details", { class: "texte", "data-impact": s ? s.importance : "attente" }, resume, corps);
+  const bouton = el("button", { type: "button", class: "basculer-lu lien" });
+  bouton.addEventListener("click", () => marquer([a], !estLu(a)));
+  const officiel = lien(a.url, titre(a) !== a.titre ? `Texte officiel : ${a.titre}` : "Lire le texte officiel");
+  officiel.addEventListener("click", () => marquer([a], true));
+  corps.append(el("p", { class: "actions-texte" }, officiel, bouton));
+  const n = el("details", { class: "texte", "data-impact": s ? s.importance : "attente", "data-id": a.id }, resume, corps);
+  // Déplier un texte vaut lecture.
+  n.addEventListener("toggle", () => { if (n.open && !estLu(a)) marquer([a], true); });
+  etatLecture(n, a);
+  return n;
 }
 
 function carteSemaine(l, textes, deplier) {
@@ -86,7 +142,9 @@ function carteSemaine(l, textes, deplier) {
   const section = el("section", { class: "semaine", id: `semaine-${l}`, "data-impact": marque, "aria-labelledby": `t-${l}` },
     el("h2", { id: `t-${l}` }, `Semaine du ${periode(l)}`),
     el("p", { class: "infos" }, el("span", {}, `${textes.length} texte${textes.length > 1 ? "s" : ""}`),
-      forts ? el("span", { class: "forte" }, `${forts} à impact fort`) : null, el("span", {}, sources.join(", "))));
+      el("span", { class: "nouveau" }), forts ? el("span", { class: "forte" }, `${forts} à impact fort`) : null,
+      el("span", {}, sources.join(", "))));
+  section.textes = textes;
   const parId = new Map(textes.map((a) => [a.id, a]));
   if (h) {
     section.append(el("h3", {}, h.titre || `Semaine du ${periode(l)}`), el("p", { class: "resume" }, h.resume));
@@ -108,13 +166,16 @@ function carteSemaine(l, textes, deplier) {
   }
   const tous = el("details", { class: "sources" }, el("summary", {}, textes.length > 1 ? `Voir les ${textes.length} textes de la semaine, par source` : "Voir le texte de la semaine"), groupes);
   tous.open = deplier;
-  section.append(tous);
+  const toutLu = el("button", { type: "button", class: "tout-lu lien" }, "Marquer la semaine comme lue");
+  toutLu.addEventListener("click", () => marquer(textes, true));
+  section.append(tous, toutLu);
+  etatSemaine(section);
   return section;
 }
 
 function afficher() {
   const f = lireFiltres(), trouves = filtrer(f);
-  const actifs = f.q || f.champs.length || f.source || f.theme || f.impact || f.periode || f.ecartes;
+  const actifs = f.q || f.champs.length || f.source || f.theme || f.impact || f.periode || f.ecartes || f.nonlus;
   const parSemaine = new Map();
   for (const a of trouves) {
     const l = lundi(a.date);
@@ -129,9 +190,18 @@ function afficher() {
   // Avec un filtre, les textes trouvés sont montrés tout de suite.
   $("#articles").replaceChildren(...lundis.slice(0, limite).map((l) => carteSemaine(l, parSemaine.get(l), Boolean(actifs))));
   $("#plus").hidden = lundis.length <= limite;
+  bilanLecture();
 
   const p = new URLSearchParams([...new FormData(form)].filter(([, v]) => v));
   history.replaceState(null, "", (p.size ? "?" + p : location.pathname) + location.hash);
+}
+
+function bilanLecture() {
+  const neufs = articles.filter((a) => visible(a) && estNouveau(a)).length;
+  const nonLus = articles.filter((a) => visible(a) && !estLu(a));
+  $("#nouveautes").hidden = !neufs;
+  $("#nouveautes").textContent = `${neufs} nouveau${neufs > 1 ? "x" : ""} texte${neufs > 1 ? "s" : ""} depuis votre dernière visite`;
+  $("#tout-lu").hidden = !nonLus.length;
 }
 
 function afficherDates(maximum) {
@@ -159,6 +229,7 @@ function preparer(donnees) {
   options("theme", articles.map((a) => a.synthese?.theme));
   // Sans synthèse, ces deux filtres n'auraient aucun effet.
   for (const nom of ["theme", "impact"]) form.elements[nom].disabled = !articles.some((a) => a.synthese);
+  suivreVisites();
 
   const p = new URLSearchParams(location.search);
   for (const nom of ["q", "source", "theme", "impact", "periode"]) {
@@ -167,12 +238,14 @@ function preparer(donnees) {
     if (c.tagName === "SELECT" && c.selectedIndex < 0) c.value = "";
   }
   form.elements.ecartes.checked = p.has("ecartes");
+  form.elements.nonlus.checked = p.has("nonlus");
   for (const c of form.querySelectorAll("[name=champ]")) c.checked = p.getAll("champ").includes(c.value);
 
   $("#maj").textContent = "Mise à jour le " + new Date(donnees.maj).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" });
-  const pannes = Object.entries(donnees.sources).filter(([, s]) => !s.ok).map(([n]) => n);
+  const pannes = Object.entries(donnees.sources).filter(([, s]) => !s.ok).map(([n, s]) => s.derniere_reussite
+    ? `${n} (dernière collecte réussie le ${new Date(s.derniere_reussite).toLocaleString("fr-FR", { dateStyle: "long", timeStyle: "short" })})` : n);
   $("#alerte").hidden = !pannes.length;
-  $("#alerte").textContent = `Dernière collecte incomplète. Source à consulter directement : ${pannes.join(", ")}.`;
+  $("#alerte").textContent = `Dernière collecte incomplète. ${pannes.length > 1 ? "Sources" : "Source"} à consulter directement : ${pannes.join(", ")}.`;
   afficherDates(4);
   afficher();
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
@@ -193,6 +266,13 @@ $("#toutes").addEventListener("click", () => {
   afficherDates(Infinity);
   document.querySelectorAll("#dates a")[4]?.focus();
 });
+$("#nouveautes").addEventListener("click", () => {
+  form.elements.nonlus.checked = true;
+  limite = PAR_PAGE;
+  afficher();
+  document.querySelector(".semaine .sources")?.setAttribute("open", "");
+});
+$("#tout-lu").addEventListener("click", () => marquer(articles.filter(visible), true));
 $("#effacer").addEventListener("click", () => { form.reset(); limite = PAR_PAGE; afficher(); form.elements.q.focus(); });
 
 fetch("data/articles.json", { cache: "no-cache" })
