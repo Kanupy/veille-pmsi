@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-19T07:59:22+00:00",
+ "maj": "2026-12-19T08:21:43+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T07:41:44+00:00"
+   "derniere_reussite": "2026-12-19T08:01:04+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T07:41:44+00:00"
+   "derniere_reussite": "2026-12-19T08:01:04+00:00"
   },
   "Ministère / BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T07:41:44+00:00"
+   "derniere_reussite": "2026-12-19T08:01:04+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -19,17 +19,203 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T07:41:44+00:00"
+   "derniere_reussite": "2026-12-19T08:01:04+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T07:41:44+00:00"
+   "derniere_reussite": "2026-12-19T08:01:04+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T07:41:44+00:00"
+   "derniere_reussite": "2026-12-19T08:01:04+00:00"
   }
  },
+ "semaines": [
+  {
+   "lundi": "2026-12-14",
+   "synthese": {
+    "titre": "Mise à jour PMSI 2027, radiation codes prothèses et avis HAS sur actes digestifs",
+    "resume": "La semaine est marquée par la publication des programmes de groupage MCO/HAD/SMR pour 2026 et la mise en ligne des GHM 2027 liés à la refonte CMD06K. Parallèlement, l'arrêté du 14 décembre retire plusieurs codes prothèses cardiaques et ORL de la liste des produits pris en charge en sus des forfaits. La HAS valide ou refuse l'inscription de multiples actes digestifs sur la LAP, incluant l'anuscopie haute résolution et l'anoplastie muqueuse, tout en désinscrivant des procédures jugées insuffisantes.",
+    "points_cles": [
+     {
+      "texte": "Publication des programmes de groupage MCO, HAD et SMR pour 2026",
+      "textes": [
+       "693cef3b9fdce017"
+      ]
+     },
+     {
+      "texte": "Mise en ligne des regroupements GHM 2027 liée à la refonte CMD06K",
+      "textes": [
+       "10286f7052471c2f"
+      ]
+     },
+     {
+      "texte": "Radiation de codes prothèses cardiaques, ligaments et implants ORL",
+      "textes": [
+       "e13bebfa72947ab5"
+      ]
+     },
+     {
+      "texte": "Validation par la HAS de l'inscription de l'anuscopie haute résolution sur la LAP",
+      "textes": [
+       "a6b41aeef8840520"
+      ]
+     },
+     {
+      "texte": "Refus d'inscription des techniques d'exérèse de hernie discale sauf PTED",
+      "textes": [
+       "e295ec3d45544761"
+      ]
+     },
+     {
+      "texte": "Désinscriptions multiples : prothèses, myorraphie, injection sous-fissuraire et code HJFD001",
+      "textes": [
+       "e13bebfa72947ab5",
+       "e9f256b920b326ea",
+       "7b613409e98a9e8b",
+       "5bd37c28bec2dbed"
+      ]
+     }
+    ],
+    "actions": [
+     "Accéder aux programmes de groupage MCO/HAD/SMR sur le portail ATIH pour la mise à jour des logiciels.",
+     "Vérifier et mettre à jour les nomenclatures internes pour exclure les codes prothèses radiés.",
+     "Intégrer les nouvelles racines GHM 2027 et les règles CMD06K dans les outils de codage.",
+     "Inscrire l'anuscopie haute résolution et l'anoplastie muqueuse dans les logiciels de facturation.",
+     "Former les équipes cliniques aux indications strictes du PTED et aux nouveaux actes validés."
+    ],
+    "modele": "qwen3.5:4b"
+   },
+   "empreinte": "ad356edc9c3c7c74",
+   "textes": [
+    "5d8739cfd9c62c7a",
+    "597dd402237bcca1",
+    "f7c88083531a9400",
+    "f59513454b2ace1f",
+    "ea2ee6b788d21ab6",
+    "e9f256b920b326ea",
+    "e678f9b1a9d3af50",
+    "e3b4a8ede65c2632",
+    "e295ec3d45544761",
+    "ad7e20ae2a09776a",
+    "a6b41aeef8840520",
+    "9d3753a2875a69cf",
+    "7b613409e98a9e8b",
+    "6d89cd0f90ecbc9f",
+    "69784d7b1377f35c",
+    "5bd37c28bec2dbed",
+    "583a8370a7d2971b",
+    "4f76bbd838f95a77",
+    "3a97e0a4acc64e0f",
+    "b6df58d359bd1a54",
+    "686c72cdd41cdbbc",
+    "2cff43a1bd6fdb1f",
+    "10286f7052471c2f",
+    "e13bebfa72947ab5",
+    "f4f704e8790c415b",
+    "da8804ee4ff47b95",
+    "991df5fe83668d67",
+    "693cef3b9fdce017",
+    "46231e61710d5172"
+   ],
+   "en_attente": 0
+  },
+  {
+   "lundi": "2026-12-07",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "e33f94be9cef50cd",
+    "b18194b91f35c010",
+    "af3b80e14fd8ef25",
+    "984efb1ced7c00ce",
+    "0f2f3ed0ba160705",
+    "f41b9bc09f469480",
+    "d69813d3103010c3",
+    "43a2eb029a60d9b1",
+    "a9d3a7f445e937b0",
+    "50c2a15d19a43d9b",
+    "0dc9dd11e8c5d05b",
+    "fe6787bc74eb9a84",
+    "e51adb446b12becc",
+    "cdd5e6b706f41e32",
+    "949c12004291c763",
+    "549aa88342835746",
+    "4f06effcc935d6ac",
+    "3bab5f680a21d40f",
+    "087b7f3689cd882d",
+    "f90241c5add95c51"
+   ],
+   "en_attente": 4
+  },
+  {
+   "lundi": "2026-11-30",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "09eb784bc8f4cd0b",
+    "a2f39ba9aa09cd00",
+    "478e699ec605c218",
+    "196a17a85bd03707",
+    "c2e45aa4c501c769",
+    "39ffdbf50237d7ba",
+    "368696ac5aafb722",
+    "635916a58494dd06",
+    "ca7970d23871d47d",
+    "81e79ca7a8b11584",
+    "51224d24974755d5"
+   ],
+   "en_attente": 11
+  },
+  {
+   "lundi": "2026-11-23",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "8f94dd3223e65908",
+    "6ac75d9fe767418f",
+    "f220901557facbc1",
+    "235543e53d4b4350",
+    "3c6294de67d3e6bc",
+    "320851f00e86054f",
+    "04104a51c6d446cb"
+   ],
+   "en_attente": 7
+  },
+  {
+   "lundi": "2026-11-16",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "f207eec119b6e15c",
+    "a6a82c7a08dd78f9",
+    "c0b489a3f96faa36"
+   ],
+   "en_attente": 3
+  },
+  {
+   "lundi": "2026-11-02",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "9f1866e4d4173648"
+   ],
+   "en_attente": 1
+  },
+  {
+   "lundi": "2026-10-26",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "f8212bea7841c9a1",
+    "eb7c0c29e407a733",
+    "c1b85a8cfff5375d",
+    "7932daadba43eb54",
+    "319c9066c84d8f9e"
+   ],
+   "en_attente": 5
+  }
+ ],
  "articles": [
   {
    "source": "Journal officiel",
@@ -1192,10 +1378,36 @@
    "url": "https://www.has-sante.fr/jcms/p_4633219/fr/avis-n2026-0072/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-tomographie-par-emission-de-positons-tep-des-glandes-parathyroides-a-la-fluorocholine-couplee-a-une-tomodensitometrie-tdm-sans-injection-de-produit-de-contraste-iode",
    "date": "2026-12-11",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la…",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "b18194b91f35c010",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription TEP parathyroïdes fluorocholine sans contraste",
+    "resume": "La HAS propose l'inscription à la CCAM de la TEP-TDM aux glandes parathyroïdes avec fluorocholine sans produit de contraste iodé. Cette mesure vise à compléter le bilan de localisation préopératoire pour l'hyperparathyroïdie primaire, où le médicament PROSTATEP a un SMR important.",
+    "points_cles": [
+     "Proposition d'inscription à la CCAM (L.162-1-7 CSS)",
+     "Utilisation de la fluorocholine (18F) sans contraste iodé",
+     "Indication : hyperparathyroïdie primaire avérée",
+     "Complémentaire par rapport à la scintigraphie MIBI"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription de l'acte est nécessaire pour la prise en charge du médicament radiopharmaceutique dont le SMR a été validé.",
+    "dates": [],
+    "actions": [
+     "Valider ou refuser l'inscription de l'acte TEP-TDM fluorocholine à la CCAM",
+     "Mettre à jour les logiciels de codage pour intégrer le nouveau code",
+     "Informer les établissements sur les conditions d'utilisation du médicament PROSTATEP",
+     "Préparer la facturation des actes couverts par cet avis"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1203,10 +1415,42 @@
    "url": "https://www.atih.sante.fr/actualites/reformes-dialyse-et-radiotherapie-2027",
    "date": "2026-12-11",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "af3b80e14fd8ef25",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Réformes financement dialyse radiothérapie 2027",
+    "resume": "Les réformes du financement de la dialyse et de la radiothérapie entrent en vigueur le 1er janvier 2027. L'ATIH publie des documents d'accompagnement pour les établissements et éditeurs, ainsi qu'une version provisoire du guide méthodologique MCO 2027.",
+    "points_cles": [
+     "Entrée en vigueur des réformes dialyse et radiothérapie au 1er janvier 2027",
+     "Publication de documents d'accompagnement par l'ATIH pour les établissements et éditeurs",
+     "Mise à jour prévue des pages centrales avec de nouveaux documents à venir",
+     "Publication d'une version provisoire du guide méthodologique MCO 2027",
+     "Lien vers la documentation spécifique dédiée aux réformes dialyse et radiothérapie"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ces changements affectent directement le calcul des recettes et les pratiques de facturation pour ces deux activités majeures.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur des réformes du financement de la dialyse et de la radiothérapie"
+     }
+    ],
+    "actions": [
+     "Accéder aux pages centrales d'accompagnement publiées par l'ATIH",
+     "Consultation de la version provisoire du guide méthodologique MCO 2027",
+     "Surveiller les mises à jour futures des documents d'intérêt",
+     "Intégrer les nouvelles règles de financement dans les processus de codage et facturation"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -1217,7 +1461,29 @@
    "champs": [],
    "id": "984efb1ced7c00ce",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": false,
+    "titre_court": "Approbation HAS projet convention coopération 2027",
+    "resume": "Le collège de la Haute Autorité de santé approuve le projet de convention de coopération pour l'année 2027 entre la HAS et l'Agence technique de l'information sur l'hospitalisation. Cette décision vise à formaliser les conditions générales de passation des contrats avec cette agence.",
+    "points_cles": [
+     "Approbation du projet de convention",
+     "Période concernée : année 2027",
+     "Parties signataires : HAS et ATIH",
+     "Base légale : Code de la sécurité sociale"
+    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "faible",
+    "justification": "Il s'agit d'une information administrative générale sans impact direct sur le codage, la facturation ou les indicateurs hospitaliers.",
+    "dates": [],
+    "actions": [
+     "Suivre la publication du projet au Bulletin officiel de la HAS",
+     "Préparer les modalités d'exécution de la convention pour 2027",
+     "Connaître l'avis de la HAS sur le partenariat avec l'ATIH",
+     "Attendre la signature officielle de la convention"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -1225,10 +1491,37 @@
    "url": "https://www.has-sante.fr/jcms/p_4633202/fr/avis-n2026-0071/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-sequencage-par-methode-de-sanger-en-genetique-constitutionnelle-post-natale-chez-les-apparentes-lors-du-diagnostic-de-maladies-rares",
    "date": "2026-12-11",
    "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez…",
-   "champs": [],
+   "champs": [
+    "Psychiatrie"
+   ],
    "id": "0f2f3ed0ba160705",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription LAP séquençage Sanger apparentés maladies rares",
+    "resume": "Le collège HAS inscrit sur la liste des actes et prestations (LAP) le séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez les apparentés. Cette mesure vise à évaluer les risques génétiques et mettre en place des mesures de prévention ou de soins pour les membres de la famille lorsque l'altération génétique est identifiée chez le patient index.",
+    "points_cles": [
+     "Inscription sur la LAP du séquençage Sanger post-natal chez apparentés",
+     "Contexte : diagnostic familial de maladies rares",
+     "Objectifs : évaluation risque et mesures de prévention/soins",
+     "Base légale : article L. 162-1-7 du code de la sécurité sociale",
+     "Méthode spécifique : séquençage par méthode de Sanger (non SHD)"
+    ],
+    "champs": [
+     "Psychiatrie"
+    ],
+    "theme": "Recueil et transmission",
+    "importance": "faible",
+    "justification": "Information sur l'inscription d'un acte spécifique sans impact direct sur les recettes ou le codage général.",
+    "dates": [],
+    "actions": [
+     "Inscrire le séquençage Sanger chez apparentés sur la LAP",
+     "Préparer les dossiers pour le remboursement selon l'article L. 162-1-7",
+     "Assurer le recueil des données génétiques familiales",
+     "Proposer des mesures de prévention ou de soins si risque identifié"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1241,7 +1534,37 @@
    ],
    "id": "f41b9bc09f469480",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide méthodologique HAD 2027 : mise en ligne provisoire",
+    "resume": "Le guide méthodologique de production des recueils d'information standardisés pour l'hospitalisation à domicile est mis en ligne sous forme provisoire. Il s'agit de la version applicable au 1er janvier 2027, annexe de l'arrêté du 23 décembre 2016 modifié.",
+    "points_cles": [
+     "Mise en ligne de la version provisoire du guide méthodologique HAD 2027",
+     "Application effective prévue au 1er janvier 2027",
+     "Le document est une annexe de l'arrêté du 23 décembre 2016 modifié",
+     "Les modifications par rapport à la version 2026 sont signalées par un surlignage jaune",
+     "Destiné aux établissements d'hospitalisation à domicile pour le recueil et le traitement des données"
+    ],
+    "champs": [
+     "HAD"
+    ],
+    "theme": "Recueil et transmission",
+    "importance": "moyenne",
+    "justification": "Le texte présente uniquement la mise en ligne d'une version provisoire sans indiquer de changement majeur sur les règles de codage ou de facturation.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Application effective du nouveau guide méthodologique"
+     }
+    ],
+    "actions": [
+     "Suivre les modifications signalées par surlignage jaune pour la version 2026",
+     "Préparer l'application des nouvelles règles de recueil au 1er janvier 2027",
+     "Vérifier la conformité du traitement des données avec l'arrêté modifié du 23 décembre 2016",
+     "Utiliser le guide pour produire les recueils d'information standardisés HAD"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1254,7 +1577,37 @@
    ],
    "id": "d69813d3103010c3",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide méthodologique MCO 2027 : mise en ligne provisoire",
+    "resume": "Le guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en MCO applicable le 1er janvier 2027 a été mis en ligne. Ce document, annexe de l'arrêté du 23 décembre 2016, présente les modifications par rapport à la version 2026 sous forme de surlignage jaune.",
+    "points_cles": [
+     "Mise en ligne de la version provisoire du guide MCO 2027",
+     "Application prévue au 1er janvier 2027",
+     "Base légale : arrêté du 23 décembre 2016",
+     "Signalisation des modifications par surlignage jaune",
+     "Document annexe aux règles de recueil et transmission d'activité"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Ce document définit les règles de codage et de facturation pour l'exercice 2027, impactant directement le recueil et la transmission des données.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Application du nouveau guide méthodologique MCO 2027"
+     }
+    ],
+    "actions": [
+     "Suivre les modifications signalées par surlignage jaune pour mettre à jour les logiciels de codage",
+     "Préparer la production des données d'activité selon les nouvelles règles applicables en 2027",
+     "Vérifier la conformité du recueil et de la transmission des informations MCO",
+     "Conformer les processus de facturation aux évolutions décrites dans le guide"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1263,11 +1616,46 @@
    "date": "2026-12-10",
    "extrait": "La version 2027 du catalogue CSAR présente un certain nombre d’ajustements mineurs par rapport à la version 2026 : modification de la liste des intervenants attendus pour 7 actes Ce catalogue est divisé en deux principales parties : Le guide de codage CSAR Le fichier associé Aucune nouveauté n’est…",
    "champs": [
+    "MCO",
     "SMR"
    ],
    "id": "43a2eb029a60d9b1",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Mise en ligne CSAR 2027 : changement de nomenclature effective",
+    "resume": "Le catalogue CSAR 2027 est mis en ligne le 10 décembre 2026 avec des ajustements mineurs. À partir du 1er janvier 2027, le CSAR devient la nomenclature obligatoire pour le codage des actes de réadaptation, remplaçant le CSARR qui ne sera plus pris en compte par le groupage après le 27 juin 2027.",
+    "points_cles": [
+     "Mise en ligne du catalogue CSAR 2027 le 10/12/26",
+     "Le CSAR devient la nomenclature de référence effective au 01/01/27",
+     "Le CSARR reste utilisable uniquement jusqu'au 27/06/27",
+     "Utilisation du CSARR après le 27/06/27 entraîne un groupage en erreur (CM90)",
+     "GMT attribué sera 9999 pour les actes mal codés après la date limite"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Le changement de nomenclature affecte directement le recueil, le groupage et les recettes via des erreurs de traitement.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur du CSAR comme nomenclature de référence"
+     },
+     {
+      "date": "2027-06-27",
+      "objet": "Date limite pour l'utilisation dérogatoire du CSARR"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les logiciels et processus de codage pour utiliser le CSAR 2027",
+     "Vérifier la date de réalisation des actes de réadaptation en cours",
+     "Coder impérativement avec le CSAR tous les actes réalisés après le 27/06/27",
+     "Prévenir les équipes cliniques du risque de groupage en erreur (CM90) et GMT 9999"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "Ministère / BO Santé",
@@ -1275,10 +1663,37 @@
    "url": "https://sante.gouv.fr/les-indicateurs-de-vigilance-en-chirurgie-de-nouveaux-outils-au-service-de-la-qualite-et-de-la-securite-des-soins",
    "date": "2026-12-09",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "a9d3a7f445e937b0",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Nouveaux indicateurs de vigilance chirurgicale disponibles",
+    "resume": "La DGOS, la HAS et l'ATIH mettent à disposition des résultats d'indicateurs de vigilance en chirurgie (IVC) pour améliorer la qualité et la sécurité des soins. Ces cinq nouveaux outils analysent spécifiquement les risques post-opératoires comme les réhospitalisations ou les infections, complétant ainsi les indicateurs existants. Ils visent à aider les équipes à identifier des situations méritant d'être interrogées sans dresser de palmarès entre établissements.",
+    "points_cles": [
+     "Les IVC portent sur la réadmission à 3 jours (ambulatoire), la réhospitalisation à 7 jours, la mortalité à 30 jours, les infections et les hémorragies.",
+     "Ces indicateurs s'inscrivent dans la réforme des autorisations d'activités de soins initiée en 2021.",
+     "Ils permettent aux établissements d'analyser finement leurs pratiques et de travailler à des mesures correctrices.",
+     "L'objectif est d'améliorer la qualité sans juger directement les établissements ni créer de classement.",
+     "Les résultats sont calculés annuellement et servent de signaux d'alerte pour le dialogue avec l'ARS."
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Qualité et indicateurs",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'un outil d'aide à la décision pour l'amélioration continue des pratiques, sans impact direct sur le codage, la facturation ou les recettes.",
+    "dates": [],
+    "actions": [
+     "Accéder aux résultats des deux premiers indicateurs sur la plateforme sécurisée depuis le 7 décembre 2026.",
+     "Analyser les pratiques chirurgicales à la lumière des résultats disponibles pour identifier des situations méritant d'être interrogées.",
+     "Mettre en œuvre des mesures correctrices basées sur l'analyse des indicateurs de vigilance.",
+     "Utiliser ces outils pour nourrir le dialogue avec l'Agence Régionale de Santé (ARS)."
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1291,7 +1706,37 @@
    ],
    "id": "50c2a15d19a43d9b",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide SMR 2027 publié provisoirement pour application janvier",
+    "resume": "L'ATIH a mis en ligne la version provisoire du Guide méthodologique de production des informations relatives à l'activité médicale applicable aux soins médicaux et de réadaptation. Ce document, qui entre en vigueur le 1er janvier 2027, signale les modifications par rapport à la version 2026 via un surlignage jaune.",
+    "points_cles": [
+     "Publication de la version provisoire du Guide SMR 2027",
+     "Champ d'application : soins médicaux et réadaptation",
+     "Date d'entrée en vigueur : 1er janvier 2027",
+     "Méthode de signalation des modifications : surlignage jaune",
+     "Aucune date précise de mise à jour future fournie dans le texte"
+    ],
+    "champs": [
+     "SMR"
+    ],
+    "theme": "Recueil et transmission",
+    "importance": "forte",
+    "justification": "Le document définit les règles méthodologiques pour la production des données d'activité, impactant directement le recueil et la qualité des informations transmises.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Application du nouveau guide méthodologique SMR"
+     }
+    ],
+    "actions": [
+     "Suivre les modifications signalées par surlignage jaune dans le document provisoire",
+     "Préparer la mise en conformité des processus de recueil d'activité pour 2027",
+     "Valider l'intégration des nouvelles règles dans les logiciels de codage et facturation",
+     "Assurer la formation du personnel concerné par les changements méthodologiques"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1299,10 +1744,41 @@
    "url": "https://www.atih.sante.fr/actualites/ccam-descriptive-au-format-nx-v8500",
    "date": "2026-12-09",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD"
+   ],
    "id": "0dc9dd11e8c5d05b",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Mise en ligne du fichier CCAM descriptive format NX V8500",
+    "resume": "L'ATIH publie le 9 décembre 2026 le fichier de la CCAM descriptive au format NX V8500. Ce document technique s'applique aux secteurs HAD, MCO, PSY et SMR.",
+    "points_cles": [
+     "Publication du fichier CCAM descriptive",
+     "Format technique NX V8500",
+     "Secteurs concernés : HAD, MCO, PSY, SMR",
+     "Date de publication : 09/12/2026",
+     "Accès via lien fourni sur la page"
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une mise à jour technique de référence pour le codage, sans impact direct sur les recettes ou la facturation immédiate.",
+    "dates": [],
+    "actions": [
+     "Accéder au lien fourni pour télécharger le fichier",
+     "Intégrer la nouvelle nomenclature dans les logiciels de codage",
+     "Vérifier l'impact sur les dossiers existants des secteurs concernés",
+     "Mettre à jour les bases de données internes"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -1310,10 +1786,46 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202037",
    "date": "2026-12-08",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "fe6787bc74eb9a84",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Radiation de ZEVALIN du code des spécialités hospitalières",
+    "resume": "L'arrêté du 3 décembre 2026 retire la spécialité ZEVALIN (ibritumomab tiuxétan) de la liste des médicaments facturables en sus des prestations d'hospitalisation. Cette décision s'inscrit dans le cadre de l'arrêt définitif de commercialisation et de la cessation de validité de l'autorisation de mise sur le marché, effective depuis le 4 janvier 2024.",
+    "points_cles": [
+     "Radiation de ZEVALIN du code des spécialités hospitalières",
+     "Cessation de validité de l'autorisation de mise sur le marché depuis le 4 janvier 2024",
+     "Entrée en vigueur de la radiation au 1er janvier 2027",
+     "Application pour l'ensemble des indications thérapeutiques",
+     "Publication du texte et de son annexe au Journal officiel"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "faible",
+    "justification": "Il s'agit d'une information administrative concernant la suppression d'un produit spécifique sans impact sur les processus globaux de codage ou de facturation.",
+    "dates": [
+     {
+      "date": "2024-01-04",
+      "objet": "Cessation de validité de l'autorisation de mise sur le marché de ZEVALIN"
+     },
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur de la radiation du code des spécialités hospitalières"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les logiciels de codage pour exclure ZEVALIN du code 3400892585048",
+     "Informer les équipes cliniques et pharmaceutiques de la disparition du produit",
+     "Vérifier les dossiers en cours pour s'assurer qu'aucune facturation n'est basée sur ce produit",
+     "Documenter l'arrêt commercialisation dans les registres internes"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -1321,10 +1833,39 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201981",
    "date": "2026-12-08",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "SMR",
+    "HAD"
+   ],
    "id": "e51adb446b12becc",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Arrêté fixant les montants de reversement HAD et dépendance",
+    "resume": "L'arrêté du 3 décembre 2026 modifie l'imputation des financements sur le concours de la sécurité sociale pour les départements participants à l'expérimentation fusion SOINS-DÉPENDANCE. Il remplace les montants provisionnels par des valeurs définitives et met à jour l'annexe technique relative aux reversements annuels.",
+    "points_cles": [
+     "Remplacement des montants provisionnels par des montants définitifs",
+     "Mise à jour de l'annexe fixant les imputations sur le concours",
+     "Application pour les départements participants à l'expérimentation fusion",
+     "Base légale : Loi 2023-1250 et décret 2025-938",
+     "Validation par les conseils des caisses de sécurité sociale"
+    ],
+    "champs": [
+     "SMR",
+     "HAD"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte modifie directement les recettes financières des établissements via le reversement sur le concours de la sécurité sociale.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les dossiers financiers des départements participants avec les nouveaux montants",
+     "Remplacer l'annexe précédente par celle jointe au présent arrêté",
+     "Vérifier l'imputation exacte sur le concours de la sécurité sociale pour chaque établissement",
+     "Conduire les opérations de reversement selon les nouvelles modalités"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -1332,10 +1873,42 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202051",
    "date": "2026-12-08",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "cdd5e6b706f41e32",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Radiation de deux spécialités radiopharmaceutiques en 2027",
+    "resume": "Un arrêté du 3 décembre 2026 ordonne la radiation de deux spécialités YTTRIGA du code UCD. Cette décision s'inscrit dans le cadre des critères d'évaluation du service médical rendu par rapport à YTRACIS®.",
+    "points_cles": [
+     "Radiation effective au 1er janvier 2027",
+     "Deux spécialités YTTRIGA concernées (3ml et 10ml)",
+     "Absence d'évaluation SMR favorable comparée à YTRACIS",
+     "Application de l'article R. 162-37-4 du CSS",
+     "Radiation pour l'ensemble des indications thérapeutiques"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Contrôle et facturation",
+    "importance": "faible",
+    "justification": "L'impact sur le recueil ou la facturation quotidienne est limité à deux spécialités spécifiques.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur des radiations"
+     }
+    ],
+    "actions": [
+     "Vérifier la disponibilité du code UCD 3400894062066 et 3400894062127 pour mise à jour",
+     "Mettre à jour les logiciels de codage hospitalier",
+     "Informer les équipes cliniques des nouvelles disponibilités thérapeutiques",
+     "Surveiller l'impact sur le volume de facturation en sus d'hospitalisation"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "ATIH",
@@ -1348,7 +1921,25 @@
    ],
    "id": "949c12004291c763",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Publication référentiels coûts ENC MCO 2024 sur Data Essentiel",
+    "resume": "L'ATIH a publié les nouveaux référentiels de coûts moyens par GHM/GHS pour l'activité MCO en 2024. Ces données, issues d'un échantillon d'établissements et redressées via le PMSI, sont désormais accessibles sur le site Data Essentiel qui remplace ScanSanté.",
+    "points_cles": [
+     "L'ATIH publie les référentiels de coûts MCO 2024",
+     "Les coûts sont calculés sur un échantillon d'établissements",
+     "Les données sont redressées grâce au PMSI",
+     "Le site Data Essentiel remplace maintenant ScanSanté",
+     "Des jeux de données détaillés par postes de coût sont disponibles"
+    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "moyenne",
+    "justification": "",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "HAS",
@@ -1356,10 +1947,37 @@
    "url": "https://www.has-sante.fr/jcms/p_4630234/fr/avis-n2026-0069/ac/seap-du-3-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-du-sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-des-immunomodulateurs-immunosuppresseurs-et-anti-infectieux",
    "date": "2026-12-08",
    "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des…",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "549aa88342835746",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription du séquençage génétique pour l'azathioprine sur la liste des actes",
+    "resume": "La HAS donne un avis favorable à l'inscription de l'acte de séquençage haut débit ciblé en pharmacogénétique pour le traitement par azathioprine, tacrolimus et voriconazole. Le génotypage des gènes TPMT et NUDT15 devient obligatoire avant l'initiation du traitement chez tous les patients, y compris les femmes en âge de procréer.",
+    "points_cles": [
+     "Avis favorable HAS n°2026.0069/AC/SEAP du 3 décembre 2026",
+     "Inscription sur la liste des actes L.162-1-7 du code de la sécurité sociale",
+     "Génotypage obligatoire avant traitement par azathioprine, tacrolimus ou voriconazole",
+     "Identification des variants génétiques TPMT et NUDT15 pour prévenir la toxicité",
+     "Application aux enfants, adultes et femmes en âge de procréer atteintes de maladies systémiques"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "L'inscription de cet acte sur la liste des prestations modifie le recueil, le codage et les recettes en rendant le test obligatoire avant prescription.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les listes d'actes et prestations pour inclure le séquençage ciblé en pharmacogénétique",
+     "Former le personnel médical et biologique sur les gènes TPMT et NUDT15 et leurs allèles clés",
+     "Intégrer l'exigence de génotypage obligatoire dans les protocoles de prescription d'azathioprine, tacrolimus et voriconazole",
+     "Mettre en conformité les logiciels de gestion des dossiers patients pour le recueil et le codage de cet acte"
+    ],
+    "modele": "qwen3.5:4b"
+   }
   },
   {
    "source": "Journal officiel",

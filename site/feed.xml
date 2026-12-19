@@ -4,426 +4,55 @@
     <title>Veille PMSI</title>
     <link>https://kanupy.github.io/veille-pmsi</link>
     <language>fr</language>
-    <description>Textes et actualités PMSI, avec synthèse automatique</description>
+    <description>Synthèse hebdomadaire des textes et actualités PMSI</description>
     <item>
-      <title>[Impact fort] Journal officiel : Décret 2026-1210 actualise le financement et la transmission des données</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060</link>
-      <guid isPermaLink="false">597dd402237bcca1</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Ce décret modifie les textes réglementaires pour aligner le financement des établissements de santé sur la loi de financement 2026. Il renforce la transmission et la valorisation des données d'activité vers les ARS avec possibilité de contrôle et régularisations financières. Des ajustements rédactionnels sont apportés aux groupements de coopération sanitaire et la pénalité liée aux indicateurs de qualité est supprimée.</description>
+      <title>Semaine du 14 au 20 décembre 2026 : Mise à jour PMSI 2027, radiation codes prothèses et avis HAS sur actes digestifs</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-12-14</link>
+      <guid isPermaLink="false">semaine-2026-12-14</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;La semaine est marquée par la publication des programmes de groupage MCO/HAD/SMR pour 2026 et la mise en ligne des GHM 2027 liés à la refonte CMD06K. Parallèlement, l&amp;#x27;arrêté du 14 décembre retire plusieurs codes prothèses cardiaques et ORL de la liste des produits pris en charge en sus des forfaits. La HAS valide ou refuse l&amp;#x27;inscription de multiples actes digestifs sur la LAP, incluant l&amp;#x27;anuscopie haute résolution et l&amp;#x27;anoplastie muqueuse, tout en désinscrivant des procédures jugées insuffisantes.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060'&gt;Décret 2026-1210 actualise le financement et la transmission des données&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640951/fr/avis-n2026-0083/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale'&gt;HAS valide l&amp;#x27;inscription d&amp;#x27;un examen proctologique sous anesthésie&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640775/fr/avis-n2026-0075/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-obturation-d-un-trajet-de-fistule-anale-sans-destruction-de-sa-paroi-par-injection-instillation-locale-dans-le-trajet-d-un-agent-physique-ou-biologique'&gt;Avis HAS défavorable à l&amp;#x27;inscription d&amp;#x27;une obturation fistule anale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/indicateurs-de-vigilance-en-chirurgie-informations'&gt;ATIH lance 5 indicateurs de vigilance en chirurgie&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4641006/fr/avis-n2026-0080/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-retro-anale-des-muscles-elevateurs-de-l-anus'&gt;Désinscription HAS du code LAP myorraphie rétro-anale 2026&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640836/fr/avis-n2026-0077/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-traitement-d-un-sinus-pilonidal-perineo-fessier-par-excision-d-une-ou-plusieurs-fossettes-cutanees-puis-curetage-et-sclerose-du-ou-des-kystes-sous-jacents-avec-ou-sans-procede-physique-laser-ou-autre'&gt;Avis HAS défavorable à l&amp;#x27;inscription d&amp;#x27;un acte chirurgical spécifique&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/programme-de-groupage-mcohadsmr-2027'&gt;Publication des programmes de groupage MCO HAD SMR 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4641596/fr/avis-n2026-0092/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-chirurgie-d-exerese-d-une-hernie-discale-lombaire-par-endoscopie'&gt;HAS refuse l&amp;#x27;inscription LAP pour la chirurgie lombaire endoscopique sauf PTED&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640796/fr/avis-n2026-0076/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-posterieure-de-la-musculeuse-par-voie-anale'&gt;Avis HAS défavorable à l&amp;#x27;inscription d&amp;#x27;un acte chirurgie digestive&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640702/fr/avis-n2026-0089/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-anuscopie-haute-resolution'&gt;HAS valide l&amp;#x27;inscription de l&amp;#x27;anuscopie haute résolution sur la LAP&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques'&gt;Inscription LAP endomicroscopie confocale pancréas HAS avis&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640990/fr/avis-n2026-0079/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-injection-sous-fissuraire-de-l-anus'&gt;Désinscription HAS injection sous-fissuraire anus service insuffisant&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640863/fr/avis-n2026-0078/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-thermoablation-hemorroidaire-par-radiofrequence-ou-laser'&gt;Avis HAS défavorable à l&amp;#x27;inscription LAP thermoablation hémorroïdaire&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640687/fr/avis-n2026-0088/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-recouvrement-ou-elargissement-du-canal-anal-par-abaissement-d-un-lambeau-muqueux-rectal-anoplastie-muqueuse'&gt;HAS valide l&amp;#x27;inscription de l&amp;#x27;anoplastie muqueuse sur la LAP&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4641036/fr/avis-n2026-0081/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-anterieure-de-la-musculeuse-par-voie-anale-avec-anoplastie-muqueuse-posterieure'&gt;Désinscription HAS du code HJFD001 pour obscurité&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4640744/fr/avis-n2026-0074/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-interruption-par-resection-entre-deux-ligatures-du-trajet-d-une-fistule-anale-par-un-abord-inter-sphincterien-lift'&gt;Inscription du codage LIFT sur la LAP par la HAS&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/fonctions-groupages-mcohadsmr-2027'&gt;Mise à jour des fonctions groupages MCO HAD SMR pour l&amp;#x27;année 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4641024/fr/avis-n2026-0082/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-pre-anale-et-retro-anale-des-muscles-elevateurs-de-l-anus'&gt;Désinscription HAS du codage LAP myorraphie pré-anale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/synthese-activite-urgences-2025'&gt;Synthèse activité urgences 2025 : hausse limitée mais gravité accrue&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273284'&gt;Arrêté ajoute implants mammaires aux prestations hospitalières&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-17-12-26-fichier-ghpc'&gt;Mise à jour du fichier GHPC pour le guide HAD 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/regroupement-ghm-en-2027#section-mise-en-ligne-du-17-12-2026'&gt;Mise en ligne des regroupements GHM 2027 liée à la refonte CMD06K&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260469'&gt;Radiation de codes prothèses cardiaques et ligaments&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/fonctions-groupages-mcohadsmr-2026'&gt;Publication des fonctions groupages MCO HAD SMR pour l&amp;#x27;année 2026&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Ministère / BO Santé : &lt;a href='https://bulletins-officiels.social.gouv.fr/note-dinformation-ndeg-dgspp22026179-du-11-decembre-2026-relative-lenquete-achat-et-consommation-des-medicaments-lhopital-menee-par-lagence-technique-de-linformation-sur-lhospitalisation-atih'&gt;Enquête achat consommation médicaments hôpital 2026 ATIH&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-psychiatrie-2027#section-mise-en-ligne-du-15-12-26-version-provisoire-nbsp'&gt;Guide Méthodologique Psychiatrie 2027 disponible provisoirement&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/programme-de-groupage-mcohadsmr-2026'&gt;Publication des programmes de groupage MCO HAD SMR 2026&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/campagne-pmsi-2027-mise-en-ligne-des-publications'&gt;Campagne PMSI 2027 : mise en ligne des guides méthodologiques&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>[Impact fort] HAS : HAS valide l'inscription d'un examen proctologique sous anesthésie</title>
-      <link>https://www.has-sante.fr/jcms/p_4640951/fr/avis-n2026-0083/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale</link>
-      <guid isPermaLink="false">f7c88083531a9400</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS donne un avis favorable à l'inscription sur la liste des actes et prestations (LAP) du code de la sécurité sociale pour l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale. Cette inscription s'applique aux patients pour lesquels un examen proctologique en consultation sans anesthésie est impossible à réaliser, dans les conditions des recommandations de la SFAR.</description>
+      <title>Semaine du 7 au 13 décembre 2026</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-12-07</link>
+      <guid isPermaLink="false">semaine-2026-12-07</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Synthèse de la semaine en préparation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4633235/fr/avis-n2026-0073/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-des-actes-d-amplification-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes'&gt;Inscription des TAAN sur la LAP pour les migrants primo-arrivants&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4633219/fr/avis-n2026-0072/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-tomographie-par-emission-de-positons-tep-des-glandes-parathyroides-a-la-fluorocholine-couplee-a-une-tomodensitometrie-tdm-sans-injection-de-produit-de-contraste-iode'&gt;Inscription TEP parathyroïdes fluorocholine sans contraste&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/reformes-dialyse-et-radiotherapie-2027'&gt;Réformes financement dialyse radiothérapie 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4633202/fr/avis-n2026-0071/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-sequencage-par-methode-de-sanger-en-genetique-constitutionnelle-post-natale-chez-les-apparentes-lors-du-diagnostic-de-maladies-rares'&gt;Inscription LAP séquençage Sanger apparentés maladies rares&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-10-12-26-version-provisoire-nbsp'&gt;Guide méthodologique HAD 2027 : mise en ligne provisoire&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-mco-2027#section-mise-en-ligne-du-10-12-26-nbsp-version-provisoire-nbsp'&gt;Guide méthodologique MCO 2027 : mise en ligne provisoire&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/csar-2027#section-mise-en-ligne-du-10-12-26-nbsp'&gt;Mise en ligne CSAR 2027 : changement de nomenclature effective&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Ministère / BO Santé : &lt;a href='https://sante.gouv.fr/les-indicateurs-de-vigilance-en-chirurgie-de-nouveaux-outils-au-service-de-la-qualite-et-de-la-securite-des-soins'&gt;Nouveaux indicateurs de vigilance chirurgicale disponibles&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-smr-2027#section-mise-en-ligne-09-12-26-version-provisoire-nbsp'&gt;Guide SMR 2027 publié provisoirement pour application janvier&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/ccam-descriptive-au-format-nx-v8500'&gt;Mise en ligne du fichier CCAM descriptive format NX V8500&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202037'&gt;Radiation de ZEVALIN du code des spécialités hospitalières&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201981'&gt;Arrêté fixant les montants de reversement HAD et dépendance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202051'&gt;Radiation de deux spécialités radiopharmaceutiques en 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/referentiels-de-couts-enc-mco-2024-publication'&gt;Publication référentiels coûts ENC MCO 2024 sur Data Essentiel&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4630234/fr/avis-n2026-0069/ac/seap-du-3-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-du-sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-des-immunomodulateurs-immunosuppresseurs-et-anti-infectieux'&gt;Inscription du séquençage génétique pour l&amp;#x27;azathioprine sur la liste des actes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202020'&gt;Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202002'&gt;Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/medicament-en-aap-aac-et-cpc-ex-atu-et-post-atu#section-mise-en-ligne-du-08-12-26-mise-a-jour-des-referentiels-aap-aac-medatu'&gt;Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/node/6/transmission-druides-m11-2026'&gt;Transmission DRUIDES M11 2026&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>HAS : Avis HAS défavorable à l'inscription d'une obturation fistule anale</title>
-      <link>https://www.has-sante.fr/jcms/p_4640775/fr/avis-n2026-0075/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-obturation-d-un-trajet-de-fistule-anale-sans-destruction-de-sa-paroi-par-injection-instillation-locale-dans-le-trajet-d-un-agent-physique-ou-biologique</link>
-      <guid isPermaLink="false">f59513454b2ace1f</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) de l'obturation d'un trajet de fistule anale par injection locale, sauf en cas d'utilisation de colle de fibrine. Cet avis s'applique aux injections d'agents physiques ou biologiques autres que la colle de fibrine, jugées insuffisamment évaluées techniquement.</description>
+      <title>Semaine du 30 novembre au 6 décembre 2026</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-11-30</link>
+      <guid isPermaLink="false">semaine-2026-11-30</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Synthèse de la semaine en préparation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194716'&gt;Arrêté du 4 décembre 2026 pris en application de l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale et modifiant l&amp;#x27;arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l&amp;#x27;article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d&amp;#x27;hospitalisation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHP : &lt;a href='https://fhp.fr/edito-de-lamine-gharbi-president-de-la-fhp-plfss-lenjeu-de-la-copie-finale/'&gt;Édito de Lamine Gharbi (Président de la FHP) – PLFSS, l’enjeu de la copie finale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181990'&gt;Arrêté du 1er décembre 2026 modifiant l&amp;#x27;arrêté du 8 juin 2026 fixant pour l&amp;#x27;année 2026 le montant des crédits attribués aux agences régionales de santé au titre du fonds d&amp;#x27;intervention régional et le montant des transferts prévus à l&amp;#x27;article L. 174-1-2 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182010'&gt;Arrêté du 2 décembre 2026 fixant pour l&amp;#x27;année 2026 le montant des dotations régionales mentionnées aux 1°, 3°, 5°, 6° et 8° de l&amp;#x27;article R. 162-31-1 du code de la sécurité sociale, aux articles L. 162-22-8-2, R. 162-32-2, R. 162-33-17 et R. 162-34-4 du code de la sécurité sociale, ainsi que le montant des transferts prévus à l&amp;#x27;article L. 174-1-2 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177591'&gt;Arrêté du 2 décembre 2026 pris en application de l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale et modifiant l&amp;#x27;arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l&amp;#x27;article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d&amp;#x27;hospitalisation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177550'&gt;Arrêté du 1er décembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/actualites/rtc-2026-preparer-sa-campagne'&gt;RTC 2026 - Préparer sa campagne&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175353'&gt;Arrêté du 1er décembre 2026 modifiant l&amp;#x27;arrêté du 23 octobre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168408'&gt;Arrêté du 24 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168477'&gt;Décision du 3 novembre 2026 de l&amp;#x27;Union nationale des caisses d&amp;#x27;assurance maladie relative à la liste des actes et prestations pris en charge par l&amp;#x27;assurance maladie&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168394'&gt;Arrêté du 23 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
     <item>
-      <title>ATIH : ATIH lance 5 indicateurs de vigilance en chirurgie</title>
-      <link>https://www.atih.sante.fr/actualites/indicateurs-de-vigilance-en-chirurgie-informations</link>
-      <guid isPermaLink="false">ea2ee6b788d21ab6</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH produit avec la DGOS et la HAS cinq nouveaux indicateurs de vigilance en chirurgie pour améliorer la sécurité des soins. Deux indicateurs sont déjà disponibles depuis le 7 décembre sur les plateformes eTransfert et DATA Expert, tandis que les trois autres seront prochainement mis à disposition.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : Désinscription HAS du code LAP myorraphie rétro-anale 2026</title>
-      <link>https://www.has-sante.fr/jcms/p_4641006/fr/avis-n2026-0080/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-retro-anale-des-muscles-elevateurs-de-l-anus</link>
-      <guid isPermaLink="false">e9f256b920b326ea</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a donné un avis favorable à la désinscription du code HKCA002 (myorraphie rétro-anale) de la liste des actes et prestations. Cette décision repose sur l'évaluation technologique qualifiant le service rendu comme insuffisant.</description>
-    </item>
-    <item>
-      <title>HAS : Avis HAS défavorable à l'inscription d'un acte chirurgical spécifique</title>
-      <link>https://www.has-sante.fr/jcms/p_4640836/fr/avis-n2026-0077/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-traitement-d-un-sinus-pilonidal-perineo-fessier-par-excision-d-une-ou-plusieurs-fossettes-cutanees-puis-curetage-et-sclerose-du-ou-des-kystes-sous-jacents-avec-ou-sans-procede-physique-laser-ou-autre</link>
-      <guid isPermaLink="false">e678f9b1a9d3af50</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) du traitement d'un sinus pilonidal périnéo-fessier par excision, curetage et sclérose. Cette décision repose sur le service attendu insuffisant lorsque la sclérose utilise des procédés physiques autres que le laser ou des agents chimiques/biologiques.</description>
-    </item>
-    <item>
-      <title>ATIH : Publication des programmes de groupage MCO HAD SMR 2027</title>
-      <link>https://www.atih.sante.fr/actualites/programme-de-groupage-mcohadsmr-2027</link>
-      <guid isPermaLink="false">e3b4a8ede65c2632</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH publie les documents officiels relatifs aux nouveaux programmes de groupage pour les secteurs MCO, HAD et SMR en 2027. Ces ressources techniques sont disponibles sur le site officiel pour permettre la mise à jour des logiciels d'établissement.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : HAS refuse l'inscription LAP pour la chirurgie lombaire endoscopique sauf PTED</title>
-      <link>https://www.has-sante.fr/jcms/p_4641596/fr/avis-n2026-0092/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-chirurgie-d-exerese-d-une-hernie-discale-lombaire-par-endoscopie</link>
-      <guid isPermaLink="false">e295ec3d45544761</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a donné un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) de trois techniques d'exérèse de hernie discale lombaire par endoscopie (UBET, PIED, UBEI). Seul l'acte PTED peut être inscrit sous réserve du respect de conditions strictes relatives au cadre programmé et aux indications cliniques.</description>
-    </item>
-    <item>
-      <title>HAS : Avis HAS défavorable à l'inscription d'un acte chirurgie digestive</title>
-      <link>https://www.has-sante.fr/jcms/p_4640796/fr/avis-n2026-0076/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-posterieure-de-la-musculeuse-par-voie-anale</link>
-      <guid isPermaLink="false">ad7e20ae2a09776a</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) du code de la sécurité sociale pour une résection rectale spécifique. Cette décision repose sur un service attendu jugé insuffisant selon le rapport d'évaluation technologique publié simultanément.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : HAS valide l'inscription de l'anuscopie haute résolution sur la LAP</title>
-      <link>https://www.has-sante.fr/jcms/p_4640702/fr/avis-n2026-0089/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-anuscopie-haute-resolution</link>
-      <guid isPermaLink="false">a6b41aeef8840520</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS donne un avis favorable à l'inscription de l'anuscopie haute résolution sur la liste des actes et prestations (LAP) du code de la sécurité sociale. Cet acte est destiné au guidage de la recherche initiale chez les patients avec test HPV16 anal positif et anomalies cytologiques, ainsi qu'au traitement et suivi des lésions précancéreuses anales de haut grade.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : Inscription LAP endomicroscopie confocale pancréas HAS avis</title>
-      <link>https://www.has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques</link>
-      <guid isPermaLink="false">9d3753a2875a69cf</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>La HAS donne un avis favorable à l'inscription de l'endomicroscopie confocale sur la liste des actes et prestations (LAP) du code de la sécurité sociale. Cet acte, classé en service attendu suffisant avec amélioration du service attendu de niveau IV, s'adresse aux tumeurs kystiques pancréatiques ≥ 2 cm dont la caractérisation reste indéterminée après les examens d'imagerie et d'écho-endoscopie standards. Son recours est réservé aux situations où le diagnostic impacte significativement la prise en charge, posé en réunion de concertation pluridisciplinaire (RCP) bilio-pancréatique.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : Désinscription HAS injection sous-fissuraire anus service insuffisant</title>
-      <link>https://www.has-sante.fr/jcms/p_4640990/fr/avis-n2026-0079/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-injection-sous-fissuraire-de-l-anus</link>
-      <guid isPermaLink="false">7b613409e98a9e8b</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS valide la désinscription du code LAP pour l'injection sous-fissuraire de l'anus au titre du service rendu insuffisant. Cette décision s'appuie sur un rapport d'évaluation technologique favorable et répond à une saisine des professionnels.</description>
-    </item>
-    <item>
-      <title>HAS : Avis HAS défavorable à l'inscription LAP thermoablation hémorroïdaire</title>
-      <link>https://www.has-sante.fr/jcms/p_4640863/fr/avis-n2026-0078/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-thermoablation-hemorroidaire-par-radiofrequence-ou-laser</link>
-      <guid isPermaLink="false">6d89cd0f90ecbc9f</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a rendu un avis défavorable à l'inscription sur la liste des actes et prestations (LAP) de la thermoablation hémorroïdaire par radiofréquence, jugée insuffisamment attendue. Aucun avis n'est possible concernant la technique par laser en l'absence d'évaluation du dispositif médical concerné.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : HAS valide l'inscription de l'anoplastie muqueuse sur la LAP</title>
-      <link>https://www.has-sante.fr/jcms/p_4640687/fr/avis-n2026-0088/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-recouvrement-ou-elargissement-du-canal-anal-par-abaissement-d-un-lambeau-muqueux-rectal-anoplastie-muqueuse</link>
-      <guid isPermaLink="false">69784d7b1377f35c</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a donné un avis favorable à l'inscription du recouvrement ou élargissement du canal anal par abaissement d'un lambeau muqueux rectal (anoplastie muqueuse) sur la liste des actes et prestations. Cette procédure est considérée comme ayant un service attendu suffisant et une amélioration de niveau IV, avec des indications précises pour les fissures anales chroniques ou sténoses non cancéreuses.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : Désinscription HAS du code HJFD001 pour obscurité</title>
-      <link>https://www.has-sante.fr/jcms/p_4641036/fr/avis-n2026-0081/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-anterieure-de-la-musculeuse-par-voie-anale-avec-anoplastie-muqueuse-posterieure</link>
-      <guid isPermaLink="false">5bd37c28bec2dbed</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS valide la désinscription du code CCAM HJFD001 en raison d'une signification médicale absconse. L'acte est en réalité composé de deux procédures distinctes (résection Sullivan et anoplastie) à indications différentes, non habituellement associées.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : Inscription du codage LIFT sur la LAP par la HAS</title>
-      <link>https://www.has-sante.fr/jcms/p_4640744/fr/avis-n2026-0074/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-interruption-par-resection-entre-deux-ligatures-du-trajet-d-une-fistule-anale-par-un-abord-inter-sphincterien-lift</link>
-      <guid isPermaLink="false">583a8370a7d2971b</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS valide l'inscription de l'intervention LIFT sur la liste des actes et prestations (LAP) au 1er janvier 2027. Cet avis favorable concerne spécifiquement le traitement chirurgical d'épargne sphinctérienne des fistules anales hautes ou spécifiques à la maladie de Crohn, réalisé après drainage par séton lâche.</description>
-    </item>
-    <item>
-      <title>ATIH : Mise à jour des fonctions groupages MCO HAD SMR pour l'année 2027</title>
-      <link>https://www.atih.sante.fr/actualites/fonctions-groupages-mcohadsmr-2027</link>
-      <guid isPermaLink="false">4f76bbd838f95a77</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH publie les documents techniques relatifs aux nouvelles fonctions de groupage pour les établissements MCO, HAD et SMR en 2027. Des liens directs vers les guides spécifiques sont fournis pour chaque secteur d'activité.</description>
-    </item>
-    <item>
-      <title>[Impact fort] HAS : Désinscription HAS du codage LAP myorraphie pré-anale</title>
-      <link>https://www.has-sante.fr/jcms/p_4641024/fr/avis-n2026-0082/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-pre-anale-et-retro-anale-des-muscles-elevateurs-de-l-anus</link>
-      <guid isPermaLink="false">3a97e0a4acc64e0f</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS a donné un avis favorable à la désinscription du code HKCA001 correspondant à la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus. Cette procédure, qualifiée de service rendu insuffisant, sera retirée de la liste des actes mentionnée à l'article L. 162-1-7 du code de la sécurité sociale.</description>
-    </item>
-    <item>
-      <title>ATIH : Synthèse activité urgences 2025 : hausse limitée mais gravité accrue</title>
-      <link>https://www.atih.sante.fr/actualites/synthese-activite-urgences-2025</link>
-      <guid isPermaLink="false">b6df58d359bd1a54</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'activité des urgences MCO a enregistré en 2025 une hausse globale de 0,5 %, portée par une progression marquée des passages suivis d'hospitalisation (+3,9 %) et des patients aux niveaux de gravité élevés (CCMU 3 à 5). Les populations concernées sont les extrêmes de l'âge (moins d'un an et plus de 80 ans) ainsi que les adolescentes, dont le recours aux soins psychiatriques augmente fortement. La croissance s'observe également la nuit, les week-ends et jours fériés, avec une intensification du recours par rapport à l'évolution démographique.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté ajoute implants mammaires aux prestations hospitalières</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055273284</link>
-      <guid isPermaLink="false">686c72cdd41cdbbc</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Un arrêté du 15 décembre 2026 modifie la liste des prestations prises en charge en sus de l'hospitalisation. Il intègre les implants mammaires au titre III, chapitre 1, section 8 avec le code 3139879 dans la LPP.</description>
-    </item>
-    <item>
-      <title>[Impact fort] ATIH : Mise à jour du fichier GHPC pour le guide HAD 2027</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-17-12-26-fichier-ghpc</link>
-      <guid isPermaLink="false">2cff43a1bd6fdb1f</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH publie le fichier Excel de la classification GHPC en complément du guide méthodologique HAD 2027. Ce document officiel complète la version provisoire disponible.</description>
-    </item>
-    <item>
-      <title>[Impact fort] ATIH : Mise en ligne des regroupements GHM 2027 liée à la refonte CMD06K</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/regroupement-ghm-en-2027#section-mise-en-ligne-du-17-12-2026</link>
-      <guid isPermaLink="false">10286f7052471c2f</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>La mise en ligne des données de regroupement GHM pour l'exercice 2027 intervient le 17 décembre 2026. Cette opération inclut des modifications spécifiques liées à la refonte de la nomenclature CMD06K ainsi qu'aux réformes concernant la radiothérapie et la dialyse.</description>
-    </item>
-    <item>
-      <title>[Impact fort] Journal officiel : Radiation de codes prothèses cardiaques et ligaments</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055260469</link>
-      <guid isPermaLink="false">e13bebfa72947ab5</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'arrêté du 14 décembre 2026 modifie la liste des produits pris en charge en sus des forfaits hospitaliers. Il retire de cette liste les valves cardiaques, ligaments articulaires artificiels et implants ORL dont le coût peut désormais être financé intégralement par les forfaits d'hospitalisation.</description>
-    </item>
-    <item>
-      <title>ATIH : Publication des fonctions groupages MCO HAD SMR pour l'année 2026</title>
-      <link>https://www.atih.sante.fr/actualites/fonctions-groupages-mcohadsmr-2026</link>
-      <guid isPermaLink="false">f4f704e8790c415b</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH a publié les documents techniques relatifs aux fonctions groupages pour les secteurs MCO, HAD et SMR en 2026. Des liens directs vers ces guides sont fournis sur le site officiel pour permettre leur consultation.</description>
-    </item>
-    <item>
-      <title>Ministère / BO Santé : Enquête achat consommation médicaments hôpital 2026 ATIH</title>
-      <link>https://bulletins-officiels.social.gouv.fr/note-dinformation-ndeg-dgspp22026179-du-11-decembre-2026-relative-lenquete-achat-et-consommation-des-medicaments-lhopital-menee-par-lagence-technique-de-linformation-sur-lhospitalisation-atih</link>
-      <guid isPermaLink="false">da8804ee4ff47b95</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>La participation à l'enquête annuelle d'achat et de consommation des médicaments est obligatoire pour tous les établissements de santé. Les données recueillies serviront au pilotage des politiques publiques, notamment le suivi des génériques et la construction des listes HAD et SMR.</description>
-    </item>
-    <item>
-      <title>ATIH : Guide Méthodologique Psychiatrie 2027 disponible provisoirement</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-psychiatrie-2027#section-mise-en-ligne-du-15-12-26-version-provisoire-nbsp</link>
-      <guid isPermaLink="false">991df5fe83668d67</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH a publié la version provisoire du Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie applicable au 1er janvier 2027. Les modifications par rapport à l'édition 2026 sont signalées par un surlignage jaune pour faciliter la lecture.</description>
-    </item>
-    <item>
-      <title>[Impact fort] ATIH : Publication des programmes de groupage MCO HAD SMR 2026</title>
-      <link>https://www.atih.sante.fr/actualites/programme-de-groupage-mcohadsmr-2026</link>
-      <guid isPermaLink="false">693cef3b9fdce017</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH a publié les documents techniques officiels pour le Programme de Groupage (PdG) applicable en 2026 pour les secteurs MCO, HAD et SMR. Ces ressources sont disponibles sur le portail ATIH afin d'assurer la mise à jour des logiciels et des outils de codage utilisés par les établissements.</description>
-    </item>
-    <item>
-      <title>ATIH : Campagne PMSI 2027 : mise en ligne des guides méthodologiques</title>
-      <link>https://www.atih.sante.fr/actualites/campagne-pmsi-2027-mise-en-ligne-des-publications</link>
-      <guid isPermaLink="false">46231e61710d5172</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>L'ATIH a publié les guides méthodologiques et nomenclatures pour la campagne PMSI 2027 couvrant les secteurs MCO, HAD, SMR et Psychiatrie. Des documents spécifiques sur les réformes (radiothérapie, dialyse) sont également disponibles, tandis que les manuels de groupage seront mis en ligne ultérieurement.</description>
-    </item>
-    <item>
-      <title>HAS : Inscription des TAAN sur la LAP pour les migrants primo-arrivants</title>
-      <link>https://www.has-sante.fr/jcms/p_4633235/fr/avis-n2026-0073/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-des-actes-d-amplification-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes</link>
-      <guid isPermaLink="false">e33f94be9cef50cd</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le collège de la HAS valide l'inscription des actes d'amplification des acides nucléiques (TAAN) sur la liste des actes et prestations (LAP) pour le dépistage chez les personnes migrantes primo-arrivantes. Cette mesure s'applique aux adultes et enfants nés à l'étranger depuis moins de cinq ans, confirmant leur pertinence diagnostique par rapport aux méthodes traditionnelles.</description>
-    </item>
-    <item>
-      <title>HAS : Avis n°2026.0072/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la fluorocholine couplée à une tomodensitométrie (TDM) sans injection de produit de contraste iodé</title>
-      <link>https://www.has-sante.fr/jcms/p_4633219/fr/avis-n2026-0072/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-tomographie-par-emission-de-positons-tep-des-glandes-parathyroides-a-la-fluorocholine-couplee-a-une-tomodensitometrie-tdm-sans-injection-de-produit-de-contraste-iode</link>
-      <guid isPermaLink="false">b18194b91f35c010</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la…</description>
-    </item>
-    <item>
-      <title>ATIH : Réformes dialyse et radiothérapie 2027</title>
-      <link>https://www.atih.sante.fr/actualites/reformes-dialyse-et-radiotherapie-2027</link>
-      <guid isPermaLink="false">af3b80e14fd8ef25</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>HAS : Décision n°2026.0240/DC/MD du 10 décembre 2026 du collège de la Haute Autorité de santé approuvant le projet de convention de coopération 2027 entre la Haute Autorité de santé et l’Agence technique de l’information sur l’hospitalisation</title>
-      <link>https://www.has-sante.fr/jcms/p_4633250/fr/decision-n2026-0240/dc/md-du-10-decembre-2026-du-college-de-la-haute-autorite-de-sante-approuvant-le-projet-de-convention-de-cooperation-2027-entre-la-haute-autorite-de-sante-et-l-agence-technique-de-l-information-sur-l-hospitalisation</link>
-      <guid isPermaLink="false">984efb1ced7c00ce</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>HAS : Avis n°2026.0071/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez les apparentés lors du diagnostic de maladies rares</title>
-      <link>https://www.has-sante.fr/jcms/p_4633202/fr/avis-n2026-0071/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-sequencage-par-methode-de-sanger-en-genetique-constitutionnelle-post-natale-chez-les-apparentes-lors-du-diagnostic-de-maladies-rares</link>
-      <guid isPermaLink="false">0f2f3ed0ba160705</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez…</description>
-    </item>
-    <item>
-      <title>ATIH : Guide méthodologique HAD 2027 : Version Provisoire</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-10-12-26-version-provisoire-nbsp</link>
-      <guid isPermaLink="false">f41b9bc09f469480</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le document ci-joint est la version provisoire du Guide méthodologique de production des recueils d'information standardisés de l'hospitalisation à domicile applicable le 1er janvier 2027. Il est l’annexe de l’arrêté du 23 décembre 2016 modifié relatif au recueil et au traitement des données…</description>
-    </item>
-    <item>
-      <title>ATIH : Guide méthodologique MCO 2027 : Version provisoire</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-mco-2027#section-mise-en-ligne-du-10-12-26-nbsp-version-provisoire-nbsp</link>
-      <guid isPermaLink="false">d69813d3103010c3</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le document ci-joint est la version provisoire du Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en médecine, chirurgie, obstétrique et odontologie applicable le 1er janvier 2027. Il est l’annexe de l’arrêté du 23 décembre 2016 modifié…</description>
-    </item>
-    <item>
-      <title>ATIH : CSAR 2027 : mise en ligne</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/csar-2027#section-mise-en-ligne-du-10-12-26-nbsp</link>
-      <guid isPermaLink="false">43a2eb029a60d9b1</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>La version 2027 du catalogue CSAR présente un certain nombre d’ajustements mineurs par rapport à la version 2026 : modification de la liste des intervenants attendus pour 7 actes Ce catalogue est divisé en deux principales parties : Le guide de codage CSAR Le fichier associé Aucune nouveauté n’est…</description>
-    </item>
-    <item>
-      <title>Ministère / BO Santé : Les indicateurs de vigilance en chirurgie : de nouveaux outils au service de la qualité et de la sécurité des soins</title>
-      <link>https://sante.gouv.fr/les-indicateurs-de-vigilance-en-chirurgie-de-nouveaux-outils-au-service-de-la-qualite-et-de-la-securite-des-soins</link>
-      <guid isPermaLink="false">a9d3a7f445e937b0</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>ATIH : Guide Méthodologique SMR 2027 : Version provisoire</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-smr-2027#section-mise-en-ligne-09-12-26-version-provisoire-nbsp</link>
-      <guid isPermaLink="false">50c2a15d19a43d9b</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le document ci-joint est la version provisoire du Guide méthodologique de production des informations relatives à l’activité médicale à sa facturation en soins médicaux et de réadaptation applicable à partir du 1er janvier 2027. Pour faciliter la lecture, les modifications intervenues par rapport…</description>
-    </item>
-    <item>
-      <title>ATIH : CCAM Descriptive au format NX V8500</title>
-      <link>https://www.atih.sante.fr/actualites/ccam-descriptive-au-format-nx-v8500</link>
-      <guid isPermaLink="false">0dc9dd11e8c5d05b</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202037</link>
-      <guid isPermaLink="false">fe6787bc74eb9a84</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 3 décembre 2026 modifiant l'arrêté du 28 octobre 2025 fixant les montants de reversement et l'imputation de ce reversement sur le concours mentionné au a du 3° de l'article L. 223-8 du code de la sécurité sociale, prévus à l'article 79 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055201981</link>
-      <guid isPermaLink="false">e51adb446b12becc</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202051</link>
-      <guid isPermaLink="false">cdd5e6b706f41e32</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>ATIH : Référentiels de coûts ENC MCO 2024 - Publication</title>
-      <link>https://www.atih.sante.fr/actualites/referentiels-de-couts-enc-mco-2024-publication</link>
-      <guid isPermaLink="false">949c12004291c763</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>HAS : Avis n°2026.0069/AC/SEAP du 3 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs, et anti-infectieux</title>
-      <link>https://www.has-sante.fr/jcms/p_4630234/fr/avis-n2026-0069/ac/seap-du-3-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-du-sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-des-immunomodulateurs-immunosuppresseurs-et-anti-infectieux</link>
-      <guid isPermaLink="false">549aa88342835746</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des…</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202020</link>
-      <guid isPermaLink="false">4f06effcc935d6ac</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 3 décembre 2026 portant radiation de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202002</link>
-      <guid isPermaLink="false">3bab5f680a21d40f</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>ATIH : Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU</title>
-      <link>https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/medicament-en-aap-aac-et-cpc-ex-atu-et-post-atu#section-mise-en-ligne-du-08-12-26-mise-a-jour-des-referentiels-aap-aac-medatu</link>
-      <guid isPermaLink="false">087b7f3689cd882d</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Vous pouvez télécharger les référentiels mis à jour pour le M11 : au format csv au format xlsx</description>
-    </item>
-    <item>
-      <title>ATIH : Transmission DRUIDES M11 2026</title>
-      <link>https://www.atih.sante.fr/node/6/transmission-druides-m11-2026</link>
-      <guid isPermaLink="false">f90241c5add95c51</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 4 décembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194716</link>
-      <guid isPermaLink="false">09eb784bc8f4cd0b</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>FHP : Édito de Lamine Gharbi (Président de la FHP) – PLFSS, l’enjeu de la copie finale</title>
-      <link>https://fhp.fr/edito-de-lamine-gharbi-president-de-la-fhp-plfss-lenjeu-de-la-copie-finale/</link>
-      <guid isPermaLink="false">a2f39ba9aa09cd00</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Des incertitudes demeurent sur les voies d'adoption du PLFSS 2027. Pour les acteurs de santé, il est essentiel qu'un texte soit voté, et que le flou artistique actuel laisse place à un cap stratégique. L’enjeu du contenu de la copie finale est donc majeur et impose un esprit de responsabilité.…</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 1er décembre 2026 modifiant l'arrêté du 8 juin 2026 fixant pour l'année 2026 le montant des crédits attribués aux agences régionales de santé au titre du fonds d'intervention régional et le montant des transferts prévus à l'article L. 174-1-2 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181990</link>
-      <guid isPermaLink="false">478e699ec605c218</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 2 décembre 2026 fixant pour l'année 2026 le montant des dotations régionales mentionnées aux 1°, 3°, 5°, 6° et 8° de l'article R. 162-31-1 du code de la sécurité sociale, aux articles L. 162-22-8-2, R. 162-32-2, R. 162-33-17 et R. 162-34-4 du code de la sécurité sociale, ainsi que le montant des transferts prévus à l'article L. 174-1-2 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182010</link>
-      <guid isPermaLink="false">196a17a85bd03707</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 2 décembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177591</link>
-      <guid isPermaLink="false">c2e45aa4c501c769</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 1er décembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177550</link>
-      <guid isPermaLink="false">39ffdbf50237d7ba</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>ATIH : RTC 2026 - Préparer sa campagne</title>
-      <link>https://www.atih.sante.fr/actualites/rtc-2026-preparer-sa-campagne</link>
-      <guid isPermaLink="false">368696ac5aafb722</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 1er décembre 2026 modifiant l'arrêté du 23 octobre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055175353</link>
-      <guid isPermaLink="false">635916a58494dd06</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 24 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168408</link>
-      <guid isPermaLink="false">ca7970d23871d47d</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Décision du 3 novembre 2026 de l'Union nationale des caisses d'assurance maladie relative à la liste des actes et prestations pris en charge par l'assurance maladie</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168477</link>
-      <guid isPermaLink="false">81e79ca7a8b11584</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 23 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168394</link>
-      <guid isPermaLink="false">51224d24974755d5</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
-    </item>
-    <item>
-      <title>Journal officiel : Arrêté du 26 novembre 2026 modifiant l'arrêté du 2 juin 2026 fixant pour l'année 2026 le montant des dotations des régimes obligatoires de base d'assurance maladie au fonds d'intervention régional des agences régionales de santé</title>
-      <link>https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160246</link>
-      <guid isPermaLink="false">8f94dd3223e65908</guid>
+      <title>Semaine du 23 au 29 novembre 2026</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-11-23</link>
+      <guid isPermaLink="false">semaine-2026-11-23</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Synthèse en attente.</description>
+      <description>&lt;p&gt;Synthèse de la semaine en préparation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160246'&gt;Arrêté du 26 novembre 2026 modifiant l&amp;#x27;arrêté du 2 juin 2026 fixant pour l&amp;#x27;année 2026 le montant des dotations des régimes obligatoires de base d&amp;#x27;assurance maladie au fonds d&amp;#x27;intervention régional des agences régionales de santé&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150643'&gt;Arrêté du 25 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHF : &lt;a href='https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027/autonomie-les-etablissements-et-services-medico-sociaux-oublies-les-departements-credites'&gt;PLFSS 2027 / Autonomie : les établissements et services médico-sociaux oubliés, les départements crédités de 400 M€ supplémentaires&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055144444'&gt;Arrêté du 25 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHP : &lt;a href='https://fhp.fr/le-domicile-au-coeur-des-parcours-de-sante/'&gt;Le domicile au cœur des parcours de santé&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055137425'&gt;Arrêté du 23 novembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d&amp;#x27;hospitalisation mentionnée à l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129708'&gt;Arrêté du 19 novembre 2026 pris en application de l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale et modifiant l&amp;#x27;arrêté du 2 mars 2005 fixant la liste des produits et prestations mentionnés à l&amp;#x27;article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d&amp;#x27;hospitalisation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Semaine du 16 au 22 novembre 2026</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-11-16</link>
+      <guid isPermaLink="false">semaine-2026-11-16</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Synthèse de la semaine en préparation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Journal officiel : &lt;a href='https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055111793'&gt;Arrêté du 18 novembre 2026 pris en application de l&amp;#x27;article L. 162-22-7 du code de la sécurité sociale et modifiant l&amp;#x27;arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l&amp;#x27;article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d&amp;#x27;hospitalisation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHF : &lt;a href='https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-nouvelle-ponction-de-100-millions-deuros-qui-fragilise-des-etablissements-de-sante'&gt;PLFSS 2027 : une nouvelle ponction de 100 millions d’euros qui fragilise des établissements de santé déjà sous forte tension financière&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4611911/fr/avis-n2026-0064/ac/seap-du-12-novembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-relatif-au-dosage-serique-des-chaines-legeres-libres-kappa-et-lambda-dans-les-gammapathies-monoclonales'&gt;Avis n°2026.0064/AC/SEAP du 12 novembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Semaine du 2 au 8 novembre 2026</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-11-02</link>
+      <guid isPermaLink="false">semaine-2026-11-02</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Synthèse de la semaine en préparation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ATIH : &lt;a href='https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/medicament-en-aap-aac-et-cpc-ex-atu-et-post-atu#section-mise-en-ligne-du-04-11-26-mise-a-jour-des-referentiels-aap-aac-medatu'&gt;Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Semaine du 26 octobre au 1 novembre 2026</title>
+      <link>https://kanupy.github.io/veille-pmsi#semaine-2026-10-26</link>
+      <guid isPermaLink="false">semaine-2026-10-26</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Synthèse de la semaine en préparation.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;FHF : &lt;a href='https://www.fhf.fr/actualites/communiques-de-presse/efficience-hospitaliere-dans-le-prolongement-des-rapports-igas-et-igf-la-fhf-et-les-conferences'&gt;Efficience hospitalière : dans le prolongement des rapports IGAS et IGF, la FHF et les Conférences hospitalières appellent à des réformes structurelles et un ONDAM 2027 qui n’aggrave pas la situation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHF : &lt;a href='https://www.fhf.fr/actualites/communiques-de-presse/campagne-budgetaire-2026-du-secteur-medico-social-des-orientations-qui-ne-suffiront-pas-securiser'&gt;Campagne budgétaire 2026 du secteur médico-social : des orientations qui ne suffiront pas à sécuriser l’avenir des ESMS publics&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHF : &lt;a href='https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-autonomie-des-moyens-insuffisants-une-reforme-essentielle-repoussee'&gt;PLFSS 2027 – Autonomie : des moyens insuffisants, une réforme essentielle repoussée&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FHF : &lt;a href='https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-en-letat-il-manque-13-milliard-deuros-aux-etablissements-de-sante-pour-couvrir-les'&gt;PLFSS 2027 : en l’état, il manque 1,3 milliard d’euros aux établissements de santé pour couvrir les besoins croissants de soins des Français, faire face à la hausse des charges et répondre aux enjeux d’accès aux soins.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;HAS : &lt;a href='https://www.has-sante.fr/jcms/p_4586683/fr/avis-n2026-0062/ac/seap-du-22-octobre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-d-une-consultation-infirmiere-pour-les-patients-diabetiques-de-type-2-nouvellement-insulino-traites'&gt;Avis n°2026.0062/AC/SEAP du 22 octobre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, d’une consultation infirmière pour les patients diabétiques de type 2 nouvellement insulino-traités&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
