@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-18T22:53:52+00:00",
+ "maj": "2026-12-19T05:44:01+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:53:52+00:00"
+   "derniere_reussite": "2026-12-19T05:44:01+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:53:52+00:00"
+   "derniere_reussite": "2026-12-19T05:44:01+00:00"
   },
   "Ministère / BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:53:52+00:00"
+   "derniere_reussite": "2026-12-19T05:44:01+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -19,18 +19,40 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:53:52+00:00"
+   "derniere_reussite": "2026-12-19T05:44:01+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:53:52+00:00"
+   "derniere_reussite": "2026-12-19T05:44:01+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-18T22:53:52+00:00"
+   "derniere_reussite": "2026-12-19T05:44:01+00:00"
   }
  },
  "articles": [
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 15 décembre 2026 portant modification de l'arrêté du 27 octobre 2026 fixant la liste de la personne autorisée à exercer en France la profession de médecin dans la spécialité « médecine cardiovasculaire » en application des dispositions de l'article L. 4111-2 (I) du code de la santé publique et du IV de l'article 83 de la loi n° 2006-1640 du 21 décembre 2006 de financement de la sécurité sociale pour 2007",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296380",
+   "date": "2026-12-19",
+   "extrait": "",
+   "champs": [],
+   "id": "5d8739cfd9c62c7a",
+   "ajoute_le": "2026-12-19",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Décret n° 2026-1210 du 16 décembre 2026 portant diverses dispositions relatives au financement des établissements de santé",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296060",
+   "date": "2026-12-19",
+   "extrait": "",
+   "champs": [],
+   "id": "597dd402237bcca1",
+   "ajoute_le": "2026-12-19",
+   "synthese": null
+  },
   {
    "source": "HAS",
    "titre": "Avis n°2026.0083/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
