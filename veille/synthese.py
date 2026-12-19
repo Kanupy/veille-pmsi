@@ -175,9 +175,9 @@ def _api(consigne, demande, cle, modele):
     raise RuntimeError(f"LLM indisponible (code {r.status_code})")
 
 
-def appeler(consigne, demande, cle, modele):
+def appeler(consigne, demande, cle, modele, reflexion=None):
     """Avec une clé : API (Groq par défaut). Sans clé : modèle local."""
-    return _api(consigne, demande, cle, modele) if cle else _local(consigne, demande, modele)
+    return _api(consigne, demande, cle, modele) if cle else _local(consigne, demande, modele, reflexion)
 
 
 def synthetiser(article, texte, cle, modele):

@@ -41,7 +41,7 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 ## À savoir
 
 - Le dépôt et le site sont publics. Le site demande aux moteurs de recherche de ne pas l'indexer, mais toute personne qui a le lien peut le lire. N'y mettez aucune donnée interne ou patient.
-- Sans clé Groq, les synthèses sont rédigées chaque nuit (workflow « Synthèses de nuit ») par Qwen 3.5 9B, qui tourne directement sur la machine GitHub : gratuit, sans compte, environ 5 à 10 minutes par texte. Une synthèse paraît donc le lendemain matin.
+- Sans clé Groq, les synthèses sont rédigées chaque nuit (workflow « Synthèses de nuit ») par Qwen 3.5 9B, qui tourne directement sur la machine GitHub : gratuit, sans compte, environ 6 minutes par texte. Une synthèse paraît donc le lendemain matin.
 - Les chiffres (années, montants, codes) absents du texte source sont retirés des synthèses, comme les dates.
 - Seuls des textes déjà publics sont transmis au LLM.
 - L'offre gratuite de Groq permet environ 30 synthèses par jour (200 000 jetons). Un arriéré se résorbe donc en quelques jours.

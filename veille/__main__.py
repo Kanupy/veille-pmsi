@@ -141,19 +141,20 @@ def collecter():
         sys.exit("Toutes les sources ont échoué.")
 
 
-def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX):
+def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
     articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
     cle, modele, _ = fournisseur()
-    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines)
+    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines, fin)
     ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})
     (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(semaines, articles, os.environ.get("SITE_URL", "")))
 
 
 def synthetiser():
     """Collecte de nuit : synthèses des textes pendant SYNTHESE_MINUTES, puis celles des semaines."""
-    base = lire(ARTICLES, {"articles": []})
-    completer_syntheses(base["articles"], int(os.environ.get("SYNTHESE_MINUTES") or 240))
-    publier(base, base["articles"], base.get("sources", {}), maximum_semaines=8)
+    base, minutes = lire(ARTICLES, {"articles": []}), int(os.environ.get("SYNTHESE_MINUTES") or 240)
+    fin = time.monotonic() + (minutes + 30) * 60  # puis 30 min pour commencer les synthèses des semaines
+    completer_syntheses(base["articles"], minutes)
+    publier(base, base["articles"], base.get("sources", {}), maximum_semaines=8, fin=fin)
 
 
 def courriel(apercu):

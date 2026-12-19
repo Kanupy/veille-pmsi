@@ -1,6 +1,6 @@
 """Synthèse hebdomadaire : une par semaine (lundi à dimanche), rédigée à partir des synthèses des textes."""
 import hashlib
-import json
+import time
 from datetime import date, timedelta
 
 from . import config, synthese
@@ -73,11 +73,11 @@ def _verifier(r, demande):
 def rediger(lundi_iso, textes, cle, modele):
     """Appelle le même LLM que pour les textes (Groq ou modèle local)."""
     demande = _demande(lundi_iso, textes)
-    brut = synthese.appeler(CONSIGNE, demande, cle, modele)
+    brut = synthese.appeler(CONSIGNE, demande, cle, modele, reflexion=config.REFLEXION_HEBDO)
     return {**_verifier(_controler(brut, textes), demande), "modele": modele}
 
 
-def semaines(articles, anciennes, cle, modele, maximum):
+def semaines(articles, anciennes, cle, modele, maximum, fin=None):
     """Met à jour la liste des semaines. Une synthèse n'est (re)rédigée que lorsque tous les textes
     pertinents de la semaine sont synthétisés et que cet ensemble a changé depuis la dernière rédaction."""
     par_lundi = {}
@@ -95,7 +95,8 @@ def semaines(articles, anciennes, cle, modele, maximum):
         s["textes"] = [a["id"] for a in sorted(textes, key=lambda a: a["date"], reverse=True)]
         s["en_attente"] = len(en_attente)
         empreinte = _empreinte(pertinents)
-        if prets and not en_attente and s.get("empreinte") != empreinte and (cle or modele) and redigees < maximum:
+        a_temps = fin is None or time.monotonic() < fin
+        if prets and not en_attente and s.get("empreinte") != empreinte and (cle or modele) and redigees < maximum and a_temps:
             try:
                 s["synthese"], s["empreinte"] = rediger(l, prets, cle, modele), empreinte
                 print(f"  Synthèse de la semaine du {l} ({len(prets)} textes)")

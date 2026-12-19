@@ -63,7 +63,10 @@ PAUSE_SYNTHESE = 50       # secondes entre deux synthèses : reste sous le quota
 OLLAMA_URL = "http://localhost:11434/api/chat"
 MODELE_LOCAL = "qwen3.5:9b"   # le plus gros modèle qui tient dans les 16 Go de la machine GitHub
 CARACTERES_MAX_LOCAL = 15_000
-REFLEXION_LOCALE = True        # le modèle raisonne avant de répondre : plus lent, plus juste
+# Réflexion (le modèle raisonne avant de répondre) : plus juste, mais environ 30 min par réponse sans carte
+# graphique. Gardée pour la synthèse de la semaine, pas pour chaque texte (environ 6 min sans réflexion).
+REFLEXION_LOCALE = False
+REFLEXION_HEBDO = True
 # Synthèses refaites avec le modèle actuel quand elles viennent de ces modèles moins bons.
 MODELES_A_REFAIRE = {"qwen3.5:4b"}
 SYNTHESES_MAX_LOCAL = 15

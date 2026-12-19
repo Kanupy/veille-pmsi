@@ -229,7 +229,7 @@ def test_envoi_smtp(monkeypatch):
 def test_semaines_redigees_quand_tous_les_textes_sont_prets(monkeypatch):
     from veille import hebdo
     appels = []
-    def appeler(consigne, demande, cle, modele):
+    def appeler(consigne, demande, cle, modele, reflexion=None):
         appels.append(demande)
         return {"titre": "T", "resume": "R", "points_cles": [{"texte": "P", "textes": [1, 9]}], "actions": ["A"]}
     monkeypatch.setattr(synthese, "appeler", appeler)
