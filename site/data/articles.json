@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T10:27:33+00:00",
+ "maj": "2026-12-19T11:25:00+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -35,10 +35,10 @@
    "lundi": "2026-12-14",
    "synthese": {
     "titre": "Refonte CMD06K, radiation codes prothèses et avis HAS LAP",
-    "resume": "Cette semaine marque une refonte majeure du codage avec la publication des programmes de groupage 2026 (MCO, HAD, SMR) et la mise en ligne des regroupements GHM 2027 incluant la refonte CMD06K. Parallèlement, l'ATIH retire les codes prothèses cardiaques et ligaments de la liste des produits pris en charge hors forfait. La HAS a également publié plusieurs avis contradictoires sur la LAP : désinscription de la myorraphie rétro-anale et de l'injection sous-fissuraire pour service insuffisant, refus d'inscription pour les endoscopies lombaires (sauf PTED), mais validation pour l'anuscopie haute résolution, l'anoplastie muqueuse et l'endomicroscopie confocale pancréas.",
+    "resume": "La semaine a été marquée par la publication des programmes de groupage 2026 (MCO, HAD, SMR) et la mise en ligne des regroupements GHM 2027 incluant la refonte CMD06K. Parallèlement, l'ATIH a radié les codes prothèses cardiaques et ligaments du financement hors forfait. Le collège de la HAS a également opéré plusieurs modifications significatives sur la liste des actes et prestations (LAP), validant certaines inscriptions (anuscopie haute résolution, endomicroscopie confocale pancréas, anoplastie muqueuse) tout en refusant d'autres techniques chirurgicales ou en retirant des codes jugés insuffisants (myorraphie rétro-anale, injection sous-fissuraire).",
     "points_cles": [
      {
-      "texte": "Publication des programmes de groupage 2026 et mise en ligne des regroupements GHM 2027 liés à la refonte CMD06K, radiothérapie et dialyse.",
+      "texte": "Publication des programmes de groupage 2026 et mise à jour des regroupements GHM 2027 liés à la refonte CMD06K.",
       "textes": [
        "693cef3b9fdce017",
        "2cff43a1bd6fdb1f",
@@ -46,50 +46,44 @@
       ]
      },
      {
-      "texte": "Radiation des codes prothèses cardiaques et ligaments de la liste des produits pris en charge hors forfaits hospitaliers.",
+      "texte": "Radiation des codes prothèses cardiaques et ligaments de la liste des produits pris en charge hors forfaits.",
       "textes": [
        "e13bebfa72947ab5"
       ]
      },
      {
-      "texte": "Désinscription de la myorraphie rétro-anale (HKCA002) et de l'injection sous-fissuraire anus pour service rendu insuffisant.",
+      "texte": "Validation par la HAS de l'inscription de l'anuscopie haute résolution, de l'endomicroscopie confocale pancréas et de l'anoplastie muqueuse sur la LAP.",
       "textes": [
-       "e9f256b920b326ea",
-       "7b613409e98a9e8b"
-      ]
-     },
-     {
-      "texte": "Refus d'inscription LAP pour les endoscopies lombaires (UBET, PIED, UBEI) sauf PTED soumis à conditions strictes.",
-      "textes": [
-       "e295ec3d45544761"
-      ]
-     },
-     {
-      "texte": "Validation de l'inscription LAP pour l'anuscopie haute résolution, l'anoplastie muqueuse et l'endomicroscopie confocale pancréas.",
-      "textes": [
-       "f7c88083531a9400",
        "a6b41aeef8840520",
        "9d3753a2875a69cf",
        "69784d7b1377f35c"
       ]
      },
      {
-      "texte": "Désinscription du code CCAM HJFD001 en raison d'une signification médicale obsolète ou confuse.",
+      "texte": "Refus d'inscription des techniques endoscopiques de discectomie (UBET, PIED, UBEI) sauf PTED et désinscription du code myorraphie rétro-anale.",
       "textes": [
+       "e9f256b920b326ea",
+       "e295ec3d45544761"
+      ]
+     },
+     {
+      "texte": "Désinscription du code HJFD001 pour obscurité médicale et de l'injection sous-fissuraire anus au titre du service rendu insuffisant.",
+      "textes": [
+       "7b613409e98a9e8b",
        "5bd37c28bec2dbed"
       ]
      }
     ],
     "actions": [
-     "Mettre à jour les logiciels de codage et nomenclatures internes pour intégrer la refonte CMD06K, exclure les codes radiés (prothèses, HKCA002, HJFD001) et inclure les nouveaux actes HAS.",
-     "Ajuster les protocoles de facturation et recueil de données spécifiques aux nouvelles indications validées (anuscopie, anoplastie, endomicroscopie pancréas).",
-     "Former les équipes cliniques et coders aux critères stricts d'indication du PTED et aux conditions des nouveaux actes HAS.",
-     "Vérifier l'historique des factures émises sur les codes radiés (prothèses, myorraphie) pour éviter une prise en charge erronée ou un refus de paiement.",
-     "Actualiser les dossiers patients et les listes d'actes disponibles pour refléter les changements de statut LAP et la suppression du code HJFD001."
+     "Mettre à jour les logiciels de codage avec les nouveaux programmes de groupage 2026 et les regroupements GHM 2027 (CMD06K).",
+     "Exclure des nomenclatures internes les codes prothèses cardiaques, ligaments et les actes HAS désinscrits ou refusés.",
+     "Inscrire sur les listes d'actes les nouvelles procédures validées par la HAS (anuscopie haute résolution, endomicroscopie confocale pancréas, anoplastie muqueuse).",
+     "Former les équipes médicales aux indications strictes du PTED et aux protocoles des nouveaux actes validés.",
+     "Vérifier les dossiers patients et factures en cours pour corriger les codages liés aux codes radiés ou obsolètes."
     ],
     "modele": "qwen3.5:9b"
    },
-   "empreinte": "5ec30c9b8b13d1f9",
+   "empreinte": "3c7041f4c130ea66",
    "textes": [
     "cde9164434a22baf",
     "5d8739cfd9c62c7a",
@@ -122,12 +116,65 @@
     "693cef3b9fdce017",
     "46231e61710d5172"
    ],
-   "en_attente": 1
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-07",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Mises à jour codage 2027 et radiations médicaments",
+    "resume": "Cette semaine, l'ATIH publie les guides provisoires pour la production d'informations MCO et SMR applicables au 1er janvier 2027, accompagnés de mises à jour obligatoires des versions MAGIC pour les transmissions DRUIDES. Parallèlement, le Journal officiel modifie la liste des médicaments facturables en sus de l'hospitalisation avec des radiations effectives début 2027 et ajuste les montants de reversement HAD. Enfin, la HAS inscrit un acte de séquençage génétique obligatoire pour certains traitements immunosuppresseurs.",
+    "points_cles": [
+     {
+      "texte": "Mises à jour obligatoires des versions MAGIC (5.12.0/5.12.1) et intégration du fichier MRC dans DRUIDES pour les transmissions 2026.",
+      "textes": [
+       "f90241c5add95c51"
+      ]
+     },
+     {
+      "texte": "Publication des guides méthodologiques provisoires MCO et SMR 2027 avec surlignage des modifications applicables au 1er janvier 2027.",
+      "textes": [
+       "50c2a15d19a43d9b",
+       "d69813d3103010c3",
+       "af3b80e14fd8ef25"
+      ]
+     },
+     {
+      "texte": "Radiation de plusieurs spécialités pharmaceutiques (tocilizumab, lanadelumab et autres) facturables en sus de l'hospitalisation à compter du 1er janvier 2027.",
+      "textes": [
+       "4f06effcc935d6ac",
+       "3bab5f680a21d40f"
+      ]
+     },
+     {
+      "texte": "Inscription au CCAM du séquençage haut débit ciblé pour pharmacogénétique (gènes TPMT et NUDT15) devenu obligatoire avant prescription d'azathioprine, tacrolimus ou voriconazole.",
+      "textes": [
+       "549aa88342835746"
+      ]
+     },
+     {
+      "texte": "Changement de nomenclature effective du CSAR 2027 remplaçant le CSARR pour le codage des actes de réadaptation à partir du 1er janvier 2027.",
+      "textes": [
+       "43a2eb029a60d9b1"
+      ]
+     },
+     {
+      "texte": "Publication des nouveaux référentiels de coûts moyens par GHM/GHS 2024 sur Data Essentiel et mise à jour des listes médicamenteuses AAP/AAC/CPC.",
+      "textes": [
+       "949c12004291c763",
+       "087b7f3689cd882d"
+      ]
+     }
+    ],
+    "actions": [
+     "Mettre à jour les composants logiciels DRUIDES et autoriser l'accès au dépôt JFrog Artifactory avant le M3 2026 pour la psychiatrie.",
+     "Valider la mise en conformité des processus de codage et facturation avec les guides provisoires MCO/SMR 2027 (surlignages jaunes).",
+     "Ajouter le séquençage pharmacogénétique ciblé aux listes d'actes et intégrer l'exigence de génotypage obligatoire dans les protocoles.",
+     "Exclure les spécialités radiées (tocilizumab, lanadelumab, etc.) des nomenclatures de facturation en sus avant le 1er janvier 2027.",
+     "Migrer les processus de codage des actes de réadaptation vers la nomenclature CSAR 2027 et vérifier les dates d'administration."
+    ],
+    "modele": "qwen3.5:9b"
+   },
+   "empreinte": "f27a24512e3bfff0",
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -150,7 +197,7 @@
     "087b7f3689cd882d",
     "f90241c5add95c51"
    ],
-   "en_attente": 3
+   "en_attente": 0
   },
   {
    "lundi": "2026-11-30",
@@ -169,7 +216,7 @@
     "81e79ca7a8b11584",
     "51224d24974755d5"
    ],
-   "en_attente": 11
+   "en_attente": 5
   },
   {
    "lundi": "2026-11-23",
@@ -227,10 +274,43 @@
    "url": "https://www.fhf.fr/actualites/communiques-de-presse/plfss-2027-une-adoption-necessaire-des-moyens-toujours-insuffisants-une-campagne-budgetaire-et",
    "date": "2026-12-19",
    "extrait": "La Fédération hospitalière de France (FHF) salue l’adoption du PLFSS 2027, qui apporte un cadre...",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR"
+   ],
    "id": "cde9164434a22baf",
    "ajoute_le": "2026-12-19",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "PLFSS 2027 adopté : financements insuffisants et enjeux de la campagne budgétaire 2027",
+    "resume": "La FHF salue l'adoption du PLFSS 2027 mais critique le niveau des moyens alloués, jugés inférieurs aux besoins identifiés par les établissements publics. Le texte adopté ne permet pas de répondre pleinement à la demande initiale d'une progression de l'ONDAM hospitalier à 3,9 % ni de couvrir les besoins spécifiques des secteurs médico-sociaux et de santé.",
+    "points_cles": [
+     "Le PLFSS 2027 apporte un cadre budgétaire mais les moyens restent insuffisants face aux besoins",
+     "La progression de l'ONDAM passe à 2,2 % contre une demande initiale de 3,9 % pour couvrir les charges",
+     "Les établissements médico-sociaux voient leurs moyens augmenter de seulement 2,6 %, insuffisant pour le redressement financier",
+     "La réorientation d'une partie de la CSG vers les départements fragilise la branche autonomie et brouille la répartition des financements"
+    ],
+    "champs": [
+     "MCO",
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte impacte directement les recettes, le financement global et la capacité des établissements à assurer leurs missions de service public.",
+    "dates": [
+     {
+      "date": "2028-01-01",
+      "objet": "Entrée en vigueur de la généralisation de la fusion des sections soins et dépendance des EHPAD et unités de soins de longue durée"
+     }
+    ],
+    "actions": [
+     "Surveiller l'application effective des moyens supplémentaires annoncés pour les établissements publics de santé et médico-sociaux",
+     "Préparer la prochaine campagne budgétaire et tarifaire en identifiant les arbitrages nécessaires pour préserver les tarifs hospitaliers et revaloriser les activités sous-financées (réanimation, pédiatrie, chirurgie de recours, médecine lourde)",
+     "Vérifier que les financements par dotation destinés à la recherche, l'innovation, la formation médicale, les urgences et la psychiatrie sont préservés",
+     "Analyser l'impact de la réorientation de la CSG vers les départements sur le financement de la branche autonomie"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -2042,10 +2122,39 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202002",
    "date": "2026-12-08",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "3bab5f680a21d40f",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Radiation de la liste des spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation",
+    "resume": "Un arrêté du 3 décembre 2026 modifie la liste des médicaments remboursables en plus de l'hospitalisation. Cette radiation concerne treize spécialités dont la prise en charge est motivée par l'absence d'amélioration du service médical rendu ou l'existence de comparateurs déjà inscrits sur la liste. L'entrée en vigueur de ces dispositions est fixée au 1er janvier 2027.",
+    "points_cles": [
+     "Radiation de treize spécialités pharmaceutiques (trabectedine, yondelis, besponsa)",
+     "Motif : absence d'amélioration du service médical rendu ou présence de comparateurs",
+     "Entrée en vigueur au 1er janvier 2027",
+     "Impact sur la facturation des prestations d'hospitalisation"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet arrêté modifie directement les recettes de l'établissement en retirant le remboursement de certaines spécialités à usage hospitalier.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur de la radiation des treize spécialités mentionnées en annexe."
+     }
+    ],
+    "actions": [
+     "Mettre à jour les listes de médicaments facturables dans le logiciel de facturation hospitalière.",
+     "Vérifier que les prescriptions et facturations des spécialités radiées (trabectedine, yondelis, besponsa) ne sont plus générées après le 1er janvier 2027."
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "ATIH",
@@ -2056,7 +2165,25 @@
    "champs": [],
    "id": "087b7f3689cd882d",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "",
+    "resume": "Ces documents sont disponibles au format CSV et XLSX pour la période M11. Il s'agit d'une information de veille concernant les nomenclatures médicamenteuses.",
+    "points_cles": [
+     "Mise à jour des référentiels AAP, AAC et CPC",
+     "Formats disponibles : CSV et XLSX"
+    ],
+    "champs": [],
+    "theme": "Codage et nomenclatures",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une mise à jour technique des référentiels sans impact immédiat sur le contrôle ou la facturation des séjours en cours.",
+    "dates": [],
+    "actions": [
+     "Télécharger les fichiers CSV et XLSX mis à jour sur le site de l'ATIH",
+     "Intégrer les nouvelles listes de médicaments dans les logiciels de codage"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "ATIH",
@@ -2064,10 +2191,41 @@
    "url": "https://www.atih.sante.fr/node/6/transmission-druides-m11-2026",
    "date": "2026-12-07",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD",
+    "Psychiatrie"
+   ],
    "id": "f90241c5add95c51",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Mise à jour obligatoire des versions MAGIC pour les transmissions DRUIDES M11 2026",
+    "resume": "L'ATIH informe que la transmission DRUIDES M11 2026 nécessite l'utilisation de composants logiciels distribués via le dépôt sécurisé JFrog Artifactory. À partir du M1 2026, les transmissions LAMDA-HAD et HTNM doivent impérativement utiliser la version MAGIC 5.12.0, tandis que la version 5.12.1 sera obligatoire pour certains établissements de psychiatrie à compter du M3 2026. Le fichier MRC (MCO) est désormais intégré dans DRUIDES depuis juillet 2026.",
+    "points_cles": [
+     "Transmission DRUIDES via JFrog Artifactory sécurisée",
+     "Version MAGIC 5.12.0 obligatoire dès M1 2026 pour LAMDA-HAD et HTNM",
+     "Version MAGIC 5.12.1 requise pour la psychiatrie Ex DAF à partir de M3 2026",
+     "Intégration du fichier MRC (MCO) dans DRUIDES depuis juillet 2026"
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD",
+     "Psychiatrie"
+    ],
+    "theme": "Groupage et logiciels",
+    "importance": "forte",
+    "justification": "L'utilisation de versions non conformes entraînera le rejet des transmissions ou la non-prise en compte des données pour les traitements 2026.",
+    "dates": [],
+    "actions": [
+     "Autoriser l'accès à l'URL https://atih.jfrog.io/ sur le port 443 via les pare-feu et proxys",
+     "Échanger avec le service informatique pour mettre à jour les composants logiciels de DRUIDES",
+     "Mettre à jour les versions des logiciels vers MAGIC 5.12.1 pour les établissements de psychiatrie concernés avant M3 2026"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -2075,10 +2233,36 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194716",
    "date": "2026-12-05",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "09eb784bc8f4cd0b",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Ajout des implants cardiaques à la liste des produits pris en charge en sus de l'hospitalisation",
+    "resume": "Un nouvel arrêté du 4 décembre 2026 modifie la liste des produits et prestations remboursables en sus des prestations d'hospitalisation. Il intègre spécifiquement les implants cardiaques dans cette catégorie de prise en charge. Cette modification s'applique à compter du treizième jour suivant la publication au Journal officiel.",
+    "points_cles": [
+     "Ajout du code LPP 3161229 correspondant aux implants cardiaques",
+     "Intégration des implants cardiaques dans la liste des produits pris en charge en sus de l'hospitalisation",
+     "Entrée en vigueur effective le treizième jour suivant la publication au Journal officiel",
+     "Application de l'article L. 162-22-7 du code de la sécurité sociale"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte modifie directement le périmètre des produits pris en charge, impactant la facturation et les recettes de l'établissement pour les séjours concernés.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les nomenclatures et listes de produits pris en charge dans le logiciel de facturation",
+     "Paramétrer les éditeurs de logiciels pour inclure le nouveau code LPP 3161229 (Implants cardiaques)",
+     "Informer les services de chirurgie cardiaque et d'implantologie des nouvelles règles de prise en charge",
+     "Vérifier la conformité des factures émises après l'entrée en vigueur avec la nouvelle liste"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "FHP",
@@ -2086,10 +2270,38 @@
    "url": "https://fhp.fr/edito-de-lamine-gharbi-president-de-la-fhp-plfss-lenjeu-de-la-copie-finale/",
    "date": "2026-12-04",
    "extrait": "Des incertitudes demeurent sur les voies d'adoption du PLFSS 2027. Pour les acteurs de santé, il est essentiel qu'un texte soit voté, et que le flou artistique actuel laisse place à un cap stratégique. L’enjeu du contenu de la copie finale est donc majeur et impose un esprit de responsabilité.…",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR"
+   ],
    "id": "a2f39ba9aa09cd00",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Édito FHP sur les enjeux du PLFSS 2027 et le financement hospitalier",
+    "resume": "Lamine Gharbi, président de la FHP, souligne l'importance cruciale de la copie finale du PLFSS 2027 pour définir un cap stratégique après des incertitudes sur son adoption. Il appelle à maintenir la hausse de l'Ondam hospitalier et la restitution du coefficient prudentiel tout en évitant l'alourdissement du coût du travail qui fragiliserait les établissements. Des avancées comme le forfait hospitalier pour l'ambulatoire et les dérogations pour l'assistance médicale à la procréation doivent être préservées dans le texte définitif.",
+    "points_cles": [
+     "Maintien de la hausse de l'Ondam hospitalier et restitution du coefficient prudentiel",
+     "Nécessité de limiter l'alourdissement du coût du travail prévu par le gouvernement",
+     "Sanctuarisation du forfait hospitalier pour le développement de l'ambulatoire",
+     "Élargissement des dérogations pour l'assistance médicale à la procréation"
+    ],
+    "champs": [
+     "MCO",
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Le texte traite directement du financement (Ondam, coefficient prudentiel) et des conditions d'exercice qui impactent la pérennité économique des établissements.",
+    "dates": [],
+    "actions": [
+     "S'assurer que la hausse de l'Ondam hospitalier est intégrée dans le PLFSS 2027",
+     "Veiller à ce que le coefficient prudentiel soit restitué dans la copie finale",
+     "Prévenir les équipes de la nécessité de maintenir le forfait hospitalier pour l'ambulatoire",
+     "Surveiller l'évolution des dérogations pour l'assistance médicale à la procréation"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -2100,7 +2312,27 @@
    "champs": [],
    "id": "478e699ec605c218",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Arrêté fixant les crédits du FIR et transferts DAF pour l'année 2026",
+    "resume": "L'arrêté du 1er décembre 2026 modifie les annexes de l'arrêté du 8 juin 2026 concernant le fonds d'intervention régional (FIR) pour l'année 2026. Il précise les montants des dotations déléguées aux ARS, distinguant les crédits fongibles et ceux sanctuarisés (enveloppes prévention et médico-social). Le texte détaille également les crédits transférables vers la DAF au titre de l'article L. 174-1-2 du code de la sécurité sociale.",
+    "points_cles": [
+     "Modification des montants des crédits FIR pour l'année 2026",
+     "Distinction entre crédits fongibles et crédits sanctuarisés par ARS",
+     "Détail des enveloppes protégées prévention et médico-social",
+     "Précision des transferts vers la DAF (article L. 174-1-2 CSS)"
+    ],
+    "champs": [],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Ce texte définit les ressources financières disponibles pour les ARS, impactant indirectement le budget des établissements via les dotations régionales.",
+    "dates": [],
+    "actions": [
+     "Intégrer les nouveaux montants du FIR dans les prévisions budgétaires régionales",
+     "Vérifier la répartition des enveloppes sanctuarisées (prévention, médico-social) par ARS"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -2108,10 +2340,39 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055182010",
    "date": "2026-12-04",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "Psychiatrie"
+   ],
    "id": "196a17a85bd03707",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Arrêté fixant les dotations régionales de financement pour l'année 2026",
+    "resume": "L'arrêté du 2 décembre 2026 définit les montants des dotations régionales destinées au financement des activités MCO, psychiatrie et SMR pour l'année 2026. Il précise également les transferts de crédits prévus à l'article L. 174-1-2 du code de la sécurité sociale par région. Ces montants remplacent ceux fixés par l'arrêté du 8 octobre 2026.",
+    "points_cles": [
+     "Fixation des dotations régionales pour les champs MCO, Psychiatrie et SMR en 2026",
+     "Précision des montants des transferts de crédits par région (Annexe II)",
+     "Abrogation de l'arrêté du 8 octobre 2026",
+     "Répartition des fonds selon les objectifs de santé publique et missions spécifiques"
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "Psychiatrie"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte détermine le montant exact des recettes publiques allouées aux établissements pour l'année 2026, impactant directement la trésorerie et la gestion budgétaire.",
+    "dates": [],
+    "actions": [
+     "Intégrer les nouveaux montants des dotations régionales dans les prévisions budgétaires 2026",
+     "Mettre à jour les tableaux de bord financiers par région et par champ d'activité",
+     "Informer la direction financière et les services de contrôle de gestion de l'abrogation de l'arrêté du 8 octobre 2026"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -2119,10 +2380,35 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177591",
    "date": "2026-12-03",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "c2e45aa4c501c769",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Ajout des implants orthopédiques à la liste des produits pris en charge en sus",
+    "resume": "Un nouvel arrêté du 2 décembre 2026 modifie la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation. Il ajoute spécifiquement le code LPP 3207581 correspondant aux implants orthopédiques. Cette modification s'applique à compter du treizième jour suivant la publication au Journal officiel.",
+    "points_cles": [
+     "Ajout du code LPP 3207581 (Implants orthopédiques) à l'annexe de l'arrêté du 2 mars 2005",
+     "Mise en application effective le treizième jour suivant la publication au Journal officiel",
+     "Concerne les produits pris en charge en sus des prestations d'hospitalisation",
+     "Application de l'article L. 162-22-7 du code de la sécurité sociale"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte modifie directement la liste des produits facturables en sus, impactant les recettes et le codage de la facturation.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3207581",
+     "Paramétrer les éditeurs de logiciel pour valider la facturation des implants orthopédiques en sus",
+     "Informer les services de chirurgie orthopédique de la nouvelle prestation valorisable"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -2130,10 +2416,37 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177550",
    "date": "2026-12-03",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "39ffdbf50237d7ba",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription de la spécialité HEMGENIX sur la liste des médicaments facturables en sus",
+    "resume": "Un arrêté du 1er décembre 2026 modifie la liste des spécialités pharmaceutiques prises en charge par l'assurance maladie en sus des prestations d'hospitalisation. La spécialité HEMGENIX, utilisée pour le traitement de l'hémophilie B sévère ou modérément sévère chez les adultes sans antécédents d'inhibiteurs, est officiellement inscrite sur cette liste. Cette inscription s'applique sous réserve que le prix revendiqué soit supérieur au seuil fixé par l'arrêté prévu à l'article L. 162-16-6 du code de la sécurité sociale.",
+    "points_cles": [
+     "Inscription de la spécialité HEMGENIX (UCD 3400890030748) sur la liste des médicaments facturables en sus",
+     "Indication thérapeutique : traitement de l'hémophilie B sévère et modérément sévère chez les patients adultes sans antécédents d'inhibiteurs",
+     "Condition d'application : prix supérieur au seuil fixé par l'arrêté prévu à l'article L. 162-16-6 du code de la sécurité sociale",
+     "Laboratoire titulaire : CSL BEHRING (ETRANACOGENE DEZAPARVOVEC)",
+     "Date d'entrée en vigueur : à compter de la publication au Journal officiel et des textes nécessaires à sa mise en œuvre"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte impacte directement la facturation des séjours hospitaliers pour les patients éligibles à ce médicament de thérapie innovante.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour la liste des spécialités facturables en sus dans les logiciels de facturation et de contrôle",
+     "Vérifier que le prix de HEMGENIX dépasse le seuil réglementaire avant d'appliquer la prise en charge en sus",
+     "Former les équipes codage et facturation sur la nouvelle inscription (UCD 3400890030748) et ses conditions d'éligibilité",
+     "Mettre à jour les référentiels de codage pour inclure le nouveau libellé de spécialité HEMGENIX"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "ATIH",
