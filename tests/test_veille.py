@@ -147,6 +147,15 @@ def test_synthese_locale_sans_cle(monkeypatch):
     assert len(envoye["corps"]["messages"][1]["content"]) < 7000
 
 
+def test_dates_de_publication_ecartees():
+    a = art(titre="Avis du 17 décembre 2026", date="2026-12-18")
+    brut = {"resume": "r", "dates": [{"date": "2026-12-17", "objet": "signature"},
+                                     {"date": "2026-12-18", "objet": "publication"},
+                                     {"date": "2027-03-01", "objet": "entrée en vigueur"}]}
+    texte = "17 décembre 2026, 18 décembre 2026, applicable au 1er mars 2027"
+    assert [d["objet"] for d in synthese._resultat(brut, a, texte, "m")["dates"]] == ["entrée en vigueur"]
+
+
 def test_page_illisible_synthese_sur_extrait(monkeypatch):
     def echec(url):
         raise OSError("403")

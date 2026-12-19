@@ -87,6 +87,14 @@ def controler(brut, texte):
     }
 
 
+def _resultat(brut, article, texte, modele):
+    r = controler(brut, article["titre"] + "\n" + texte)
+    # Une date de publication ou de signature (souvent dans le titre) n'est pas une échéance.
+    r["dates"] = [d for d in r["dates"] if d["date"] != article.get("date")
+                  and not date_presente(d["date"], article["titre"])]
+    return {**r, "modele": modele}
+
+
 def _demande(article, texte):
     return (f"Source : {article['source']}\nTitre : {article['titre']}\n"
             f"Publié le : {article['date']}\n\n<texte>\n{texte}\n</texte>")
@@ -103,7 +111,7 @@ def synthetiser_local(article, texte, modele):
     if not r.ok:
         raise RuntimeError(f"Ollama a répondu {r.status_code} : {r.text[:300]}")
     contenu = r.json()["message"]["content"]
-    return {**controler(json.loads(contenu), article["titre"] + "\n" + texte), "modele": modele}
+    return _resultat(json.loads(contenu), article, texte, modele)
 
 
 def synthetiser(article, texte, cle, modele):
@@ -127,5 +135,5 @@ def synthetiser(article, texte, cle, modele):
         if not r.ok:
             raise RuntimeError(f"Le LLM a répondu {r.status_code} : {r.text[:300]}")
         contenu = r.json()["choices"][0]["message"]["content"]
-        return {**controler(json.loads(contenu), article["titre"] + "\n" + texte), "modele": modele}
+        return _resultat(json.loads(contenu), article, texte, modele)
     raise RuntimeError(f"LLM indisponible (code {r.status_code})")
