@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T09:09:24+00:00",
+ "maj": "2026-12-19T10:22:20+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -34,59 +34,62 @@
   {
    "lundi": "2026-12-14",
    "synthese": {
-    "titre": "Mise à jour PMSI 2027, radiation codes prothèses et avis HAS sur actes digestifs",
-    "resume": "La semaine est marquée par la publication des programmes de groupage MCO/HAD/SMR pour 2026 et la mise en ligne des GHM 2027 liés à la refonte CMD06K. Parallèlement, l'arrêté du 14 décembre retire plusieurs codes prothèses cardiaques et ORL de la liste des produits pris en charge en sus des forfaits. La HAS valide ou refuse l'inscription de multiples actes digestifs sur la LAP, incluant l'anuscopie haute résolution et l'anoplastie muqueuse, tout en désinscrivant des procédures jugées insuffisantes.",
+    "titre": "Refonte CMD06K, radiation codes prothèses et avis HAS LAP",
+    "resume": "Cette semaine marque une refonte majeure du codage avec la publication des programmes de groupage 2026 (MCO, HAD, SMR) et la mise en ligne des regroupements GHM 2027 incluant la refonte CMD06K. Parallèlement, l'ATIH retire les codes prothèses cardiaques et ligaments de la liste des produits pris en charge hors forfait. La HAS a également publié plusieurs avis contradictoires sur la LAP : désinscription de la myorraphie rétro-anale et de l'injection sous-fissuraire pour service insuffisant, refus d'inscription pour les endoscopies lombaires (sauf PTED), mais validation pour l'anuscopie haute résolution, l'anoplastie muqueuse et l'endomicroscopie confocale pancréas.",
     "points_cles": [
      {
-      "texte": "Publication des programmes de groupage MCO, HAD et SMR pour 2026",
+      "texte": "Publication des programmes de groupage 2026 et mise en ligne des regroupements GHM 2027 liés à la refonte CMD06K, radiothérapie et dialyse.",
       "textes": [
-       "693cef3b9fdce017"
-      ]
-     },
-     {
-      "texte": "Mise en ligne des regroupements GHM 2027 liée à la refonte CMD06K",
-      "textes": [
+       "693cef3b9fdce017",
+       "2cff43a1bd6fdb1f",
        "10286f7052471c2f"
       ]
      },
      {
-      "texte": "Radiation de codes prothèses cardiaques, ligaments et implants ORL",
+      "texte": "Radiation des codes prothèses cardiaques et ligaments de la liste des produits pris en charge hors forfaits hospitaliers.",
       "textes": [
        "e13bebfa72947ab5"
       ]
      },
      {
-      "texte": "Validation par la HAS de l'inscription de l'anuscopie haute résolution sur la LAP",
+      "texte": "Désinscription de la myorraphie rétro-anale (HKCA002) et de l'injection sous-fissuraire anus pour service rendu insuffisant.",
       "textes": [
-       "a6b41aeef8840520"
+       "e9f256b920b326ea",
+       "7b613409e98a9e8b"
       ]
      },
      {
-      "texte": "Refus d'inscription des techniques d'exérèse de hernie discale sauf PTED",
+      "texte": "Refus d'inscription LAP pour les endoscopies lombaires (UBET, PIED, UBEI) sauf PTED soumis à conditions strictes.",
       "textes": [
        "e295ec3d45544761"
       ]
      },
      {
-      "texte": "Désinscriptions multiples : prothèses, myorraphie, injection sous-fissuraire et code HJFD001",
+      "texte": "Validation de l'inscription LAP pour l'anuscopie haute résolution, l'anoplastie muqueuse et l'endomicroscopie confocale pancréas.",
       "textes": [
-       "e13bebfa72947ab5",
-       "e9f256b920b326ea",
-       "7b613409e98a9e8b",
+       "f7c88083531a9400",
+       "a6b41aeef8840520",
+       "9d3753a2875a69cf",
+       "69784d7b1377f35c"
+      ]
+     },
+     {
+      "texte": "Désinscription du code CCAM HJFD001 en raison d'une signification médicale obsolète ou confuse.",
+      "textes": [
        "5bd37c28bec2dbed"
       ]
      }
     ],
     "actions": [
-     "Accéder aux programmes de groupage MCO/HAD/SMR sur le portail ATIH pour la mise à jour des logiciels.",
-     "Vérifier et mettre à jour les nomenclatures internes pour exclure les codes prothèses radiés.",
-     "Intégrer les nouvelles racines GHM 2027 et les règles CMD06K dans les outils de codage.",
-     "Inscrire l'anuscopie haute résolution et l'anoplastie muqueuse dans les logiciels de facturation.",
-     "Former les équipes cliniques aux indications strictes du PTED et aux nouveaux actes validés."
+     "Mettre à jour les logiciels de codage et nomenclatures internes pour intégrer la refonte CMD06K, exclure les codes radiés (prothèses, HKCA002, HJFD001) et inclure les nouveaux actes HAS.",
+     "Ajuster les protocoles de facturation et recueil de données spécifiques aux nouvelles indications validées (anuscopie, anoplastie, endomicroscopie pancréas).",
+     "Former les équipes cliniques et coders aux critères stricts d'indication du PTED et aux conditions des nouveaux actes HAS.",
+     "Vérifier l'historique des factures émises sur les codes radiés (prothèses, myorraphie) pour éviter une prise en charge erronée ou un refus de paiement.",
+     "Actualiser les dossiers patients et les listes d'actes disponibles pour refléter les changements de statut LAP et la suppression du code HJFD001."
     ],
-    "modele": "qwen3.5:4b"
+    "modele": "qwen3.5:9b"
    },
-   "empreinte": "ad356edc9c3c7c74",
+   "empreinte": "5ec30c9b8b13d1f9",
    "textes": [
     "5d8739cfd9c62c7a",
     "597dd402237bcca1",
@@ -146,7 +149,7 @@
     "087b7f3689cd882d",
     "f90241c5add95c51"
    ],
-   "en_attente": 4
+   "en_attente": 3
   },
   {
    "lundi": "2026-11-30",
@@ -1985,10 +1988,41 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055202020",
    "date": "2026-12-08",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "4f06effcc935d6ac",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Radiation de trois spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation",
+    "resume": "Un arrêté du 3 décembre 2026 modifie la liste des médicaments remboursables en plus de l'hospitalisation. Trois spécialités (tocilizumab ROACTEMRA et lanadelumab TAKHZYRO) sont radiées car elles ne sont pas administrées majoritairement à l'hôpital. Cette mesure prend effet au 1er janvier 2027.",
+    "points_cles": [
+     "Radiation de trois spécialités pharmaceutiques de la liste des produits facturables en sus",
+     "Critère d'exclusion : administration non majoritaire au cours d'une hospitalisation",
+     "Entrée en vigueur le 1er janvier 2027",
+     "Concernant les médicaments tocilizumab et lanadelumab",
+     "Impact sur la facturation des séjours d'hospitalisation pour ces indications"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet arrêté modifie directement les recettes de l'établissement en retirant le droit à la facturation en sus pour des produits spécifiques.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur de la radiation des trois spécialités pharmaceutiques"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les nomenclatures et règles de facturation pour exclure ces produits du tarif hospitalier en sus",
+     "Vérifier les prescriptions et administrations de tocilizumab et lanadelumab pour s'assurer qu'elles ne relèvent plus du remboursement en sus",
+     "Ajuster les processus de codage et de validation des séjours concernés avant le 1er janvier 2027"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
