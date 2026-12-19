@@ -23,7 +23,7 @@ Le tri se règle dans `veille/config.py`. La FEHAP n'est pas suivie : son site r
 4. Dans **Settings > Secrets and variables > Actions**, ajoutez le secret `GROQ_API_KEY`.
 5. Dans **Actions > Collecte et publication**, cliquez sur **Run workflow**. Si une première exécution a échoué avant l'étape 2, c'est normal.
 
-Sans clé, le site fonctionne et les articles portent la mention « Synthèse en attente ».
+Sans clé Groq, rien à faire : les synthèses sont rédigées chaque nuit par un modèle local. En attendant, les articles portent la mention « Synthèse en attente ».
 
 ### E-mail du lundi (facultatif)
 
