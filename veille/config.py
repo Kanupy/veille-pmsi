@@ -64,6 +64,8 @@ OLLAMA_URL = "http://localhost:11434/api/chat"
 MODELE_LOCAL = "qwen3.5:4b"
 CARACTERES_MAX_LOCAL = 6_000   # le processeur seul lit lentement : texte plus court
 SYNTHESES_MAX_LOCAL = 15
+CARACTERES_MAX_HEBDO = 9_000   # synthèses des textes transmises pour rédiger celle de la semaine
+HEBDO_MAX = 3                  # synthèses hebdomadaires rédigées par exécution
 
 
 def est_pertinent(texte):

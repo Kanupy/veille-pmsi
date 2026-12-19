@@ -33,21 +33,43 @@ def resume(a):
     return s["resume"] if s else a["extrait"] or "Synthèse en attente."
 
 
-def flux_rss(articles, site):
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+        "septembre", "octobre", "novembre", "décembre"]
+
+
+def periode(lundi_iso):
+    """« 14 au 20 décembre 2026 », « 30 novembre au 6 décembre 2026 »."""
+    d = date.fromisoformat(lundi_iso)
+    f = d + timedelta(days=6)
+    debut = f"{d.day}" if d.month == f.month else f"{d.day} {MOIS[d.month - 1]}"
+    if d.year != f.year:
+        debut += f" {d.year}"
+    return f"{debut} au {f.day} {MOIS[f.month - 1]} {f.year}"
+
+
+def flux_rss(semaines, articles, site):
+    """Un élément par semaine : la synthèse hebdomadaire et la liste de ses textes."""
+    par_id = {a["id"]: a for a in articles}
     rss = ET.Element("rss", version="2.0")
     canal = ET.SubElement(rss, "channel")
     for nom, v in (("title", "Veille PMSI"), ("link", site), ("language", "fr"),
-                   ("description", "Textes et actualités PMSI, avec synthèse automatique")):
+                   ("description", "Synthèse hebdomadaire des textes et actualités PMSI")):
         ET.SubElement(canal, nom).text = v
-    for a in [a for a in articles if visible(a)][:60]:
+    for sem in semaines[:26]:
+        textes = [par_id[i] for i in sem["textes"] if i in par_id and visible(par_id[i])]
+        if not textes:
+            continue
+        h = sem.get("synthese")
         i = ET.SubElement(canal, "item")
-        prefixe = "[Impact fort] " if importance(a) == "forte" else ""
-        ET.SubElement(i, "title").text = f"{prefixe}{a['source']} : {titre(a)}"
-        ET.SubElement(i, "link").text = a["url"]
-        ET.SubElement(i, "guid", isPermaLink="false").text = a["id"]
-        ET.SubElement(i, "pubDate").text = format_datetime(
-            datetime.fromisoformat(a["date"]).replace(tzinfo=timezone.utc))
-        ET.SubElement(i, "description").text = resume(a)
+        ET.SubElement(i, "title").text = f"Semaine du {periode(sem['lundi'])}" + (f" : {h['titre']}" if h and h["titre"] else "")
+        ET.SubElement(i, "link").text = f"{site}#semaine-{sem['lundi']}" if site else textes[0]["url"]
+        ET.SubElement(i, "guid", isPermaLink="false").text = f"semaine-{sem['lundi']}"
+        fin = date.fromisoformat(sem["lundi"]) + timedelta(days=6)
+        ET.SubElement(i, "pubDate").text = format_datetime(datetime(fin.year, fin.month, fin.day, tzinfo=timezone.utc))
+        corps = f"<p>{escape(h['resume'])}</p>" if h else "<p>Synthèse de la semaine en préparation.</p>"
+        corps += "<ul>" + "".join(f"<li>{escape(a['source'])} : <a href='{escape(a['url'])}'>{escape(titre(a))}</a></li>"
+                                  for a in textes) + "</ul>"
+        ET.SubElement(i, "description").text = corps
     ET.indent(rss)
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True)
 
@@ -67,13 +89,26 @@ def echeances(articles, aujourdhui=None, jours=60):
                    for d in (a.get("synthese") or {}).get("dates", []) if debut <= d["date"] <= fin))
 
 
-def composer(articles, site, aujourdhui=None):
+def composer(articles, site, aujourdhui=None, semaines=()):
     semaine, dates = selection_semaine(articles, aujourdhui), echeances(articles, aujourdhui)
     if not semaine and not dates:
         return None
     n = len(semaine)
     sujet = f"Veille PMSI : {n} nouveauté{'s' if n > 1 else ''} cette semaine"
     texte, html = [sujet, ""], []
+    # Synthèse de la dernière semaine complète, si elle est rédigée.
+    j = aujourdhui or date.today()
+    precedente = (j - timedelta(days=j.weekday() + 7)).isoformat()
+    h = next((s.get("synthese") for s in semaines if s["lundi"] == precedente), None)
+    if h:
+        texte += [f"SEMAINE DU {periode(precedente).upper()}", h["titre"], h["resume"],
+                  *(f"- {p['texte']}" for p in h["points_cles"]), ""]
+        html.append(f"<h2 style='font-size:18px;margin:24px 0 8px'>Semaine du {periode(precedente)}</h2>"
+                    f"<p style='margin:0 0 6px'><strong>{escape(h['titre'])}</strong></p>"
+                    f"<p style='margin:6px 0'>{escape(h['resume'])}</p>")
+        if h["points_cles"]:
+            html.append("<ul style='padding-left:20px'>" + "".join(
+                f"<li style='margin:4px 0'>{escape(p['texte'])}</li>" for p in h["points_cles"]) + "</ul>")
     if dates:
         texte.append("ÉCHÉANCES DES 60 PROCHAINS JOURS")
         html.append("<h2 style='font-size:18px;margin:24px 0 8px'>Échéances des 60 prochains jours</h2>"

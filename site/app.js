@@ -1,10 +1,10 @@
 "use strict";
-const PAR_PAGE = 40;
+const PAR_PAGE = 6; // semaines par page
 const CHAMPS = ["MCO", "SMR", "HAD", "Psychiatrie"];
 const IMPACT = { forte: "Impact fort", moyenne: "Impact moyen", faible: "Impact faible" };
 const $ = (s) => document.querySelector(s);
 const form = $("#filtres");
-let articles = [], limite = PAR_PAGE;
+let articles = [], semaines = new Map(), limite = PAR_PAGE;
 
 // Tout texte passe par textContent : le contenu des sources n'est jamais interprété comme du HTML.
 function el(nom, attributs = {}, ...enfants) {
@@ -21,6 +21,22 @@ const jour = (iso) => enDate(iso).toLocaleDateString("fr-FR", { day: "numeric", 
 const visible = (a) => a.synthese?.pertinent !== false;
 const lien = (url, texte) => el("a", { href: /^https:\/\//.test(url) ? url : "#", target: "_blank", rel: "noopener noreferrer" }, texte);
 const titre = (a) => a.synthese?.titre_court || a.titre;
+const ORDRE = { forte: 0, moyenne: 1, faible: 2 };
+const rang = (a) => a.synthese ? ORDRE[a.synthese.importance] ?? 1 : 3;
+const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+function lundi(iso) {
+  const d = enDate(iso);
+  d.setDate(d.getDate() - (d.getDay() + 6) % 7);
+  return isoLocal(d).slice(0, 10);
+}
+function periode(l) {
+  const d = enDate(l), f = enDate(l);
+  f.setDate(f.getDate() + 6);
+  let debut = String(d.getDate());
+  if (d.getMonth() !== f.getMonth()) debut += " " + MOIS[d.getMonth()];
+  if (d.getFullYear() !== f.getFullYear()) debut += " " + d.getFullYear();
+  return `${debut} au ${f.getDate()} ${MOIS[f.getMonth()]} ${f.getFullYear()}`;
+}
 
 function lireFiltres() {
   const f = new FormData(form);
@@ -44,48 +60,78 @@ function liste(intitule, elements) {
   return elements.length ? [el("h4", {}, intitule), el("ul", {}, ...elements.map((x) => el("li", {}, x)))] : [];
 }
 
-function carte(a) {
+// Un texte de la semaine : une ligne qui se déplie sur sa synthèse.
+function carteTexte(a) {
   const s = a.synthese;
-  const infos = el("p", { class: "infos" });
-  const morceaux = [s && el("span", { class: s.importance }, IMPACT[s.importance]),
-    s && !visible(a) && "Jugé hors sujet", s?.theme, a.champs.join(", ")].filter(Boolean);
-  infos.append(...morceaux.map((m) => typeof m === "string" ? el("span", {}, m) : m));
-  const contenu = el("div", { class: "contenu" }, el("h3", {}, lien(a.url, titre(a))), morceaux.length && infos);
+  const resume = el("summary", {}, el("span", { class: "titre-texte" }, titre(a)),
+    el("span", { class: "infos" }, s ? el("span", { class: s.importance }, IMPACT[s.importance]) : el("span", { class: "attente" }, "Synthèse en attente"),
+      s && !visible(a) ? el("span", {}, "Jugé hors sujet") : null, el("time", { datetime: a.date }, jour(a.date))));
+  const corps = el("div", { class: "contenu" });
   if (s) {
-    contenu.append(el("p", {}, s.resume), el("details", {}, el("summary", {}, "Points clés et actions"),
-      ...liste("Points clés", s.points_cles), ...liste("À faire", s.actions),
+    corps.append(el("p", {}, s.resume), ...liste("Points clés", s.points_cles), ...liste("À faire", s.actions),
       ...liste("Dates", s.dates.map((d) => `${jour(d.date)} : ${d.objet}`)),
-      ...(s.justification ? [el("h4", {}, "Pourquoi ce niveau d'impact"), el("p", {}, s.justification)] : []),
-      ...(titre(a) !== a.titre ? [el("h4", {}, "Titre officiel"), el("p", {}, a.titre)] : [])));
+      ...(s.justification ? [el("h4", {}, "Pourquoi ce niveau d'impact"), el("p", {}, s.justification)] : []));
+  } else if (a.extrait) corps.append(el("p", {}, a.extrait));
+  const infos = [s?.theme, a.champs.join(", ")].filter(Boolean);
+  if (infos.length) corps.append(el("p", { class: "infos" }, ...infos.map((x) => el("span", {}, x))));
+  corps.append(el("p", {}, lien(a.url, titre(a) !== a.titre ? `Texte officiel : ${a.titre}` : "Lire le texte officiel")));
+  return el("details", { class: "texte", "data-impact": s ? s.importance : "attente" }, resume, corps);
+}
+
+function carteSemaine(l, textes, deplier) {
+  const sem = semaines.get(l) ?? {}, h = sem.synthese;
+  const forts = textes.filter((a) => a.synthese?.importance === "forte").length;
+  const sources = [...new Set(textes.map((a) => a.source))];
+  const marque = textes.length ? ["forte", "moyenne", "faible"][Math.min(...textes.map(rang))] ?? "attente" : "attente";
+  const section = el("section", { class: "semaine", id: `semaine-${l}`, "data-impact": marque, "aria-labelledby": `t-${l}` },
+    el("h2", { id: `t-${l}` }, `Semaine du ${periode(l)}`),
+    el("p", { class: "infos" }, el("span", {}, `${textes.length} texte${textes.length > 1 ? "s" : ""}`),
+      forts ? el("span", { class: "forte" }, `${forts} à impact fort`) : null, el("span", {}, sources.join(", "))));
+  const parId = new Map(textes.map((a) => [a.id, a]));
+  if (h) {
+    section.append(el("h3", {}, h.titre || `Semaine du ${periode(l)}`), el("p", { class: "resume" }, h.resume));
+    if (h.points_cles.length) section.append(el("ul", { class: "points" }, ...h.points_cles.map((p) => {
+      const refs = p.textes.map((i) => parId.get(i)).filter(Boolean);
+      return el("li", {}, p.texte + (refs.length ? " " : ""), ...refs.flatMap((a, n) => [n ? ", " : "", lien(a.url, a.source)]));
+    })));
+    if (h.actions.length) section.append(el("div", { class: "a-faire" }, ...liste("À faire cette semaine", h.actions)));
   } else {
-    if (a.extrait) contenu.append(el("p", {}, a.extrait));
-    contenu.append(el("p", { class: "infos" }, el("span", { class: "attente" }, "Synthèse en attente")));
+    const attente = sem.en_attente ?? textes.filter((a) => !a.synthese).length;
+    section.append(el("p", { class: "infos" }, el("span", { class: "attente" }, attente
+      ? `Synthèse de la semaine en préparation : ${attente} texte${attente > 1 ? "s" : ""} encore à synthétiser.`
+      : "Synthèse de la semaine en préparation.")));
   }
-  return el("article", { "data-impact": s ? s.importance : "attente" }, el("p", { class: "meta" }, el("strong", {}, a.source), " ",
-    el("time", { datetime: a.date }, jour(a.date))), contenu);
+  const groupes = el("div", { class: "groupes" });
+  for (const source of sources.sort((x, y) => x.localeCompare(y, "fr"))) {
+    const du = textes.filter((a) => a.source === source).sort((x, y) => rang(x) - rang(y) || y.date.localeCompare(x.date));
+    groupes.append(el("h4", {}, `${source} (${du.length})`), ...du.map(carteTexte));
+  }
+  const tous = el("details", { class: "sources" }, el("summary", {}, textes.length > 1 ? `Voir les ${textes.length} textes de la semaine, par source` : "Voir le texte de la semaine"), groupes);
+  tous.open = deplier;
+  section.append(tous);
+  return section;
 }
 
 function afficher() {
   const f = lireFiltres(), trouves = filtrer(f);
   const actifs = f.q || f.champs.length || f.source || f.theme || f.impact || f.periode || f.ecartes;
-  $("#bilan").textContent = trouves.length ? `${trouves.length} article${trouves.length > 1 ? "s" : ""}`
-    : "Aucun article ne correspond à ces filtres.";
-  $("#effacer").hidden = !actifs;
-  const zone = $("#articles");
-  zone.replaceChildren();
-  let mois = "";
-  for (const a of trouves.slice(0, limite)) {
-    if (a.date.slice(0, 7) !== mois) {
-      mois = a.date.slice(0, 7);
-      const nom = enDate(a.date).toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
-      zone.append(el("h2", {}, nom[0].toUpperCase() + nom.slice(1)));
-    }
-    zone.append(carte(a));
+  const parSemaine = new Map();
+  for (const a of trouves) {
+    const l = lundi(a.date);
+    if (!parSemaine.has(l)) parSemaine.set(l, []);
+    parSemaine.get(l).push(a);
   }
-  $("#plus").hidden = trouves.length <= limite;
+  const lundis = [...parSemaine.keys()].sort().reverse();
+  $("#bilan").textContent = trouves.length
+    ? `${lundis.length} semaine${lundis.length > 1 ? "s" : ""}, ${trouves.length} texte${trouves.length > 1 ? "s" : ""}`
+    : "Aucun texte ne correspond à ces filtres.";
+  $("#effacer").hidden = !actifs;
+  // Avec un filtre, les textes trouvés sont montrés tout de suite.
+  $("#articles").replaceChildren(...lundis.slice(0, limite).map((l) => carteSemaine(l, parSemaine.get(l), Boolean(actifs))));
+  $("#plus").hidden = lundis.length <= limite;
 
   const p = new URLSearchParams([...new FormData(form)].filter(([, v]) => v));
-  history.replaceState(null, "", p.size ? "?" + p : location.pathname);
+  history.replaceState(null, "", (p.size ? "?" + p : location.pathname) + location.hash);
 }
 
 function afficherDates(maximum) {
@@ -101,6 +147,7 @@ function afficherDates(maximum) {
 
 function preparer(donnees) {
   articles = donnees.articles;
+  semaines = new Map((donnees.semaines ?? []).map((s) => [s.lundi, s]));
   for (const a of articles) {
     const s = a.synthese;
     a.index = simplifier([a.titre, a.extrait, a.source, s?.titre_court, s?.resume, s?.theme,
@@ -128,6 +175,7 @@ function preparer(donnees) {
   $("#alerte").textContent = `Dernière collecte incomplète. Source à consulter directement : ${pannes.join(", ")}.`;
   afficherDates(4);
   afficher();
+  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
 }
 
 $("#champs").append(...CHAMPS.map((c) =>
@@ -138,7 +186,8 @@ $("#plus").addEventListener("click", () => {
   const premier = limite;
   limite += PAR_PAGE;
   afficher();
-  document.querySelectorAll("article h3 a")[premier]?.focus();
+  document.querySelectorAll(".semaine > h2")[premier]?.setAttribute("tabindex", "-1");
+  document.querySelectorAll(".semaine > h2")[premier]?.focus();
 });
 $("#toutes").addEventListener("click", () => {
   afficherDates(Infinity);

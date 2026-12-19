@@ -14,7 +14,7 @@
 <script src="app.js" defer></script>
 </head>
 <body>
-<a class="evitement" href="#liste">Aller aux articles</a>
+<a class="evitement" href="#liste">Aller aux semaines</a>
 <header class="entete">
   <h1>Veille PMSI</h1>
   <p class="sous-titre">Les textes de l'ATIH, du Journal officiel, de la HAS et des fédérations hospitalières qui touchent au codage, au recueil et au financement.</p>
@@ -23,7 +23,7 @@
 </header>
 <p id="alerte" class="alerte" hidden></p>
 
-<form id="filtres" class="filtres" role="search" aria-label="Filtrer les articles">
+<form id="filtres" class="filtres" role="search" aria-label="Filtrer les textes">
   <label class="champ large">Rechercher
     <input type="search" name="q" placeholder="Mot, acte, référence de texte" autocomplete="off">
   </label>
@@ -55,13 +55,13 @@
     <button type="button" id="toutes" hidden>Toutes les échéances</button>
   </aside>
   <main id="liste" tabindex="-1">
-    <div class="bilan"><p id="bilan" role="status">Chargement des articles.</p>
+    <div class="bilan"><p id="bilan" role="status">Chargement de la veille.</p>
       <button type="button" id="effacer" hidden>Effacer les filtres</button></div>
     <div id="articles"></div>
     <button type="button" id="plus" hidden>Afficher la suite</button>
   </main>
 </div>
 <footer>Les synthèses sont produites automatiquement et peuvent contenir des erreurs. Seul le texte source fait foi.</footer>
-<noscript>Ce site a besoin de JavaScript. Les articles restent disponibles dans le <a href="feed.xml">flux RSS</a>.</noscript>
+<noscript>Ce site a besoin de JavaScript. Les synthèses restent disponibles dans le <a href="feed.xml">flux RSS</a>.</noscript>
 </body>
 </html>

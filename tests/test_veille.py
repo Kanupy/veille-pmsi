@@ -224,3 +224,33 @@ def test_envoi_smtp(monkeypatch):
     monkeypatch.setattr(sorties.smtplib, "SMTP", Smtp)
     sorties.envoyer("s", "t", "<p>h</p>")
     assert envois == ["tls", "login", ("de@x.test", ["a@x.test", "b@x.test"])]
+
+
+def test_semaines_redigees_quand_tous_les_textes_sont_prets(monkeypatch):
+    from veille import hebdo
+    appels = []
+    def appeler(consigne, demande, cle, modele):
+        appels.append(demande)
+        return {"titre": "T", "resume": "R", "points_cles": [{"texte": "P", "textes": [1, 9]}], "actions": ["A"]}
+    monkeypatch.setattr(synthese, "appeler", appeler)
+    pret = art(id="a", date="2026-12-15", synthese=synth(importance="forte"))
+    hors = art(id="b", date="2026-12-16", synthese=synth(pertinent=False))
+    attente = art(id="c", date="2026-12-08", synthese=None)
+    s = hebdo.semaines([pret, hors, attente], [], None, "m", 3)
+    assert [x["lundi"] for x in s] == ["2026-12-14", "2026-12-07"]
+    assert s[0]["synthese"]["points_cles"] == [{"texte": "P", "textes": ["a"]}]
+    assert s[0]["textes"] == ["b", "a"] and s[1]["synthese"] is None and s[1]["en_attente"] == 1
+    assert len(appels) == 1 and "[1] " in appels[0] and "[2]" not in appels[0]
+    # Rien n'a changé : pas de nouvel appel.
+    hebdo.semaines([pret, hors, attente], s, None, "m", 3)
+    assert len(appels) == 1
+
+
+def test_periode_et_flux_hebdomadaire():
+    assert sorties.periode("2026-12-14") == "14 au 20 décembre 2026"
+    assert sorties.periode("2026-11-30") == "30 novembre au 6 décembre 2026"
+    assert sorties.periode("2026-12-28") == "28 décembre 2026 au 3 janvier 2027"
+    a = art(id="a", date="2026-12-15")
+    sem = [{"lundi": "2026-12-14", "textes": ["a"], "synthese": {"titre": "Titre", "resume": "R <b>", "points_cles": [], "actions": []}}]
+    xml = sorties.flux_rss(sem, [a], "https://s.fr/").decode()
+    assert "Semaine du 14 au 20 décembre 2026 : Titre" in xml and "#semaine-2026-12-14" in xml and "<b>" not in xml

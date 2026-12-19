@@ -100,28 +100,22 @@ def _demande(article, texte):
             f"Publié le : {article['date']}\n\n<texte>\n{texte}\n</texte>")
 
 
-def synthetiser_local(article, texte, modele):
+def _local(consigne, demande, modele):
     """Modèle servi par Ollama sur la machine qui exécute la collecte."""
-    texte = texte[:config.CARACTERES_MAX_LOCAL]
     corps = {"model": modele, "stream": False, "format": "json", "think": False,
              "options": {"temperature": 0.1, "num_ctx": 8192, "num_predict": 1500},
-             "messages": [{"role": "system", "content": CONSIGNE},
-                          {"role": "user", "content": _demande(article, texte)}]}
+             "messages": [{"role": "system", "content": consigne}, {"role": "user", "content": demande}]}
     r = requests.post(config.OLLAMA_URL, json=corps, timeout=900)
     if not r.ok:
         raise RuntimeError(f"Ollama a répondu {r.status_code} : {r.text[:300]}")
-    contenu = r.json()["message"]["content"]
-    return _resultat(json.loads(contenu), article, texte, modele)
+    return json.loads(r.json()["message"]["content"])
 
 
-def synthetiser(article, texte, cle, modele):
-    if not cle:
-        return synthetiser_local(article, texte, modele)
-    demande = _demande(article, texte)
+def _api(consigne, demande, cle, modele):
     corps = {"model": modele, "temperature": 0.1, "max_tokens": 2000,
              **({"reasoning_effort": "low"} if "gpt-oss" in modele else {}),
              "response_format": {"type": "json_object"},
-             "messages": [{"role": "system", "content": CONSIGNE}, {"role": "user", "content": demande}]}
+             "messages": [{"role": "system", "content": consigne}, {"role": "user", "content": demande}]}
     for essai in range(4):
         r = requests.post(config.API_URL, json=corps, headers={"Authorization": f"Bearer {cle}"}, timeout=120)
         if r.status_code in (401, 403):
@@ -134,6 +128,16 @@ def synthetiser(article, texte, cle, modele):
             continue
         if not r.ok:
             raise RuntimeError(f"Le LLM a répondu {r.status_code} : {r.text[:300]}")
-        contenu = r.json()["choices"][0]["message"]["content"]
-        return _resultat(json.loads(contenu), article, texte, modele)
+        return json.loads(r.json()["choices"][0]["message"]["content"])
     raise RuntimeError(f"LLM indisponible (code {r.status_code})")
+
+
+def appeler(consigne, demande, cle, modele):
+    """Avec une clé : API (Groq par défaut). Sans clé : modèle local."""
+    return _api(consigne, demande, cle, modele) if cle else _local(consigne, demande, modele)
+
+
+def synthetiser(article, texte, cle, modele):
+    if not cle:
+        texte = texte[:config.CARACTERES_MAX_LOCAL]
+    return _resultat(appeler(CONSIGNE, _demande(article, texte), cle, modele), article, texte, modele)

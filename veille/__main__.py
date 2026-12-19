@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config, sorties, sources, synthese
+from . import config, hebdo, sorties, sources, synthese
 
 RACINE = Path(__file__).resolve().parent.parent
 ARTICLES = RACINE / "site/data/articles.json"
@@ -60,15 +60,22 @@ def lire_texte(article):
         return article["extrait"]
 
 
-def completer_syntheses(articles):
+def fournisseur():
+    """(clé, modèle, local) ; modèle vaut None quand aucun LLM n'est disponible."""
     cle = os.environ.get("GROQ_API_KEY")
     local = not cle and os.environ.get("LLM_LOCAL") == "1"
+    if not cle and not local:
+        return None, None, False
+    return cle, os.environ.get("LLM_MODEL") or (config.MODELE_LOCAL if local else config.MODELE), local
+
+
+def completer_syntheses(articles):
+    cle, modele, local = fournisseur()
     attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5),
                      key=lambda a: a["date"], reverse=True)
-    if not cle and not local:
+    if not modele:
         print(f"GROQ_API_KEY absente : {len(attente)} article(s) sans synthèse.")
         return
-    modele = os.environ.get("LLM_MODEL") or (config.MODELE_LOCAL if local else config.MODELE)
     maximum = config.SYNTHESES_MAX_LOCAL if local else config.SYNTHESES_MAX
     pause, de_suite = 0 if local else config.PAUSE_SYNTHESE, 0
     print(f"Synthèses avec {modele} ({'local' if local else 'API'}) : {min(len(attente), maximum)} sur {len(attente)} en attente.")
@@ -114,15 +121,18 @@ def collecter():
             suivi[nom] = {**suivi.get(nom, {}), "ok": False}
     completer_syntheses(articles)
     articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
-    ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "articles": articles})
+    cle, modele, _ = fournisseur()
+    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, config.HEBDO_MAX)
+    ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})
     ecrire(ETAT, etat)
-    (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(articles, os.environ.get("SITE_URL", "")))
+    (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(semaines, articles, os.environ.get("SITE_URL", "")))
     if not any(s["ok"] for s in suivi.values()):
         sys.exit("Toutes les sources ont échoué.")
 
 
 def courriel(apercu):
-    message = sorties.composer(lire(ARTICLES, {"articles": []})["articles"], os.environ.get("SITE_URL", ""))
+    base = lire(ARTICLES, {"articles": []})
+    message = sorties.composer(base["articles"], os.environ.get("SITE_URL", ""), semaines=base.get("semaines", []))
     if not message:
         print("Rien de nouveau cette semaine : aucun e-mail.")
     elif apercu:

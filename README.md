@@ -1,6 +1,6 @@
 # Veille PMSI
 
-Site de veille réglementaire sur le PMSI. GitHub Actions lit les sources chaque jour, un LLM gratuit (Groq) rédige une synthèse de chaque nouveau texte et GitHub Pages publie le site.
+Site de veille réglementaire sur le PMSI. GitHub Actions lit les sources chaque jour, un LLM gratuit (Groq) rédige une synthèse de chaque nouveau texte, puis une synthèse par semaine (les textes de la semaine restent consultables, classés par source, et GitHub Pages publie le site.
 
 ## Sources
 
