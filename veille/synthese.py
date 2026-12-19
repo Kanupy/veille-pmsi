@@ -87,9 +87,29 @@ def controler(brut, texte):
     }
 
 
+def _demande(article, texte):
+    return (f"Source : {article['source']}\nTitre : {article['titre']}\n"
+            f"Publié le : {article['date']}\n\n<texte>\n{texte}\n</texte>")
+
+
+def synthetiser_local(article, texte, modele):
+    """Modèle servi par Ollama sur la machine qui exécute la collecte."""
+    texte = texte[:config.CARACTERES_MAX_LOCAL]
+    corps = {"model": modele, "stream": False, "format": "json", "think": False,
+             "options": {"temperature": 0.1, "num_ctx": 8192, "num_predict": 1500},
+             "messages": [{"role": "system", "content": CONSIGNE},
+                          {"role": "user", "content": _demande(article, texte)}]}
+    r = requests.post(config.OLLAMA_URL, json=corps, timeout=900)
+    if not r.ok:
+        raise RuntimeError(f"Ollama a répondu {r.status_code} : {r.text[:300]}")
+    contenu = r.json()["message"]["content"]
+    return {**controler(json.loads(contenu), article["titre"] + "\n" + texte), "modele": modele}
+
+
 def synthetiser(article, texte, cle, modele):
-    demande = (f"Source : {article['source']}\nTitre : {article['titre']}\n"
-               f"Publié le : {article['date']}\n\n<texte>\n{texte}\n</texte>")
+    if not cle:
+        return synthetiser_local(article, texte, modele)
+    demande = _demande(article, texte)
     corps = {"model": modele, "temperature": 0.1, "max_tokens": 2000,
              **({"reasoning_effort": "low"} if "gpt-oss" in modele else {}),
              "response_format": {"type": "json_object"},

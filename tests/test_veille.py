@@ -132,6 +132,21 @@ def test_quota_du_jour_arrete_les_syntheses(monkeypatch):
         synthese.synthetiser(art(), "texte", "cle", "m")
 
 
+def test_synthese_locale_sans_cle(monkeypatch):
+    envoye = {}
+    class R:
+        ok = True
+        def json(self):
+            return {"message": {"content": json.dumps({"resume": "local"})}}
+    def post(url, json, timeout):
+        envoye.update(url=url, corps=json)
+        return R()
+    monkeypatch.setattr(synthese.requests, "post", post)
+    r = synthese.synthetiser(art(), "x" * 20000, None, "petit")
+    assert r["resume"] == "local" and envoye["url"] == synthese.config.OLLAMA_URL
+    assert len(envoye["corps"]["messages"][1]["content"]) < 7000
+
+
 def test_page_illisible_synthese_sur_extrait(monkeypatch):
     def echec(url):
         raise OSError("403")

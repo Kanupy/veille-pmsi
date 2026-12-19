@@ -59,6 +59,12 @@ CARACTERES_MAX = 12_000   # texte transmis au LLM, par article (environ 3 500 je
 SYNTHESES_MAX = 12        # par exécution : reste sous le quota quotidien
 PAUSE_SYNTHESE = 50       # secondes entre deux synthèses : reste sous le quota par minute
 
+# Sans clé GROQ_API_KEY : modèle local servi par Ollama sur la machine GitHub (sans carte graphique).
+OLLAMA_URL = "http://localhost:11434/api/chat"
+MODELE_LOCAL = "qwen3.5:4b"
+CARACTERES_MAX_LOCAL = 6_000   # le processeur seul lit lentement : texte plus court
+SYNTHESES_MAX_LOCAL = 15
+
 
 def est_pertinent(texte):
     return bool(RE_MOTS.search(texte)) and not RE_EXCLUS.search(texte)

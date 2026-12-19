@@ -62,13 +62,17 @@ def lire_texte(article):
 
 def completer_syntheses(articles):
     cle = os.environ.get("GROQ_API_KEY")
+    local = not cle and os.environ.get("LLM_LOCAL") == "1"
     attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5),
                      key=lambda a: a["date"], reverse=True)
-    if not cle:
+    if not cle and not local:
         print(f"GROQ_API_KEY absente : {len(attente)} article(s) sans synthèse.")
         return
-    modele, de_suite = os.environ.get("LLM_MODEL") or config.MODELE, 0
-    for a in attente[:config.SYNTHESES_MAX]:
+    modele = os.environ.get("LLM_MODEL") or (config.MODELE_LOCAL if local else config.MODELE)
+    maximum = config.SYNTHESES_MAX_LOCAL if local else config.SYNTHESES_MAX
+    pause, de_suite = 0 if local else config.PAUSE_SYNTHESE, 0
+    print(f"Synthèses avec {modele} ({'local' if local else 'API'}) : {min(len(attente), maximum)} sur {len(attente)} en attente.")
+    for a in attente[:maximum]:
         fichier = ATTENTE / f"{a['id']}.txt"
         try:
             texte = fichier.read_text("utf-8") if fichier.exists() else lire_texte(a)
@@ -90,7 +94,7 @@ def completer_syntheses(articles):
             print(f"::warning::Synthèse impossible ({type(e).__name__} : {str(e)[:300]}) : {a['url']}")
             if de_suite == 3:  # panne probable : on réessaiera à la prochaine exécution
                 return
-        time.sleep(config.PAUSE_SYNTHESE)  # l'offre gratuite limite le débit
+        time.sleep(pause)  # l'offre gratuite limite le débit
 
 
 def collecter():
