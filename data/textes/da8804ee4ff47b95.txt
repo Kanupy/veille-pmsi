@@ -1,0 +1,141 @@
+Linkedin Facebook Twitter Bluesky Imprimer Courriel Copier dans le presse papier Note d’information n° DGS/PP2/2026/179 du 11 décembre 2026 relative à l’enquête achat et consommation des médicaments à l’hôpital menée par l’Agence technique de l’information sur l’hospitalisation (ATIH) BO du 15/12/2026 Date de signature 11/12/2026 Note d’information Établissements de santé/Organisation Télécharger le document SFHP2632126N.pdf (PDF - 189 Ko) Note d’information n° DGS/PP2/2026/179 du 11 décembre 2026 relative à l’enquête achat et consommation des médicaments à l’hôpital menée par l’Agence technique de l’information sur l’hospitalisation (ATIH) La ministre de la santé, des familles, de l'autonomie et des personnes handicapées à Mesdames et Messieurs les directeurs généraux des agences régionales de santé (ARS) Référence NOR : SFHP2632126N (numéro interne : 2026/179) Date de signature 11/12/2026 Emetteur Ministère de la santé, des familles, de l’autonomie et des personnes handicapées Direction générale de la santé (DGS) Objet Enquête achat et consommation des médicaments à l’hôpital menée par l’Agence technique de l’information sur l’hospitalisation (ATIH). Contact utile Bureau du médicament (PP2) Maud ANFOSSO Mél. : maud.anfosso@sante.gouv.fr Nombre de pages et annexe 3 pages et aucune annexe Résumé Cette note d’information a pour objet de rappeler que la participation à l’enquête « achat et consommation de médicaments en établissements de santé » est essentielle pour la connaissance et l’amélioration de la prise en charge médicamenteuse en France. Dans le cadre de cette enquête, les établissements de santé sont sollicités afin de transmettre les quantités achetées, délivrées et rétrocédées ainsi que les prix d’achat de chaque médicament. L’intérêt de cette enquête est corrélé au nombre d’établissements participant. L’exploitation de ces données permettra, à partir des tableaux de bord réalisés par l’ATIH, de disposer à l’échelon régional et national, d’une meilleure connaissance des consommations de médicaments, des prix d’achat, d’évaluer la pénétration des médicaments inscrits au répertoire des génériques et des biosimilaires ainsi que d’analyser les pratiques de prescription. Les établissements de santé ayant participé à l’enquête pourront accéder à l’ensemble de leurs données, ainsi qu’à certaines informations supplémentaires permettant de se comparer entre eux. Des restitutions sont aussi disponibles sur le site internet de l’ATIH : Enquête Achat et consommation de médicaments à l'hôpital 2026 – ATIH Mention Outre-mer Ces dispositions s’appliquent dans les départements et régions d’Outre-mer, à Saint-Barthélemy et à Saint-Martin. Mots-clés ATIH - Enquête médicaments - Établissement de santé. Classement thématique Établissements de santé – Organisation Textes de référence -  Instruction n° DGOS/PF2/2015/56 du 24 février 2015 relative au transfert de la maîtrise d’ouvrage de la DREES à l’ATIH de l’enquête médicament à l’hôpital et des modalités de recueil des données de consommation des médicaments ; -  Instruction n° DGOS/PF2/2016/276 du 2 septembre 2016 relative à la reconduction de l'enquête achat et consommation des médicaments à l'hôpital menée par l'ATIH, aux modalités de recueil des données de consommation des médicaments et à l'accompagnement des établissements de santé. Rediffusion locale Les agences régionales de santé (ARS) doivent assurer la diffusion de cette note auprès des établissements de santé. Publiée au BO Oui I- Contexte et enjeux L’enquête achat et consommation des médicaments à l’hôpital constitue un enjeu national pour connaître et partager les données d’utilisation des médicaments en établissement de santé et piloter les politiques publiques. Outre l’amélioration continue des procédures d’achats, les données recueillies sont notamment utilisées dans le suivi des consommations des génériques et biosimilaires ainsi que pour la construction des listes spécifiques des secteurs Hospitalisation à domicile (HAD) et Soins médicaux et de réadaptation ( SMR). En 2025, 1314 établissements ont participé à cette enquête. L'analyse des réponses selon le champ d'intervention des structures interrogées met en évidence la répartition suivante : 41% de multichamps, 25% de MCO (Médecine, Chirurgie, Obstétrique) seul, 22% SMR (Soins Médicaux et de Réadaptation), 9% PSY (psychiatrie) seul, 2% HAD (Hospitalisation à domicile) seul, Et 1% d’USLD (Unité de Soins de Longue Durée). Des données sont disponibles sur le site de l’ATIH et notamment : Les palmarès par classe anatomique, thérapeutique et chimique (ATC) et dénomination commune internationale (DCI) ; Les palmarès par région et type d’établissements. II- Établissements concernés Il s’agit d’une enquête annuelle rétrospective (déclaration en 2027 des achats et consommations de l’année 2026) intéressant tous les établissements sanitaires des secteurs public et privé, ainsi que les hôpitaux du service de santé des armées disposant d’une pharmacie à usage intérieur (PUI). III- Données à collecter et modalités de recueil Il est demandé aux établissements de santé de recueillir pour chaque spécialité pharmaceutique les informations suivantes : Le numéro Fichier national des établissements sanitaires et sociaux-Programme de médicalisation des systèmes d'information (FINESS PMSI) ; Le code unité commune de dispensation UCD et le libellé du code UCD ; Les quantités achetées par l’établissement (exprimées en nombre entier d’UCD) ; Les quantités délivrées (exprimées en nombre entier d’UCD) ; Les quantités rétrocédées par l’établissement (exprimées en nombre entier d’UCD) ; Les quantités délivrées aux établissements d’hébergement pour les personnes âgées dépendantes (EHPAD) rattachées à un établissement de santé (exprimées en nombre entier d’UCD) ; Le prix moyen pondéré d’achat unitaire toutes taxes comprises ; Le dernier prix d’achat unitaire toutes taxes comprises. Les outils seront mis à disposition par l’ATIH au cours du mois de février 2027. Le calendrier prévisionnel de recueil s’étend du 1er février au 31 mars 2027 pendant lesquels les établissements transmettront leurs données sur la plateforme ATIH dédiée. L’ATIH propose des restitutions des données de l’enquête sur son site Data Avancé à l’adresse suivante : https://data-avance.atih.sante.fr/explore/assets/enquete-medicaments/ accessible avec des identifiants PLAGE ; aussi, plus la participation à cette enquête sera importante, plus les restitutions seront de qualité. L’adresse de la page est : https://enquete-medicaments.atih.sante.fr/enquete-medicaments/ pour la plateforme. La documentation est disponible sur le site de l’ATIH : https://www.atih.sante.fr/les-enquetes-medicaments . Pour les établissements qui le souhaitent, les Observatoires du médicament, des dispositifs médicaux et de l'innovation thérapeutique (OMEDITs) peuvent jouer un rôle d’accompagnement, en lien avec les ARS. Cette note d’information est applicable aux territoires ultramarins des ARS. Vous êtes invités à faire part de toute difficulté ou retard à l’adresse courriel suivante : DGS-PP2@sante.gouv.fr La rigueur et l’exhaustivité des contributions des établissements ayant participé l’année dernière à cette enquête ont été très précieuses, ils nourrissent chaque année les réflexions et constituent un pilier essentiel pour orienter les travaux sur chaque secteur de financement. Afin d’assurer la pleine représentativité des données recueillies, une mobilisation de l'ensemble des acteurs est indispensable, dans la mesure des disponibilités des équipes concernées pour la réalisation de cette enquête. Nous vous rappelons que depuis novembre 2024, une nouvelle restitution des données de cette enquête est disponible. Elle est accessible avec vos identifiants PLAGE dans la rubrique Activité sanitaire au sein de Data Avancé, la plateforme remplaçant ScanSanté ( https://data-avance.atih.sante.fr/explore/assets/enquete-medicaments/ ). Je vous remercie pour votre engagement. Pour la ministre et par délégation : Le directeur général de la santé, Grégory EMERY Partager cet article Linkedin Facebook Twitter Bluesky Imprimer Courriel Copier dans le presse papier
+
+Document joint :
+1 
+Note d’information n° DGS/PP2/2026/179 du 11 décembre 2026 relative à l’enquête achat 
+et consommation des médicaments à l’hôpital menée par l’Agence technique de 
+l’information sur l’hospitalisation (ATIH) 
+La ministre de la santé, des familles, de l'autonomie 
+et des personnes handicapées 
+à 
+Mesdames et Messieurs les directeurs généraux 
+des agences régionales de santé (ARS) 
+Référence NOR : SFHP2632126N (numéro interne : 2026/179) 
+Date de signature 11/12/2026 
+Emetteur 
+Ministère de la santé, des familles, de l’autonomie et des 
+personnes handicapées 
+Direction générale de la santé (DGS) 
+Objet 
+Enquête achat et consommation des médicaments à 
+l’hôpital menée par l’Agence technique de l’information 
+sur l’hospitalisation (ATIH). 
+Contact utile 
+Bureau du médicament (PP2) 
+Maud ANFOSSO 
+Mél. : maud.anfosso@sante.gouv.fr 
+Nombre de pages et annexe 3 pages et aucune annexe 
+Résumé 
+Cette note d’information a pour objet de rappeler que la 
+participation à l’enquête « achat et consommation de 
+médicaments en établissements de santé » est 
+essentielle pour la connaissance et l’amélioration de la 
+prise en charge médicamenteuse en France. 
+Dans le cadre de cette enquête, les établissements de 
+santé sont sollicités afin de transmettre les quantités 
+achetées, délivrées et rétrocédées ainsi que les prix 
+d’achat de chaque médicament. L’intérêt de cette enquête 
+est corrélé au nombre d’établissements participant. 
+L’exploitation de ces données permettra, à partir des 
+tableaux de bord réalisés par l’ATIH, de disposer à l’échelon 
+régional et national, d’une meilleure connaissance des 
+consommations de médicaments, des prix d’achat, 
+d’évaluer la pénétration des médicaments inscrits au 
+répertoire des génériques et des biosimilaires ainsi que 
+d’analyser les pratiques de prescription. 
+Les établissements de santé ayant participé à l’enquête 
+pourront accéder à l’ensemble de leurs données, ainsi 
+qu’à certaines informations supplémentaires permettant 
+de se comparer entre eux. Des restitutions sont aussi 
+disponibles sur le site internet de l’ATIH : 
+Enquête Achat et consommation de médicaments à 
+l'hôpital 2026 – ATIH 
+
+2 
+ 
+Mention Outre-mer Ces dispositions s’appliquent dans les départements et régions d’Outre-mer, à Saint-Barthélemy et à Saint-Martin. 
+Mots-clés ATIH - Enquête médicaments - Établissement de santé. 
+Classement thématique Établissements de santé – Organisation 
+Textes de référence 
+- Instruction n° DGOS/PF2/2015/56 du 24 février 2015 
+relative au transfert de la maîtrise d’ouvrage de la 
+DREES à l’ATIH de l’enquête médicament à l’hôpital et 
+des modalités de recueil des données de consommation 
+des médicaments ; 
+- Instruction n° DGOS/PF2/2016/276 du 2 septembre 2016 
+relative à la reconduction de l'enquête achat et 
+consommation des médicaments à l'hôpital menée par 
+l'ATIH, aux modalités de recueil des données de 
+consommation des médicaments et à l'accompagnement 
+des établissements de santé.  
+Rediffusion locale Les agences régionales de santé (ARS) doivent assurer la diffusion de cette note auprès des établissements de santé. 
+Publiée au BO Oui 
+ 
+ 
+ 
+ 
+I- Contexte et enjeux 
+ 
+L’enquête achat et consommation des médicaments à l’hôpital constitue un enjeu national 
+pour connaître et partager les données d’utilisation des médicaments en établissement de 
+santé et piloter les politiques publiques. Outre l’amélioration continue des procédures d’achats, 
+les données recueillies sont notamment utilisées dans le suivi des consommations des 
+génériques et biosimilaires ainsi que pour la construction des listes spécifiques des secteurs 
+Hospitalisation à domicile (HAD) et Soins médicaux et de réadaptation (SMR). 
+En 2025, 1314 établissements ont participé à cette enquête. L'analyse des réponses selon le 
+champ d'intervention des structures interrogées met en évidence la répartition suivante : 
+• 41% de multichamps,  
+• 25% de MCO (Médecine, Chirurgie, Obstétrique) seul,  
+• 22% SMR (Soins Médicaux et de Réadaptation),  
+• 9% PSY (psychiatrie) seul,  
+• 2% HAD (Hospitalisation à domicile) seul,  
+• Et 1% d’USLD (Unité de Soins de Longue Durée).   
+ 
+Des données sont disponibles sur le site de l’ATIH et notamment : 
+• Les palmarès par classe anatomique, thérapeutique et chimique (ATC) et dénomination 
+commune internationale (DCI) ; 
+• Les palmarès par région et type d’établissements. 
+ 
+II- Établissements concernés 
+ 
+Il s’agit d’une enquête annuelle rétrospective (déclaration en 2027 des achats et 
+consommations de l’année 2026) intéressant tous les établissements sanitaires des secteurs 
+public et privé, ainsi que les hôpitaux du service de santé des armées disposant d’une 
+pharmacie à usage intérieur (PUI). 
+ 
+ 
+ 
+ 
+3 
+ 
+III- Données à collecter et modalités de recueil 
+ 
+Il est demandé aux établissements de santé de recueillir pour chaque spécialité 
+pharmaceutique les informations suivantes : 
+• Le numéro Fichier national des établissements sanitaires et sociaux-Programme de 
+médicalisation des systèmes d'information (FINESS PMSI) ; 
+• Le code unité commune de dispensation UCD et le libellé du code UCD ;  
+• Les quantités achetées par l’établissement (exprimées en nombre entier d’UCD) ; 
+• Les quantités délivrées (exprimées en nombre entier d’UCD) ; 
+• Les quantités rétrocédées par l’établissement (exprimées en nombre entier d’UCD) ; 
+• Les quantités délivrées aux établissements d’hébergement pour les personnes âgées 
+dépendantes (EHPAD) rattachées à un établissement de santé (exprimées en nombre 
+entier d’UCD) ; 
+• Le prix moyen pondéré d’achat unitaire toutes taxes comprises ; 
+• Le dernier prix d’achat unitaire toutes taxes comprises. 
+Les outils seront mis à disposition par l’ATIH au cours du mois de février 2027. Le calendrier 
+prévisionnel de recueil s’étend du 1er février au 31 mars 2027 pendant lesquels les 
+établissements transmettront leurs données sur la plateforme ATIH dédiée. 
+ 
+L’ATIH propose des restitutions des données de l’enquête sur son site Data Avancé à 
+l’adresse suivante : https://data-avance.atih.sante.fr/explore/assets/enquete-medicaments/ 
+accessible avec des identifiants PLAGE ; aussi, plus la participation à cette enquête sera 
+importante, plus les restitutions seront de qualité.   
+L’adresse de la page est : https://enquete-medicaments.atih.sante.fr/enquete-medicaments/ 
+pour la plateforme. La documentation est disponible sur le site de l’ATIH : 
+https://www.atih.sante.fr/les-enquetes-medicaments. 
+Pour les établissements qui le souhaitent, les Observatoires du médicament, des dispositifs 
+médicaux et de l'innovation thérapeutique (OMEDITs) peuvent jouer un rôle d’accompagnement, 
+en lien avec les ARS. Cette note d’information est applicable aux territoires ultramarins des ARS. 
+ 
+Vous êtes invités à faire part de toute difficulté 
