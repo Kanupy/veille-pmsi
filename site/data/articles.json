@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-20T04:14:27+00:00",
+ "maj": "2026-12-20T05:43:06+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T12:16:45+00:00"
+   "derniere_reussite": "2026-12-20T05:43:06+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T12:16:45+00:00"
+   "derniere_reussite": "2026-12-20T05:43:06+00:00"
   },
   "Ministère / BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T12:16:45+00:00"
+   "derniere_reussite": "2026-12-20T05:43:06+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -20,15 +20,15 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T12:16:45+00:00"
+   "derniere_reussite": "2026-12-20T05:43:06+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T12:16:45+00:00"
+   "derniere_reussite": "2026-12-20T05:43:06+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-19T12:16:45+00:00"
+   "derniere_reussite": "2026-12-20T05:43:06+00:00"
   }
  },
  "semaines": [
@@ -88,6 +88,8 @@
    },
    "empreinte": "15b7454746c9ac14",
    "textes": [
+    "d5b4fe0f4e634019",
+    "0752e0b36233bebd",
     "cde9164434a22baf",
     "5d8739cfd9c62c7a",
     "597dd402237bcca1",
@@ -119,7 +121,7 @@
     "693cef3b9fdce017",
     "46231e61710d5172"
    ],
-   "en_attente": 0
+   "en_attente": 2
   },
   {
    "lundi": "2026-12-07",
@@ -212,6 +214,7 @@
     "478e699ec605c218",
     "196a17a85bd03707",
     "c2e45aa4c501c769",
+    "51c9b8b89725352f",
     "39ffdbf50237d7ba",
     "368696ac5aafb722",
     "635916a58494dd06",
@@ -219,7 +222,7 @@
     "81e79ca7a8b11584",
     "51224d24974755d5"
    ],
-   "en_attente": 0
+   "en_attente": 1
   },
   {
    "lundi": "2026-11-23",
@@ -271,6 +274,28 @@
   }
  ],
  "articles": [
+  {
+   "source": "Journal officiel",
+   "titre": "Avis n° HCFP-2026-7 du 17 décembre 2026 relatif au nouvel état des prévisions sous-jacentes aux projets de loi de finances et de financement de la sécurité sociale pour l'année 2027",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298642",
+   "date": "2026-12-20",
+   "extrait": "",
+   "champs": [],
+   "id": "d5b4fe0f4e634019",
+   "ajoute_le": "2026-12-20",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 16 décembre 2026 relatif au financement des missions prévues au III ter de l'article 40 de la loi n° 2000-1257 du 23 décembre 2000 modifiée de financement de la sécurité sociale pour 2021",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055297955",
+   "date": "2026-12-20",
+   "extrait": "",
+   "champs": [],
+   "id": "0752e0b36233bebd",
+   "ajoute_le": "2026-12-20",
+   "synthese": null
+  },
   {
    "source": "FHF",
    "titre": "PLFSS 2027 : une adoption nécessaire, des moyens toujours insuffisants, une campagne budgétaire et tarifaire désormais déterminante",
@@ -2329,6 +2354,17 @@
     ],
     "modele": "qwen3.5:9b"
    }
+  },
+  {
+   "source": "ATIH",
+   "titre": "CIM-10 2027 Nomenclature au format texte",
+   "url": "https://www.atih.sante.fr/actualites/cim-10-2027-nomenclature-au-format-texte",
+   "date": "2026-12-03",
+   "extrait": "",
+   "champs": [],
+   "id": "51c9b8b89725352f",
+   "ajoute_le": "2026-12-20",
+   "synthese": null
   },
   {
    "source": "Journal officiel",
