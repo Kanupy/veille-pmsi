@@ -1,19 +1,13 @@
 {
- "maj": "2026-12-21T06:04:10+00:00",
+ "maj": "2026-12-21T10:17:11+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T06:04:10+00:00"
+   "derniere_reussite": "2026-12-21T10:17:11+00:00"
   },
   "Journal officiel": {
-   "ok": false,
-   "derniere_reussite": "2026-12-20T05:43:06+00:00",
-   "echec_depuis": "2026-12-21T06:04:10+00:00"
-  },
-  "Ministère / BO Santé": {
-   "ok": false,
-   "derniere_reussite": "2026-12-20T05:43:06+00:00",
-   "echec_depuis": "2026-12-21T06:04:10+00:00"
+   "ok": true,
+   "derniere_reussite": "2026-12-21T10:17:11+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -22,18 +16,36 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T06:04:10+00:00"
+   "derniere_reussite": "2026-12-21T10:17:11+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T06:04:10+00:00"
+   "derniere_reussite": "2026-12-21T10:17:11+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T06:04:10+00:00"
+   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+  },
+  "BO Santé": {
+   "ok": true,
+   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+  },
+  "Ministère de la Santé": {
+   "ok": false,
+   "echec_depuis": "2026-12-21T10:17:11+00:00"
   }
  },
  "semaines": [
+  {
+   "lundi": "2026-12-21",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "fa6c04748ded8e08",
+    "12a851513e532c1f"
+   ],
+   "en_attente": 2
+  },
   {
    "lundi": "2026-12-14",
    "synthese": {
@@ -443,6 +455,32 @@
   }
  ],
  "articles": [
+  {
+   "source": "Ministère / BO Santé",
+   "titre": "Arrêté du 17 décembre 2026 fixant le montant dû au titre de l’activité des soins médicaux et de réadaptation au titre des soins de la période de septembre 2026 au Service de santé des armées",
+   "url": "https://bulletins-officiels.social.gouv.fr/arrete-du-17-decembre-2026-fixant-le-montant-du-au-titre-de-lactivite-des-soins-medicaux-et-de-readaptation-au-titre-des-soins-de-la-periode-de-septembre-2026-au-service-de-sante-des-armees",
+   "date": "2026-12-21",
+   "extrait": "",
+   "champs": [
+    "SMR"
+   ],
+   "id": "fa6c04748ded8e08",
+   "ajoute_le": "2026-12-21",
+   "synthese": null
+  },
+  {
+   "source": "Ministère / BO Santé",
+   "titre": "Arrêté du 20 novembre 2026 fixant le montant dû au titre de l’activité des soins médicaux et de réadaptation au titre des soins de la période d’août 2026 au Service de santé des armées",
+   "url": "https://bulletins-officiels.social.gouv.fr/arrete-du-20-novembre-2026-fixant-le-montant-du-au-titre-de-lactivite-des-soins-medicaux-et-de-readaptation-au-titre-des-soins-de-la-periode-daout-2026-au-service-de-sante-des-armees",
+   "date": "2026-12-21",
+   "extrait": "",
+   "champs": [
+    "SMR"
+   ],
+   "id": "12a851513e532c1f",
+   "ajoute_le": "2026-12-21",
+   "synthese": null
+  },
   {
    "source": "Journal officiel",
    "titre": "Avis n° HCFP-2026-7 du 17 décembre 2026 relatif au nouvel état des prévisions sous-jacentes aux projets de loi de finances et de financement de la sécurité sociale pour l'année 2027",
