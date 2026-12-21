@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-21T10:17:11+00:00",
+ "maj": "2026-12-21T13:20:04+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T10:17:11+00:00"
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   },
   "Ministère de la Santé": {
-   "ok": false,
-   "echec_depuis": "2026-12-21T10:17:11+00:00"
+   "ok": true,
+   "derniere_reussite": "2026-12-21T13:20:04+00:00"
   }
  },
  "semaines": [
@@ -42,9 +42,11 @@
    "empreinte": null,
    "textes": [
     "fa6c04748ded8e08",
+    "addfcda1c9d983a3",
+    "4682ee6a181f70ae",
     "12a851513e532c1f"
    ],
-   "en_attente": 2
+   "en_attente": 4
   },
   {
    "lundi": "2026-12-14",
@@ -465,6 +467,32 @@
     "SMR"
    ],
    "id": "fa6c04748ded8e08",
+   "ajoute_le": "2026-12-21",
+   "synthese": null
+  },
+  {
+   "source": "ATIH",
+   "titre": "Guide méthodologique HAD 2027 : Correction version provisoire",
+   "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/guide-methodologique-had-2027#section-mise-en-ligne-du-21-12-26-correction-version-provisoire",
+   "date": "2026-12-21",
+   "extrait": "Deux coquilles ont été corrigées dans la version provisoire du guide méthodologique HAD 2027.",
+   "champs": [
+    "HAD"
+   ],
+   "id": "addfcda1c9d983a3",
+   "ajoute_le": "2026-12-21",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie",
+   "url": "https://www.has-sante.fr/jcms/p_4641984/fr/avis-n2026-0091/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-de-sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie",
+   "date": "2026-12-21",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la…",
+   "champs": [
+    "Psychiatrie"
+   ],
+   "id": "4682ee6a181f70ae",
    "ajoute_le": "2026-12-21",
    "synthese": null
   },
