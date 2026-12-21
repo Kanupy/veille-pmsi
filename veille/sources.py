@@ -24,9 +24,16 @@ RE_JO = re.compile(r"JORF_\d{8}-\d{6}\.tar\.gz")
 PDF_MAX = 15_000_000
 
 _session = requests.Session()
-_session.headers["User-Agent"] = config.USER_AGENT
+# En-têtes d'un navigateur : certains pare-feu refusent (403) les requêtes qui n'en ont pas.
+_session.headers.update({
+    "User-Agent": config.USER_AGENT,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.5",
+})
+# Coupures de connexion passagères (« Remote end closed connection ») : jusqu'à 5 nouvelles
+# tentatives espacées de 5, 10, 20, 40 puis 80 s, soit environ 2 min 30 de patience.
 _session.mount("https://", HTTPAdapter(max_retries=Retry(
-    total=3, backoff_factor=2, status_forcelist=[429, 500, 502, 503, 504])))
+    total=5, backoff_factor=5, status_forcelist=[429, 500, 502, 503, 504])))
 _dernier = {}
 
 
@@ -170,8 +177,14 @@ def rss(source, *urls):
     return filtrer([a for u in urls for a in exiger(lire_rss(telecharger(u), source), u)])
 
 
+# Deux flux suivis séparément, pour qu'une panne de l'un n'empêche pas de lire l'autre.
+# Les textes des deux restent publiés sous le même nom de source.
+def bo_sante():
+    return rss("Ministère / BO Santé", BO + "/rss.xml")
+
+
 def ministere():
-    return rss("Ministère / BO Santé", BO + "/rss.xml", "https://sante.gouv.fr/rss.xml")
+    return rss("Ministère / BO Santé", "https://sante.gouv.fr/rss.xml")
 
 
 def has():
@@ -304,5 +317,6 @@ def texte_integral(url):
     return "\n\n".join(textes)[:config.CARACTERES_MAX]
 
 
-SOURCES = {"ATIH": atih, "Journal officiel": journal_officiel, "Ministère / BO Santé": ministere,
+SOURCES = {"ATIH": atih, "Journal officiel": journal_officiel, "BO Santé": bo_sante,
+           "Ministère de la Santé": ministere,
            "Assurance Maladie": ameli, "HAS": has, "FHF": fhf, "FHP": fhp}

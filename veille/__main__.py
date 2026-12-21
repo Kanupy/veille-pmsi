@@ -121,7 +121,9 @@ def completer_syntheses(articles, minutes=None):
 
 def collecter():
     base, etat = lire(ARTICLES, {"articles": []}), lire(ETAT, {})
-    articles, suivi = base["articles"], base.get("sources", {})
+    articles = base["articles"]
+    # Seules les sources encore collectées sont suivies (une source renommée ne reste pas « en panne »).
+    suivi = {nom: s for nom, s in base.get("sources", {}).items() if nom in sources.SOURCES}
     # Chaque source a son propre site : les lire en parallèle ne surcharge personne.
     with ThreadPoolExecutor(len(sources.SOURCES)) as pool:
         lectures = {nom: pool.submit(f, etat) if f is sources.journal_officiel else pool.submit(f)
