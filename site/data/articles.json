@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T05:43:06+00:00",
+ "maj": "2026-12-21T03:39:45+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -35,58 +35,51 @@
   {
    "lundi": "2026-12-14",
    "synthese": {
-    "titre": "Mise à jour nomenclatures LAP et radiation codes LPP implants",
-    "resume": "Cette semaine, plusieurs avis HAS modifient la Liste des Actes et Prestations (LAP) par l'inscription de nouvelles procédures sous conditions strictes (chirurgie endoscopique lombaire PTED, anuscopie haute résolution, endomicroscopie confocale, anoplastie muqueuse) et la désinscription d'actes jugés insuffisants (myorraphie rétro-anale, injection sous-fissuraire). Parallèlement, le Ministère lance l'enquête annuelle ATIH sur les achats de médicaments pour 2026 à transmettre début 2027. Enfin, des arrêtés modifient la liste des produits pris en charge en sus (LPP) par la radiation de codes implants cardiaques et orthopédiques couverts par les forfaits, tandis que le code LPP des implants mammaires est ajouté.",
+    "titre": "Mises à jour nomenclatures, LPP et enquêtes ATIH",
+    "resume": "Cette semaine, plusieurs textes modifient les règles de codage, de facturation et de recueil des données. La HAS a procédé à de nouvelles inscriptions et désinscriptions sur la Liste des Actes et Prestations (LAP), notamment pour des actes proctologiques, endoscopiques et chirurgicaux spécifiques. Parallèlement, le Ministère lance l'enquête annuelle sur les achats de médicaments et un arrêté modifie la liste des produits pris en charge en sus de l'hospitalisation (radiation d'implants cardiaques/orthopédiques, ajout d'implants mammaires). Enfin, des mises à jour techniques concernent les regroupements GHM pour 2027 liés aux réformes CMD06K.",
     "points_cles": [
      {
-      "texte": "Inscription à la LAP de la chirurgie endoscopique lombaire (PTED) sous conditions strictes et désinscription des actes UBET, PIED et UBEI jugés peu rentables.",
+      "texte": "La HAS inscrit ou désinscrit plusieurs actes sur la LAP (ex: anuscopie haute résolution, chirurgie endoscopique lombaire PTED, anoplastie muqueuse) avec des conditions d'indication et de formation strictes.",
       "textes": [
-       "e295ec3d45544761"
-      ]
-     },
-     {
-      "texte": "Nouvelles inscriptions conditionnées à la formation et au volume d'activité pour l'anuscopie haute résolution (HPV16 positif) et l'endomicroscopie confocale pancréatique.",
-      "textes": [
+       "f7c88083531a9400",
+       "e9f256b920b326ea",
+       "e295ec3d45544761",
        "a6b41aeef8840520",
-       "9d3753a2875a69cf"
+       "9d3753a2875a69cf",
+       "7b613409e98a9e8b",
+       "69784d7b1377f35c"
       ]
      },
      {
-      "texte": "Radiation des codes LPP implants cardiaques et orthopédiques désormais couverts par les forfaits d'hospitalisation.",
+      "texte": "Un arrêté modifie la liste des produits pris en charge en sus (LPP) en radiant les implants cardiaques et orthopédiques tout en ajoutant les implants mammaires.",
       "textes": [
-       "e13bebfa72947ab5"
-      ]
-     },
-     {
-      "texte": "Ajout du code LPP 3139879 pour les implants mammaires à la liste des produits pris en charge en sus de l'hospitalisation.",
-      "textes": [
+       "e13bebfa72947ab5",
        "686c72cdd41cdbbc"
       ]
      },
      {
-      "texte": "Lancement de l'enquête ATIH achat consommation médicaments 2026 avec transmission obligatoire des quantités et prix entre février et mars 2027.",
+      "texte": "Le Ministère lance l'enquête ATIH sur les achats et consommations de médicaments pour 2026 avec transmission des données entre février et mars 2027.",
       "textes": [
        "da8804ee4ff47b95"
       ]
      },
      {
-      "texte": "Désinscription de la LAP myorraphie rétro-anale (HKCA002) et injection sous-fissuraire de l'anus pour service rendu insuffisant.",
+      "texte": "Des modifications des regroupements GHM pour 2027 sont liées aux réformes CMD06K, radiothérapie et dialyse.",
       "textes": [
-       "e9f256b920b326ea",
-       "7b613409e98a9e8b"
+       "10286f7052471c2f"
       ]
      }
     ],
     "actions": [
-     "Mettre à jour les nomenclatures internes (LPP) pour supprimer les codes implants cardiaques/orthopédiques radiés et ajouter le code LPP des implants mammaires.",
-     "Ajuster les règles de facturation pour ne plus solliciter la prise en charge supplémentaire sur les produits désormais couverts par les forfaits.",
-     "Intégrer les nouvelles règles de regroupement des racines GHM 2027 liées aux réformes CMD06K dans les logiciels de codage.",
-     "Mettre à jour les nomenclatures d'actes (LAP) pour inclure les nouveaux codes HAS et retirer ceux désinscrits (HKCA002, injection sous-fissuraire).",
-     "Vérifier l'exhaustivité des données médicaments (FINESS, UCD) avant la transmission sur la plateforme ATIH entre le 1er février et le 31 mars 2027."
+     "Mettre à jour les nomenclatures internes (LPP) pour supprimer les codes radiés et inclure le nouveau code LPP des implants mammaires.",
+     "Ajuster les règles de facturation pour ne plus solliciter la prise en charge supplémentaire sur les implants cardiaques et orthopédiques radiés.",
+     "Intégrer les nouvelles règles de regroupement des racines GHM dans les logiciels de codage pour 2027.",
+     "Mettre à jour les nomenclatures d'actes (LAP) pour inclure les nouveaux actes favorables et retirer ceux désinscrits.",
+     "Vérifier l'exhaustivité des données médicamenteuses et préparer la transmission sur la plateforme ATIH dédiée."
     ],
     "modele": "qwen3.5:9b"
    },
-   "empreinte": "15b7454746c9ac14",
+   "empreinte": "90b33413ebcfe14d",
    "textes": [
     "d5b4fe0f4e634019",
     "0752e0b36233bebd",
@@ -121,65 +114,60 @@
     "693cef3b9fdce017",
     "46231e61710d5172"
    ],
-   "en_attente": 2
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-07",
    "synthese": {
-    "titre": "Mises à jour codage 2027 et radiations médicaments",
-    "resume": "Cette semaine, l'ATIH publie les guides provisoires pour la production d'informations MCO et SMR applicables au 1er janvier 2027, accompagnés de mises à jour obligatoires des versions MAGIC pour les transmissions DRUIDES. Parallèlement, le Journal officiel modifie la liste des médicaments facturables en sus de l'hospitalisation avec des radiations effectives début 2027 et ajuste les montants de reversement HAD. Enfin, la HAS inscrit un acte de séquençage génétique obligatoire pour certains traitements immunosuppresseurs.",
+    "titre": "Radiations médicaments en sus et mises à jour MAGIC 2027",
+    "resume": "Cette semaine, plusieurs textes modifient le périmètre du tarif en sus hospitalier avec la radiation de spécialités comme YTTRIGA, TOCILIZUMAB ou LANADELUMAB au 1er janvier 2027. Parallèlement, l'ATIH impose des mises à jour logicielles critiques pour les transmissions DRUIDES M11 (version MAGIC 5.12.x) et lance la version 2027 du catalogue CSAR pour la réadaptation. Enfin, la HAS inscrit de nouveaux actes de génétique (séquençage ciblé, Sanger chez apparentés, TAAN migrants) sur la liste des prestations remboursables.",
     "points_cles": [
      {
-      "texte": "Mises à jour obligatoires des versions MAGIC (5.12.0/5.12.1) et intégration du fichier MRC dans DRUIDES pour les transmissions 2026.",
+      "texte": "Radiation effective au 1er janvier 2027 de multiples spécialités pharmaceutiques (YTTRIGA, TOCILIZUMAB, LANADELUMAB, ZEVALIN et 13 autres) du tarif en sus hospitalier.",
+      "textes": [
+       "cdd5e6b706f41e32",
+       "4f06effcc935d6ac",
+       "3bab5f680a21d40f",
+       "fe6787bc74eb9a84"
+      ]
+     },
+     {
+      "texte": "Mise à jour obligatoire des composants logiciels DRUIDES vers la version MAGIC 5.12.0 (et 5.12.1 pour certains établissements de psychiatrie) pour les transmissions M11 2026.",
       "textes": [
        "f90241c5add95c51"
       ]
      },
      {
-      "texte": "Publication des guides méthodologiques provisoires MCO et SMR 2027 avec surlignage des modifications applicables au 1er janvier 2027.",
+      "texte": "Inscription sur la LAP de nouveaux actes de génétique : séquençage haut débit ciblé (pharmacogénétique), séquençage Sanger chez apparentés et techniques TAAN pour migrants.",
       "textes": [
-       "50c2a15d19a43d9b",
-       "d69813d3103010c3",
-       "af3b80e14fd8ef25"
+       "549aa88342835746",
+       "e33f94be9cef50cd",
+       "0f2f3ed0ba160705"
       ]
      },
      {
-      "texte": "Radiation de plusieurs spécialités pharmaceutiques (tocilizumab, lanadelumab et autres) facturables en sus de l'hospitalisation à compter du 1er janvier 2027.",
-      "textes": [
-       "4f06effcc935d6ac",
-       "3bab5f680a21d40f"
-      ]
-     },
-     {
-      "texte": "Inscription au CCAM du séquençage haut débit ciblé pour pharmacogénétique (gènes TPMT et NUDT15) devenu obligatoire avant prescription d'azathioprine, tacrolimus ou voriconazole.",
-      "textes": [
-       "549aa88342835746"
-      ]
-     },
-     {
-      "texte": "Changement de nomenclature effective du CSAR 2027 remplaçant le CSARR pour le codage des actes de réadaptation à partir du 1er janvier 2027.",
+      "texte": "Mise en ligne de la version 2027 du catalogue CSAR comme nomenclature de référence obligatoire pour le codage des actes de réadaptation à partir du 1er janvier 2027.",
       "textes": [
        "43a2eb029a60d9b1"
       ]
      },
      {
-      "texte": "Publication des nouveaux référentiels de coûts moyens par GHM/GHS 2024 sur Data Essentiel et mise à jour des listes médicamenteuses AAP/AAC/CPC.",
+      "texte": "Publication d'une documentation centralisée et d'un guide méthodologique provisoire par l'ATIH pour accompagner les réformes de financement de la dialyse et de la radiothérapie en 2027.",
       "textes": [
-       "949c12004291c763",
-       "087b7f3689cd882d"
+       "af3b80e14fd8ef25"
       ]
      }
     ],
     "actions": [
-     "Mettre à jour les composants logiciels DRUIDES et autoriser l'accès au dépôt JFrog Artifactory avant le M3 2026 pour la psychiatrie.",
-     "Valider la mise en conformité des processus de codage et facturation avec les guides provisoires MCO/SMR 2027 (surlignages jaunes).",
-     "Ajouter le séquençage pharmacogénétique ciblé aux listes d'actes et intégrer l'exigence de génotypage obligatoire dans les protocoles.",
-     "Exclure les spécialités radiées (tocilizumab, lanadelumab, etc.) des nomenclatures de facturation en sus avant le 1er janvier 2027.",
-     "Migrer les processus de codage des actes de réadaptation vers la nomenclature CSAR 2027 et vérifier les dates d'administration."
+     "Mettre à jour les règles de facturation et nomenclatures pour exclure les spécialités radiées (YTTRIGA, TOCILIZUMAB, LANADELUMAB, ZEVALIN) du tarif en sus avant le 1er janvier 2027.",
+     "Autoriser l'accès au dépôt JFrog Artifactory de l'ATIH et mettre à jour les composants logiciels DRUIDES vers la version MAGIC 5.12.0 minimum.",
+     "Mettre à jour les paramètres des logiciels de codage et de groupage pour intégrer le catalogue CSAR 2027 et éviter les erreurs CM90.",
+     "Vérifier les prescriptions et administrations de tocilizumab, lanadelumab et zevalin pour s'assurer qu'elles ne relèvent plus du remboursement en sus.",
+     "Informer les services cliniques (immunologie, infectiologie, génétique) et biologiques des nouvelles indications remboursables pour le séquençage ciblé, Sanger et TAAN."
     ],
     "modele": "qwen3.5:9b"
    },
-   "empreinte": "f27a24512e3bfff0",
+   "empreinte": "d72a31e6edd8aa7b",
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -206,8 +194,54 @@
   },
   {
    "lundi": "2026-11-30",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Ajouts de spécialités et implants en sus : Ustékimab, Hémgenix, Implants ortho et cardiaques",
+    "resume": "Cette semaine marque l'ajout de plusieurs spécialités pharmaceutiques et implants à la liste des produits facturables en sus de l'hospitalisation. Les nouveaux produits incluent l'ustékimab (Steqeyma) pour la rectocolite hémorragique, HEMGENIX pour l'hémophilie B, ainsi que les implants orthopédiques et cardiaques. Par ailleurs, des restrictions d'éligibilité spécifiques sont introduites pour certaines spécialités liées aux déficits immunitaires ou aux réactions d'hypersensibilité. Enfin, la nomenclature CIM-10 2027 est mise à disposition par l'ATIH.",
+    "points_cles": [
+     {
+      "texte": "L'ustékimab (Steqeyma) et HEMGENIX sont ajoutés aux spécialités facturables en sus, sous conditions d'échec thérapeutique ou de prix supérieur au seuil réglementaire.",
+      "textes": [
+       "ca7970d23871d47d",
+       "51224d24974755d5",
+       "39ffdbf50237d7ba"
+      ]
+     },
+     {
+      "texte": "Les implants orthopédiques (code LPP 3207581) et cardiaques (code LPP 3161229) sont désormais pris en charge en sus de l'hospitalisation.",
+      "textes": [
+       "c2e45aa4c501c769",
+       "09eb784bc8f4cd0b"
+      ]
+     },
+     {
+      "texte": "Les libellés des actes IGRA (codes NABM 4103 et 4104) sont actualisés avec de nouvelles indications pour le dépistage de la tuberculose latente.",
+      "textes": [
+       "81e79ca7a8b11584"
+      ]
+     },
+     {
+      "texte": "Les conditions d'éligibilité pour certaines spécialités en hospitalisation sont restreintes aux patients présentant un déficit complet en IgA et des réactions d'hypersensibilité majeures.",
+      "textes": [
+       "635916a58494dd06"
+      ]
+     },
+     {
+      "texte": "La nomenclature CIM-10 2027 est publiée au format texte pour les secteurs HAD, MCO, PSY et SMR.",
+      "textes": [
+       "51c9b8b89725352f"
+      ]
+     }
+    ],
+    "actions": [
+     "Mettre à jour les référentiels de codage et logiciels de facturation pour inclure les nouveaux codes UCD (ustékimab, Hémgenix) et LPP (implants ortho, cardiaques).",
+     "Vérifier systématiquement la conformité des dossiers médicaux aux nouvelles conditions d'éligibilité (échec thérapeutique, déficit en IgA, prix supérieur au seuil) avant facturation.",
+     "Sensibiliser les biologistes et prescripteurs aux nouveaux libellés des actes IGRA et aux populations cibles spécifiques.",
+     "Intégrer les nouveaux montants des dotations régionales 2026 dans les prévisions budgétaires et tableaux de bord financiers.",
+     "Surveiller l'évolution du PLFSS 2027 concernant la hausse de l'Ondam hospitalier et la restitution du coefficient prudentiel."
+    ],
+    "modele": "qwen3.5:9b"
+   },
+   "empreinte": "bef28c6282b0aa71",
    "textes": [
     "09eb784bc8f4cd0b",
     "a2f39ba9aa09cd00",
@@ -222,12 +256,55 @@
     "81e79ca7a8b11584",
     "51224d24974755d5"
    ],
-   "en_attente": 1
+   "en_attente": 0
   },
   {
    "lundi": "2026-11-23",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Mises à jour codage Spinraza, Tivdak, Breyanzi et test reflux",
+    "resume": "Cette semaine marque une activité réglementaire intense centrée sur l'ajout de nouvelles spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation. Trois médicaments majeurs voient leur éligibilité ou leur liste de présentation étendue : Spinraza pour les amyotrophies spinales, Tivdak pour le cancer du col utérin et Breyanzi pour certains lymphomes réfractaires. Parallèlement, un nouveau dispositif médical, le système de test du reflux gastro-oesophagien, est intégré à la nomenclature des produits pris en charge. Enfin, le montant global des dotations ARH pour 2026 est fixé.",
+    "points_cles": [
+     {
+      "texte": "Ajout de deux présentations de Spinraza et extension des indications thérapeutiques éligibles au remboursement en sus.",
+      "textes": [
+       "320851f00e86054f"
+      ]
+     },
+     {
+      "texte": "Inscription de la spécialité Tivdak sur la liste des médicaments facturables en hospitalisation pour le cancer du col utérin.",
+      "textes": [
+       "235543e53d4b4350"
+      ]
+     },
+     {
+      "texte": "Extension de l'indication remboursable en sus pour Breyanzi aux lymphomes folliculaire et à cellules du manteau réfractaires ou en rechute.",
+      "textes": [
+       "6ac75d9fe767418f"
+      ]
+     },
+     {
+      "texte": "Intégration du système de test du reflux gastro-oesophagien dans la liste des produits pris en charge en sus de l'hospitalisation.",
+      "textes": [
+       "04104a51c6d446cb"
+      ]
+     },
+     {
+      "texte": "Fixation du montant de la dotation des régimes obligatoires de base au FIR pour l'année 2026.",
+      "textes": [
+       "8f94dd3223e65908"
+      ]
+     }
+    ],
+    "actions": [
+     "Mettre à jour les nomenclatures et logiciels de facturation pour intégrer les codes UCD des nouvelles présentations de Spinraza, Tivdak, Breyanzi et le code du test reflux.",
+     "Configurer les règles de validation de facturation pour restreindre l'utilisation de Spinraza aux indications spécifiques (nourrissons, enfants pré-symptomatiques, types I et II).",
+     "Mettre à jour les bases de données de codage pour autoriser la facturation en sus de Breyanzi uniquement sur les nouvelles indications lymphomatiques.",
+     "Former les équipes de codage et pharmaceutiques aux nouvelles indications thérapeutiques ouvrant droit au remboursement pour Tivdak et Breyanzi.",
+     "Vérifier l'éligibilité des dossiers hospitaliers en cours avant validation finale pour chaque nouveau produit ou indication ajouté."
+    ],
+    "modele": "qwen3.5:9b"
+   },
+   "empreinte": "ac1a9c27ffa15c25",
    "textes": [
     "8f94dd3223e65908",
     "6ac75d9fe767418f",
@@ -241,8 +318,39 @@
   },
   {
    "lundi": "2026-11-16",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Nouvelle ponction ONDAM 2027 et codes LPP greffons",
+    "resume": "La semaine est marquée par une double pression financière et technique. D'un côté, la fragilisation du financement des établissements pour 2027 avec une nouvelle ponction de 100 M€ dans le PLFSS nécessite une vigilance accrue sur les prévisions budgétaires. De l'autre, le codage et la facturation évoluent avec l'inscription au tarif du dosage sérique des chaînes légères libres kappa et lambda sous conditions strictes d'indications, ainsi que l'ajout de nombreux codes LPP pour les greffons osseux pris en charge hors hospitalisation.",
+    "points_cles": [
+     {
+      "texte": "Inscription au tarif du dosage sérique des chaînes légères libres kappa et lambda conditionnée à des indications précises (myélome multiple, amylose AL) et excluant les formes indolentes.",
+      "textes": [
+       "c0b489a3f96faa36"
+      ]
+     },
+     {
+      "texte": "Ajout de 19 codes LPP relatifs aux greffons osseux pris en charge hors hospitalisation entrant en vigueur au treizième jour suivant la publication.",
+      "textes": [
+       "f207eec119b6e15c"
+      ]
+     },
+     {
+      "texte": "Nouvelle ponction de 100 M€ sur le financement ONDAM Établissements de santé pour 2027 accentuant la pression financière malgré des tarifs stables.",
+      "textes": [
+       "a6a82c7a08dd78f9"
+      ]
+     }
+    ],
+    "actions": [
+     "Vérifier que les prescriptions de dosage sérique des chaînes légères libres respectent strictement les indications validées par la HAS.",
+     "Mettre à jour le compte-rendu d'analyse pour inclure systématiquement les éléments nécessaires à l'interprétation des résultats.",
+     "S'assurer que le suivi longitudinal d'un patient utilise toujours le même couple machine/réactif.",
+     "Surveiller l'adoption définitive du PLFSS 2027 et les amendements parlementaires concernant la ponction de financement.",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure les nouveaux codes LPP des greffons osseux."
+    ],
+    "modele": "qwen3.5:9b"
+   },
+   "empreinte": "baea2217dc65bd8f",
    "textes": [
     "f207eec119b6e15c",
     "a6a82c7a08dd78f9",
@@ -252,8 +360,36 @@
   },
   {
    "lundi": "2026-11-02",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Mise à jour des référentiels médicaments ATIH pour AAP AAC CPC",
+    "resume": "L'ATIH publie une mise à jour des référentiels relatifs aux médicaments en AAP, AAC et CPC. Ces documents concernent les anciens ATU et Post ATU. Les fichiers sont disponibles au format CSV et XLSX. Les équipes doivent intégrer ces nouvelles listes dans leurs processus de codage. Cette intégration doit être effectuée avant la fin du mois.",
+    "points_cles": [
+     {
+      "texte": "Mise à jour des référentiels relatifs aux médicaments en AAP, AAC et CPC",
+      "textes": [
+       "9f1866e4d4173648"
+      ]
+     },
+     {
+      "texte": "Les documents actualisés sont disponibles au format CSV et XLSX",
+      "textes": [
+       "9f1866e4d4173648"
+      ]
+     },
+     {
+      "texte": "Intégration des nouvelles listes de médicaments dans les processus de codage",
+      "textes": [
+       "9f1866e4d4173648"
+      ]
+     }
+    ],
+    "actions": [
+     "Télécharger les fichiers CSV et XLSX des référentiels mis à jour",
+     "Intégrer les nouvelles listes de médicaments dans le logiciel de codage avant la fin du mois"
+    ],
+    "modele": "qwen3.5:9b"
+   },
+   "empreinte": "2f2059c66412da8b",
    "textes": [
     "9f1866e4d4173648"
    ],
@@ -261,8 +397,39 @@
   },
   {
    "lundi": "2026-10-26",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Redressement tarifaire ONDAM 2027 et nouvelles prestations LAP",
+    "resume": "La semaine est marquée par des alertes récurrentes sur le déficit structurel des hôpitaux publics, attribué à un sous-financement plutôt qu'à une inefficience. Les fédérations hospitalières demandent un redressement des tarifs et une réforme de l'ONDAM 2027 pour éviter la fragilisation financière. Parallèlement, la HAS valide l'inscription d'une consultation infirmière dédiée au diabète de type 2 sur la liste des actes et prestations.",
+    "points_cles": [
+     {
+      "texte": "Alerte sur le risque qu'un ONDAM 2027 insuffisant fragilise l'activité, l'investissement et l'accès aux soins face à un sous-financement structurel de 1,7 Md€ RH et 900 M€ énergie.",
+      "textes": [
+       "f8212bea7841c9a1"
+      ]
+     },
+     {
+      "texte": "Demande d'abondement de l'ONDAM pour couvrir un manque à gagner de 1,3 Md€ en 2027 via la réintégration de crédits MIGAC, FIR et la restitution du coefficient prudentiel.",
+      "textes": [
+       "7932daadba43eb54"
+      ]
+     },
+     {
+      "texte": "Validation par la HAS de la consultation infirmière pour diabète de type 2 nouvellement insulino-traités sur la liste des actes et prestations (LAP).",
+      "textes": [
+       "319c9066c84d8f9e"
+      ]
+     }
+    ],
+    "actions": [
+     "Analyser les conclusions des rapports IGAS et IGF pour orienter la stratégie financière du DIM.",
+     "Préparer une analyse des impacts potentiels d'un ONDAM 2027 insuffisant sur les recettes et l'activité.",
+     "Vérifier la réintégration des 180 M€ de crédits MIGAC gelés dans l'objectif ONDAM Établissements de santé 2026.",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le nouveau code LAP de la consultation infirmière diabète.",
+     "Former les infirmiers aux axes de la nouvelle consultation (éducation thérapeutique, gestion des risques)."
+    ],
+    "modele": "qwen3.5:9b"
+   },
+   "empreinte": "bf7c56b959358514",
    "textes": [
     "f8212bea7841c9a1",
     "eb7c0c29e407a733",
@@ -283,7 +450,24 @@
    "champs": [],
    "id": "d5b4fe0f4e634019",
    "ajoute_le": "2026-12-20",
-   "synthese": null
+   "synthese": {
+    "pertinent": false,
+    "titre_court": "Avis du Haut Conseil sur les prévisions économiques et financières pour 2027",
+    "resume": "Le Haut Conseil des finances publiques rend son avis sur l'actualisation des hypothèses macroéconomiques et financières sous-jacentes aux projets de loi de finances et de financement de la sécurité sociale pour 2027. L'institution valide globalement la cohérence du nouveau scénario économique révisé par le Gouvernement, notamment concernant la croissance et les prix de l'énergie, tout en signalant certaines incertitudes sur les dépenses publiques et l'investissement local. L'avis confirme que la cible de solde public de -5,0 % du PIB pourrait être atteinte sous réserve de la pleine mise en œuvre des mesures annoncées.",
+    "points_cles": [
+     "Validation de la cohérence globale du nouveau scénario économique pour 2027",
+     "Prévision de croissance actualisée jugée réaliste (+0,5 %)",
+     "Cible de solde public maintenue à -5,0 % du PIB malgré les aléas",
+     "Risque persistant sur la progression soutenue de la dette publique"
+    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "faible",
+    "justification": "Il s'agit d'une information générale sur les orientations budgétaires nationales sans incidence directe sur le codage, la facturation ou les indicateurs hospitaliers spécifiques au DIM.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
@@ -294,7 +478,25 @@
    "champs": [],
    "id": "0752e0b36233bebd",
    "ajoute_le": "2026-12-20",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Financement des missions d'expertise de l'ATIH par le fonds FMSIS",
+    "resume": "Un arrêté du 16 décembre 2026 précise que le fonds pour la modernisation et l'investissement en santé prend en charge les frais engagés par l'agence technique de l'information sur l'hospitalisation (ATIH). Ce financement concerne spécifiquement la mise en œuvre des missions d'expertise confiées à l'agence. Le montant plafonné à 26 379 616 euros est inscrit dans le texte.",
+    "points_cles": [
+     "Le fonds FMSIS finance les frais de l'ATIH",
+     "Mise en œuvre des missions d'expertise de l'ATIH",
+     "Plafond de financement fixé à 26 379 616 euros"
+    ],
+    "champs": [],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une information sur le cadre financier des missions de l'ATIH sans impact direct immédiat sur la facturation ou le codage des séjours.",
+    "dates": [],
+    "actions": [
+     "Prendre connaissance du plafond de financement alloué à l'ATIH pour 2026"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "FHF",
@@ -1750,7 +1952,7 @@
     ],
     "modele": "qwen3.5:4b"
    },
-   "echecs": 1
+   "echecs": 2
   },
   {
    "source": "ATIH",
@@ -1963,22 +2165,26 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Publication référentiels coûts ENC MCO 2024 sur Data Essentiel",
-    "resume": "L'ATIH a publié les nouveaux référentiels de coûts moyens par GHM/GHS pour l'activité MCO en 2024. Ces données, issues d'un échantillon d'établissements et redressées via le PMSI, sont désormais accessibles sur le site Data Essentiel qui remplace ScanSanté.",
+    "titre_court": "Publication des référentiels de coûts ENC MCO 2024 par l'ATIH",
+    "resume": "L'ATIH a publié les référentiels de coûts 2024 pour l'activité MCO, calculés à partir d'un échantillon d'établissements participant à l'étude nationale de coûts (ENC). Ces données sont redressées via le PMSI et accessibles sur le nouveau site Data Essentiel qui remplace ScanSanté. Elles permettent de consulter les coûts moyens par GHM/GHS ainsi que les postes de coût agrégés.",
     "points_cles": [
-     "L'ATIH publie les référentiels de coûts MCO 2024",
-     "Les coûts sont calculés sur un échantillon d'établissements",
-     "Les données sont redressées grâce au PMSI",
-     "Le site Data Essentiel remplace maintenant ScanSanté",
-     "Des jeux de données détaillés par postes de coût sont disponibles"
+     "Publication des référentiels de coûts ENC MCO 2024",
+     "Données redressées grâce au PMSI",
+     "Accès via le nouveau site Data Essentiel remplaçant ScanSanté",
+     "Disponibilité des coûts moyens par GHM/GHS et postes détaillés"
     ],
-    "champs": [],
-    "theme": "Autre",
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
     "importance": "moyenne",
-    "justification": "",
+    "justification": "Ces données servent de base pour l'analyse des coûts et le financement mais ne modifient pas directement les règles de codage ou de facturation en cours.",
     "dates": [],
-    "actions": [],
-    "modele": "qwen3.5:4b"
+    "actions": [
+     "Accéder aux données de visualisation sur le site Data Essentiel",
+     "Télécharger les jeux de données complets pour analyse interne"
+    ],
+    "modele": "qwen3.5:9b"
    }
   },
   {
@@ -1988,35 +2194,32 @@
    "date": "2026-12-08",
    "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des…",
    "champs": [
-    "MCO"
+    "MCO",
+    "SMR"
    ],
    "id": "549aa88342835746",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Inscription du séquençage génétique pour l'azathioprine sur la liste des actes",
-    "resume": "La HAS donne un avis favorable à l'inscription de l'acte de séquençage haut débit ciblé en pharmacogénétique pour le traitement par azathioprine, tacrolimus et voriconazole. Le génotypage des gènes TPMT et NUDT15 devient obligatoire avant l'initiation du traitement chez tous les patients, y compris les femmes en âge de procréer.",
+    "titre_court": "Inscription d'un acte de séquençage haut débit ciblé sur la liste des prestations",
+    "resume": "Le collège de la Haute Autorité de santé a rendu un avis favorable à l'inscription d'un nouvel acte médical sur la liste des prestations remboursables. Cet acte concerne le séquençage haut débit ciblé des panels de gènes en pharmacogénétique pour les traitements immunomodulateurs, immunosuppresseurs et anti-infectieux. La décision vise à encadrer le remboursement de cette prestation spécifique.",
     "points_cles": [
-     "Avis favorable HAS n°2026.0069/AC/SEAP du 3 décembre 2026",
-     "Inscription sur la liste des actes L.162-1-7 du code de la sécurité sociale",
-     "Génotypage obligatoire avant traitement par azathioprine, tacrolimus ou voriconazole",
-     "Identification des variants génétiques TPMT et NUDT15 pour prévenir la toxicité",
-     "Application aux enfants, adultes et femmes en âge de procréer atteintes de maladies systémiques"
+     "Avis du collège de la HAS relatif à l'inscription d'un nouvel acte",
+     "L'acte concerne le séquençage haut débit ciblé des panels de gènes",
+     "Champ d'application : pharmacogénétique des traitements immunomodulateurs, immunosuppresseurs et anti-infectieux"
     ],
     "champs": [
-     "MCO"
+     "SMR"
     ],
-    "theme": "Codage et nomenclatures",
+    "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "L'inscription de cet acte sur la liste des prestations modifie le recueil, le codage et les recettes en rendant le test obligatoire avant prescription.",
+    "justification": "L'inscription d'un nouvel acte sur la liste des prestations modifie directement le catalogue des actes facturables et impacte les recettes de l'établissement.",
     "dates": [],
     "actions": [
-     "Mettre à jour les listes d'actes et prestations pour inclure le séquençage ciblé en pharmacogénétique",
-     "Former le personnel médical et biologique sur les gènes TPMT et NUDT15 et leurs allèles clés",
-     "Intégrer l'exigence de génotypage obligatoire dans les protocoles de prescription d'azathioprine, tacrolimus et voriconazole",
-     "Mettre en conformité les logiciels de gestion des dossiers patients pour le recueil et le codage de cet acte"
+     "Vérifier la mise à jour du catalogue des actes dans le logiciel de facturation",
+     "Informer les services cliniques concernés (immunologie, infectiologie) de la nouvelle prestation remboursable"
     ],
-    "modele": "qwen3.5:4b"
+    "modele": "qwen3.5:9b"
    }
   },
   {
@@ -2361,10 +2564,38 @@
    "url": "https://www.atih.sante.fr/actualites/cim-10-2027-nomenclature-au-format-texte",
    "date": "2026-12-03",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD",
+    "Psychiatrie"
+   ],
    "id": "51c9b8b89725352f",
    "ajoute_le": "2026-12-20",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Mise à disposition de la nomenclature CIM-10 2027 en format texte",
+    "resume": "L'ATIH met à disposition la nomenclature CIM-10 2027 au format texte. Ce document concerne les secteurs d'activité HAD, MCO, PSY et SMR. Il s'agit d'une mise à jour des outils techniques publiée le 3 décembre 2026.",
+    "points_cles": [
+     "Publication de la nomenclature CIM-10 2027",
+     "Format de fichier : texte",
+     "Secteurs concernés : HAD, MCO, PSY, SMR"
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD",
+     "Psychiatrie"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une information de mise à jour technique permettant l'accès aux fichiers nécessaires au codage.",
+    "dates": [],
+    "actions": [
+     "Télécharger les fichiers de la nomenclature CIM-10 2027 via le lien fourni"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Journal officiel",
