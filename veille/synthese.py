@@ -129,7 +129,8 @@ def controler(brut, texte):
 
 
 def _resultat(brut, article, texte, modele):
-    r = sans_nombres_inventes(controler(brut, article["titre"] + "\n" + texte), article["titre"] + "\n" + texte)
+    source = controles.source_complete(article, texte)
+    r = sans_nombres_inventes(controles.corriger_comptes(controler(brut, source), source), source)
     # Une date de publication ou de signature (souvent dans le titre) n'est pas une échéance.
     r["dates"] = [d for d in r["dates"] if d["date"] != article.get("date")
                   and not date_presente(d["date"], article["titre"])]
@@ -145,7 +146,7 @@ def _local(consigne, demande, modele, reflexion=None):
     """Modèle servi par Ollama sur la machine qui exécute la collecte."""
     reflexion = config.REFLEXION_LOCALE if reflexion is None else reflexion
     corps = {"model": modele, "stream": False, "format": "json", "think": reflexion,
-             "options": {"temperature": 0.1, "num_ctx": 16384, "num_predict": 6000 if reflexion else 1500},
+             "options": {"temperature": 0.1, "num_ctx": 16384, "num_predict": 6000 if reflexion else 2500},
              "messages": [{"role": "system", "content": consigne}, {"role": "user", "content": demande}]}
     r = requests.post(config.OLLAMA_URL, json=corps, timeout=3600)
     if not r.ok:
@@ -187,7 +188,7 @@ def appeler(consigne, demande, cle, modele, reflexion=None):
 def synthetiser(article, texte, cle, modele):
     if not cle:
         texte = texte[:config.CARACTERES_MAX_LOCAL]
-    source = article["titre"] + "\n" + texte
+    source = controles.source_complete(article, texte)
     r = _resultat(appeler(CONSIGNE, _demande(article, texte), cle, modele), article, texte, modele)
     r = controles.appliquer_avis(r, article, texte)
     try:

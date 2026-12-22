@@ -234,7 +234,7 @@ def test_semaines_redigees_quand_tous_les_textes_sont_prets(monkeypatch):
         appels.append(demande)
         return {"titre": "T", "resume": "R", "points_cles": [{"texte": "P", "textes": [1, 9]}], "actions": ["1.1", "4.2", "Inventée"]}
     monkeypatch.setattr(synthese, "appeler", appeler)
-    monkeypatch.setattr(hebdo.controles, "confirmees", lambda affirmations, *a: set(range(len(affirmations))))
+    monkeypatch.setattr(hebdo.controles, "confirmees", lambda affirmations, *a: (set(range(len(affirmations))), set()))
     pret = art(id="a", date="2026-12-15", synthese=synth(importance="forte", actions=["Mettre à jour la LPP"]))
     hors = art(id="b", date="2026-12-16", synthese=synth(pertinent=False))
     attente = art(id="c", date="2026-12-08", synthese=None)

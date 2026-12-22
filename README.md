@@ -51,6 +51,7 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 - Les textes longs sont tronqués à 15 000 caractères avant la synthèse.
 - Les dates absentes du texte source sont supprimées des synthèses.
 - Chaque synthèse est relue par le même modèle avec une autre consigne : pour chaque phrase, il doit citer le passage du texte source qui la prouve. Le programme vérifie que ce passage existe et retire ce qui n'est pas confirmé (`veille/controles.py`). Cela réduit les erreurs sans les exclure : le texte source fait foi.
+- Les nombres de codes ou de spécialités que le texte n'écrit pas sont retirés : le modèle compte mal les longues listes.
 - Un avis de la HAS sur un acte est toujours étiqueté « Avis, pas encore applicable », sans impact fort ni action.
 - Dans la synthèse de la semaine, les actions sont recopiées de celles des textes, jamais rédigées par le modèle.
 - « Le treizième jour suivant la publication » au Journal officiel est converti en date dans les échéances.

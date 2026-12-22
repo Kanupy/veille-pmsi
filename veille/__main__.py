@@ -151,7 +151,7 @@ def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
     for a in articles:
         fichier = ATTENTE / f"{a['id']}.txt"
         if a["synthese"] and fichier.exists():
-            controles.appliquer_regles(a["synthese"], a, a["titre"] + "\n" + fichier.read_text("utf-8"))
+            controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, fichier.read_text("utf-8")))
     cle, modele, _ = fournisseur()
     semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines, fin, a_refaire)
     ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})

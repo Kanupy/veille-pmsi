@@ -44,22 +44,40 @@ def test_regles_rejouables():
     assert controles.appliquer_regles(dict(r), a, SOURCE) == r
 
 
+def test_denombrement_non_ecrit_retire():
+    assert controles.sans_comptes("Radiation de 14 codes LPP", SOURCE) == "Radiation de codes LPP"
+    assert controles.sans_comptes("Un arrêté radie treize spécialités.", SOURCE) == "Un arrêté radie des spécialités."
+    assert controles.sans_comptes("14 codes ajoutés", SOURCE) == "Des codes ajoutés"
+    assert controles.sans_comptes("Radiation de 14 codes", "liste de 14 codes") == "Radiation de 14 codes"
+    assert controles.sans_comptes("Volume minimal de 50 actes", SOURCE) == "Volume minimal de 50 actes"
+
+
+def test_resume_garde_un_sujet():
+    a = art(titre="Arrêté du 1er décembre 2026")
+    r = controles.appliquer_regles(synth(resume="À faire avant la fin du mois. Il ajoute un code."), a, SOURCE)
+    assert r["resume"] == "Arrêté du 1er décembre 2026. Il ajoute un code."
+    assert controles.appliquer_regles(dict(r), a, SOURCE)["resume"] == r["resume"]
+
+
 def test_citation_doit_exister():
     n = controles.norme("Les pro-\nduits sont pris en  charge en sus des prestations d’hospitalisation")
     assert controles.citation_presente("produits sont pris en charge en sus", n)
     assert not controles.citation_presente("produits sont radiés de la liste", n)
     assert not controles.citation_presente("en sus", n)
+    assert controles.citation_presente("Les produits ... en sus des prestations", n)
+    assert not controles.citation_presente("Les produits ... sont radiés de la liste", n)
 
 
 def test_relecture_retire_ce_qui_n_est_pas_prouve():
     r = synth(titre_court="Implants mammaires en sus", resume="Un code est ajouté. Il est retiré ensuite.", points_cles=["Code 3139879"],
-              actions=["Former les équipes"])
+              actions=["Intégrer le code", "Former les équipes", "Retirer le code"])
     bonne = "le code suivant est ajouté : 3139879 Implants mammaires"
     verdicts = [(1, bonne, "confirme"), (2, bonne, "confirme"), (3, bonne, "contredit"),
-                (4, "une citation inventée par le modèle", "confirme")]
-    r = controles.relire(r, SOURCE, lambda c, d: {"controles": [{"n": n, "citation": x, "verdict": v} for n, x, v in verdicts]})
-    assert r["titre_court"] and r["resume"] == "Un code est ajouté." and r["points_cles"] == [] and r["actions"] == []
-    assert r["relecture"] == {"controlees": 5, "retirees": 3}
+                ("4", "une citation inventée par le modèle", "confirme")]
+    r = controles.relire(r, SOURCE, lambda c, d: {"controles": [{"n": n, "citation": x, "verdict": v} for n, x, v in verdicts],
+                                                  "actions": [{"n": "A1", "appui": 2}, {"n": 2, "appui": 0}, {"n": 3, "appui": 3}]})
+    assert r["titre_court"] and r["resume"] == "Un code est ajouté." and r["points_cles"] == [] and r["actions"] == ["Intégrer le code"]
+    assert r["relecture"] == {"controlees": 7, "retirees": 4}
 
 
 def test_synthese_gardee_si_relecture_impossible(monkeypatch):
@@ -72,5 +90,5 @@ def test_synthese_gardee_si_relecture_impossible(monkeypatch):
 def test_semaine_chiffre_absent_du_texte_cite():
     a, b = art(id="a", synthese=synth(resume="20 codes ajoutés.")), art(id="b", synthese=synth(resume="Hausse de 19 euros."))
     r = {"titre": "", "resume": "Des codes sont ajoutés.", "points_cles": [
-        {"texte": "19 codes ajoutés", "textes": ["a"]}, {"texte": "20 codes ajoutés", "textes": ["a"]}, {"texte": "Sans source", "textes": []}]}
-    assert [p["texte"] for p in hebdo._verifier(r, "20 19", [a, b])["points_cles"]] == ["20 codes ajoutés"]
+        {"texte": "Hausse de 19 euros", "textes": ["a"]}, {"texte": "20 codes ajoutés", "textes": ["a"]}, {"texte": "Sans source", "textes": []}]}
+    assert [p["texte"] for p in hebdo._verifier(r, "20 codes ajoutés, 19 euros", [a, b])["points_cles"]] == ["20 codes ajoutés"]

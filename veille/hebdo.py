@@ -88,6 +88,7 @@ def _faux(phrase, source):
 
 def _verifier(r, demande, textes):
     """Chaque point est comparé aux seuls textes qu'il cite, le titre et le résumé à toute la semaine."""
+    r = controles.corriger_comptes(r, demande)
     fiches = {a["id"]: _fiche(n, a) for n, a in enumerate(textes, 1)}
     r["points_cles"] = [p for p in r["points_cles"] if p["textes"]
                         and not _faux(p["texte"], "\n".join(fiches[i] for i in p["textes"]))]
@@ -100,7 +101,7 @@ def _relire(r, demande, cle, modele):
     """Même relecture que pour les textes, contre leurs synthèses. Les actions sont déjà des copies."""
     phrases = controles.phrases(r["resume"])
     affirmations = ([r["titre"]] if r["titre"] else []) + phrases + [p["texte"] for p in r["points_cles"]]
-    gardes = controles.confirmees(affirmations, demande,
+    gardes, _ = controles.confirmees(affirmations, demande,
                                   lambda c, d: synthese.appeler(c, d, cle, modele, reflexion=False))
     for n, a in enumerate(affirmations):
         if n not in gardes:
