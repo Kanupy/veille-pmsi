@@ -49,7 +49,12 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 - Seuls des textes déjà publics sont transmis au LLM.
 - L'offre gratuite de Groq permet environ 30 synthèses par jour (200 000 jetons). Un arriéré se résorbe donc en quelques jours.
 - Les textes longs sont tronqués à 15 000 caractères avant la synthèse.
-- Les dates absentes du texte source sont supprimées des synthèses. Le reste n'est pas vérifié automatiquement : le texte source fait foi.
+- Les dates absentes du texte source sont supprimées des synthèses.
+- Chaque synthèse est relue par le même modèle avec une autre consigne : pour chaque phrase, il doit citer le passage du texte source qui la prouve. Le programme vérifie que ce passage existe et retire ce qui n'est pas confirmé (`veille/controles.py`). Cela réduit les erreurs sans les exclure : le texte source fait foi.
+- Un avis de la HAS sur un acte est toujours étiqueté « Avis, pas encore applicable », sans impact fort ni action.
+- Dans la synthèse de la semaine, les actions sont recopiées de celles des textes, jamais rédigées par le modèle.
+- « Le treizième jour suivant la publication » au Journal officiel est converti en date dans les échéances.
+- Après un changement de consigne ou de contrôle, augmentez `VERSION_SYNTHESE` dans `veille/config.py` : les synthèses sont refaites la nuit, les plus récentes d'abord.
 - Pour changer de modèle, créez la variable de dépôt `LLM_MODEL` (par défaut `openai/gpt-oss-120b`). Pour changer de fournisseur, modifiez `API_URL` dans `veille/config.py`.
 
 ## En local

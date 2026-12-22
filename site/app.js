@@ -1,5 +1,6 @@
 "use strict";
 const PAR_PAGE = 6; // semaines par page
+const PAR_JOUR = 3; // échéances montrées par jour avant « autres textes »
 const CHAMPS = ["MCO", "SMR", "HAD", "Psychiatrie"];
 const IMPACT = { forte: "Impact fort", moyenne: "Impact moyen", faible: "Impact faible" };
 const $ = (s) => document.querySelector(s);
@@ -65,7 +66,7 @@ const simplifier = (t) => t.normalize("NFD").replace(/\p{M}/gu, "").replace(/[�
 const isoLocal = (d) => new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 const ilYA = (jours) => { const d = new Date(); d.setDate(d.getDate() - jours); return isoLocal(d); };
 const enDate = (iso) => new Date(iso + "T12:00:00");
-const jour = (iso) => enDate(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+const jour = (iso) => enDate(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }).replace(/^1 /, "1er ");
 const visible = (a) => a.synthese?.pertinent !== false;
 const lien = (url, texte) => el("a", { href: /^https:\/\//.test(url) ? url : "#", target: "_blank", rel: "noopener noreferrer" }, texte);
 const titre = (a) => a.synthese?.titre_court || a.titre;
@@ -112,7 +113,7 @@ function liste(intitule, elements) {
 function carteTexte(a) {
   const s = a.synthese;
   const resume = el("summary", {}, el("span", { class: "titre-texte" }, titre(a)),
-    el("span", { class: "infos" }, el("span", { class: "nouveau" }, "Nouveau"), el("span", { class: "marque-lu" }, "✓ Lu"), s ? el("span", { class: s.importance }, IMPACT[s.importance]) : el("span", { class: "attente" }, "Synthèse en attente"),
+    el("span", { class: "infos" }, el("span", { class: "nouveau" }, "Nouveau"), el("span", { class: "marque-lu" }, "✓ Lu"), s?.statut === "avis" ? el("span", { class: "avis" }, "Avis, pas encore applicable") : null, s ? el("span", { class: s.importance }, IMPACT[s.importance]) : el("span", { class: "attente" }, "Synthèse en attente"),
       s && !visible(a) ? el("span", {}, "Jugé hors sujet") : null, el("time", { datetime: a.date }, jour(a.date))));
   const corps = el("div", { class: "contenu" });
   if (s) {
@@ -208,9 +209,16 @@ function afficherDates(maximum) {
   const aujourdhui = isoLocal(new Date());
   const dates = articles.filter(visible).flatMap((a) => (a.synthese?.dates ?? []).map((d) => ({ ...d, a })))
     .filter((d) => d.date >= aujourdhui).sort((x, y) => x.date.localeCompare(y.date));
-  $("#toutes").hidden = dates.length <= maximum;
-  $("#dates").replaceChildren(...(dates.length
-    ? dates.slice(0, maximum).map((d) => el("li", {}, el("time", { datetime: d.date }, jour(d.date)), d.objet + " ", lien(d.a.url, `Source : ${d.a.source}`)))
+  // Une entrée par jour : au 1er janvier, une dizaine de textes entrent en vigueur ensemble.
+  const parJour = new Map();
+  for (const d of dates) parJour.set(d.date, [...(parJour.get(d.date) ?? []), d]);
+  const jours = [...parJour], ligne = (d) => el("li", {}, lien(d.a.url, titre(d.a)), el("span", {}, `${d.a.source} : ${d.objet}`));
+  $("#toutes").hidden = jours.length <= maximum;
+  $("#dates").replaceChildren(...(jours.length
+    ? jours.slice(0, maximum).map(([iso, ds]) => el("li", {}, el("time", { datetime: iso }, jour(iso)),
+      el("ul", {}, ...ds.slice(0, PAR_JOUR).map(ligne)),
+      ds.length > PAR_JOUR ? el("details", {}, el("summary", {}, `${ds.length - PAR_JOUR} autre${ds.length > PAR_JOUR + 1 ? "s" : ""} texte${ds.length > PAR_JOUR + 1 ? "s" : ""} ce jour-là`),
+        el("ul", {}, ...ds.slice(PAR_JOUR).map(ligne))) : null))
     : [el("li", { class: "vide" }, articles.some((a) => a.synthese) ? "Aucune échéance repérée dans les textes suivis."
       : "Les échéances apparaîtront avec les premières synthèses.")]));
 }
@@ -264,7 +272,7 @@ $("#plus").addEventListener("click", () => {
 });
 $("#toutes").addEventListener("click", () => {
   afficherDates(Infinity);
-  document.querySelectorAll("#dates a")[4]?.focus();
+  document.querySelectorAll("#dates > li")[4]?.querySelector("a")?.focus();
 });
 $("#nouveautes").addEventListener("click", () => {
   form.elements.nonlus.checked = true;

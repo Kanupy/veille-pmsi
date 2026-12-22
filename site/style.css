@@ -81,11 +81,14 @@ button:hover, .choix label:hover span { border-color: var(--accent); }
 aside { order: 2; position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow: auto; padding: 20px; background: var(--plan); }
 aside h2 { font-size: 1.25rem; font-weight: 560; }
 #dates { list-style: none; padding: 0; margin-top: 16px; display: grid; gap: 18px; }
-#dates li { position: relative; padding-left: 20px; font-size: .9375rem; }
-#dates li:not(.vide)::before { content: ""; position: absolute; left: 0; top: .45em; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
-#dates li:not(.vide):not(:last-child)::after { content: ""; position: absolute; left: 3.5px; top: 1.25em; bottom: -16px; width: 2px; background: var(--trait); }
+#dates > li { position: relative; padding-left: 20px; font-size: .9375rem; }
+#dates > li:not(.vide)::before { content: ""; position: absolute; left: 0; top: .45em; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+#dates > li:not(.vide):not(:last-child)::after { content: ""; position: absolute; left: 3.5px; top: 1.25em; bottom: -16px; width: 2px; background: var(--trait); }
 #dates time { display: block; font-weight: 600; }
-#dates a { display: block; margin-top: 2px; font-size: .875rem; }
+#dates ul { list-style: none; padding: 0; margin-top: 4px; display: grid; gap: 10px; }
+#dates a { display: block; line-height: 1.4; }
+#dates li li span { display: block; color: var(--discret); font-size: .8125rem; line-height: 1.4; margin-top: 2px; }
+#dates summary { margin-top: 6px; font-size: .875rem; }
 #dates .vide { padding: 0; color: var(--discret); }
 #toutes { margin-top: 16px; }
 
@@ -142,6 +145,7 @@ button.lien { min-height: 0; padding: 4px 0; border: 0; background: none; text-d
 /* Étiquettes en texte simple : l'impact se distingue par la couleur et la graisse, pas par un badge. */
 .infos { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: .875rem; line-height: 1.4; color: var(--discret); }
 .infos .forte { color: var(--fort); font-weight: 650; }
+.infos .avis { color: var(--encre); font-weight: 650; }
 .infos .moyenne { color: var(--moyen); font-weight: 650; }
 
 summary { cursor: pointer; color: var(--accent); width: fit-content; padding: 4px 0; }

@@ -232,14 +232,16 @@ def test_semaines_redigees_quand_tous_les_textes_sont_prets(monkeypatch):
     appels = []
     def appeler(consigne, demande, cle, modele, reflexion=None):
         appels.append(demande)
-        return {"titre": "T", "resume": "R", "points_cles": [{"texte": "P", "textes": [1, 9]}], "actions": ["A"]}
+        return {"titre": "T", "resume": "R", "points_cles": [{"texte": "P", "textes": [1, 9]}], "actions": ["1.1", "4.2", "Inventée"]}
     monkeypatch.setattr(synthese, "appeler", appeler)
-    pret = art(id="a", date="2026-12-15", synthese=synth(importance="forte"))
+    monkeypatch.setattr(hebdo.controles, "confirmees", lambda affirmations, *a: set(range(len(affirmations))))
+    pret = art(id="a", date="2026-12-15", synthese=synth(importance="forte", actions=["Mettre à jour la LPP"]))
     hors = art(id="b", date="2026-12-16", synthese=synth(pertinent=False))
     attente = art(id="c", date="2026-12-08", synthese=None)
     s = hebdo.semaines([pret, hors, attente], [], None, "m", 3)
     assert [x["lundi"] for x in s] == ["2026-12-14", "2026-12-07"]
     assert s[0]["synthese"]["points_cles"] == [{"texte": "P", "textes": ["a"]}]
+    assert s[0]["synthese"]["actions"] == ["Mettre à jour la LPP"]  # copiée, jamais rédigée par le LLM
     assert s[0]["textes"] == ["b", "a"] and s[1]["synthese"] is None and s[1]["en_attente"] == 1
     assert len(appels) == 1 and "[1] " in appels[0] and "[2]" not in appels[0]
     # Rien n'a changé : pas de nouvel appel.
@@ -290,6 +292,8 @@ def test_pannes_durables_seulement(monkeypatch, tmp_path, capsys):
     principal.ecrire(principal.ARTICLES, {"sources": {"C": suivi["C"]}})
     principal.rapport_pannes()
     assert capsys.readouterr().out == ""
+    # rapport_pannes() compare à l'heure réelle : B doit rester une panne récente quel que soit le jour du test.
+    suivi["B"]["derniere_reussite"] = principal.maintenant()
     principal.ecrire(principal.ARTICLES, {"sources": suivi})
     principal.rapport_pannes()
     sortie = capsys.readouterr().out
