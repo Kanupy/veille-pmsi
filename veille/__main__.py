@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import config, controles, hebdo, sorties, sources, synthese
+from . import config, controles, guides, hebdo, sorties, sources, synthese
 
 RACINE = Path(__file__).resolve().parent.parent
 ARTICLES = RACINE / "site/data/articles.json"
@@ -72,7 +72,19 @@ def fournisseur():
 def a_refaire(a):
     s = a["synthese"]
     return bool(s) and a.get("echecs", 0) < 3 and (
-        s.get("modele") in config.MODELES_A_REFAIRE or s.get("version", 1) < config.VERSION_SYNTHESE)
+        guides.a_lire(a) or s.get("modele") in config.MODELES_A_REFAIRE or s.get("version", 1) < config.VERSION_SYNTHESE)
+
+
+def lire_guide(a, cle, modele):
+    """Relève les changements du guide joint. En cas d'échec, la synthèse se fait sur la page seule."""
+    try:
+        a["nouveautes"] = guides.lire(a, lambda consigne, demande: synthese.appeler(consigne, demande, cle, modele))
+        a.pop("echecs_guide", None)
+    except (synthese.CleRefusee, synthese.QuotaEpuise):
+        raise
+    except Exception as e:
+        a["echecs_guide"] = a.get("echecs_guide", 0) + 1
+        print(f"::warning::Guide illisible ({type(e).__name__} : {str(e)[:200]}) : {a['url']}")
 
 
 def completer_syntheses(articles, minutes=None):
@@ -98,7 +110,9 @@ def completer_syntheses(articles, minutes=None):
         try:
             texte = fichier.read_text("utf-8") if fichier.exists() else lire_texte(a)
             debut = time.monotonic()
-            a["synthese"] = synthese.synthetiser(a, texte, cle, modele)
+            if guides.a_lire(a):
+                lire_guide(a, cle, modele)
+            a["synthese"] = synthese.synthetiser(a, guides.completer(a, texte), cle, modele)
             a["champs"] = [c for c in config.CHAMPS if c in a["champs"] + a["synthese"]["champs"]]
             a.pop("echecs", None)
             if not fichier.exists():
@@ -151,7 +165,7 @@ def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
     for a in articles:
         fichier = ATTENTE / f"{a['id']}.txt"
         if a["synthese"] and fichier.exists():
-            controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, fichier.read_text("utf-8")))
+            controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, guides.completer(a, fichier.read_text("utf-8"))))
     cle, modele, _ = fournisseur()
     semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines, fin, a_refaire)
     ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})

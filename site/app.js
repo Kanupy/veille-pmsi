@@ -120,6 +120,11 @@ function carteTexte(a) {
     corps.append(el("p", {}, s.resume), ...liste("Points clés", s.points_cles), ...liste("À faire", s.actions),
       ...liste("Dates", s.dates.map((d) => `${jour(d.date)} : ${d.objet}`)),
       ...(s.justification ? [el("h4", {}, "Pourquoi ce niveau d'impact"), el("p", {}, s.justification)] : []));
+    const points = a.nouveautes?.points ?? [];
+    if (points.length) corps.append(el("details", { class: "changements" },
+      el("summary", {}, `${points.length} changement${points.length > 1 ? "s" : ""} relevé${points.length > 1 ? "s" : ""} dans le guide`),
+      el("ul", {}, ...points.map((p) => el("li", {}, p.texte + " ", lien(`${a.nouveautes.document}#page=${p.page}`, `p. ${p.page}`)))),
+      el("p", { class: "infos" }, "Relevé automatique des passages surlignés par l'ATIH, qui peut être incomplet.")));
   } else if (a.extrait) corps.append(el("p", {}, a.extrait));
   const infos = [s?.theme, a.champs.join(", ")].filter(Boolean);
   if (infos.length) corps.append(el("p", { class: "infos" }, ...infos.map((x) => el("span", {}, x))));
@@ -229,7 +234,7 @@ function preparer(donnees) {
   for (const a of articles) {
     const s = a.synthese;
     a.index = simplifier([a.titre, a.extrait, a.source, s?.titre_court, s?.resume, s?.theme,
-      ...(s?.points_cles ?? []), ...(s?.actions ?? [])].filter(Boolean).join(" "));
+      ...(s?.points_cles ?? []), ...(s?.actions ?? []), ...(a.nouveautes?.points ?? []).map((p) => p.texte)].filter(Boolean).join(" "));
   }
   const options = (nom, valeurs) => form.elements[nom].append(
     ...[...new Set(valeurs.filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr")).map((v) => el("option", { value: v }, v)));
