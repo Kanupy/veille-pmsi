@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-22T00:10:58+00:00",
+ "maj": "2026-12-22T05:56:15+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-21T13:20:04+00:00"
+   "derniere_reussite": "2026-12-22T05:56:15+00:00"
   }
  },
  "semaines": [
@@ -41,12 +41,13 @@
    "synthese": null,
    "empreinte": null,
    "textes": [
+    "6ca5bf9986ea0ab5",
     "fa6c04748ded8e08",
     "addfcda1c9d983a3",
     "4682ee6a181f70ae",
     "12a851513e532c1f"
    ],
-   "en_attente": 2
+   "en_attente": 3
   },
   {
    "lundi": "2026-12-14",
@@ -462,6 +463,17 @@
   }
  ],
  "articles": [
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 17 décembre 2026 pris en application de l'article L. 162-22-7 du code de la sécurité sociale et modifiant l'arrêté du 2 mars 2005 modifié fixant la liste des produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale pris en charge en sus des prestations d'hospitalisation",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309529",
+   "date": "2026-12-22",
+   "extrait": "",
+   "champs": [],
+   "id": "6ca5bf9986ea0ab5",
+   "ajoute_le": "2026-12-22",
+   "synthese": null
+  },
   {
    "source": "Ministère / BO Santé",
    "titre": "Arrêté du 17 décembre 2026 fixant le montant dû au titre de l’activité des soins médicaux et de réadaptation au titre des soins de la période de septembre 2026 au Service de santé des armées",
