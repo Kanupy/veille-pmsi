@@ -6,7 +6,7 @@ from datetime import date
 
 import requests
 
-from . import config
+from . import config, controles
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
@@ -21,6 +21,9 @@ Règles :
 - "dates" ne contient que des échéances ou entrées en vigueur écrites au jour près, pas les dates de publication ou de signature.
 - "actions" ne contient que ce que l'établissement ou le DIM doit faire d'après le texte. Pas d'action générique
   (« se tenir informé », « informer les équipes ») ni d'action qui revient à l'auteur du texte.
+- Un avis (de la HAS, d'un comité) n'est pas une décision : écris « avis favorable à l'inscription », jamais « inscrit ».
+- Garde le sens exact des formules réglementaires : « en sus des prestations d'hospitalisation » ne veut pas dire
+  « hors hospitalisation ».
 - Recopie les chiffres, années, codes et références exactement comme dans le texte.
 
 Réponds par un objet JSON :
@@ -90,14 +93,15 @@ def nombres_absents(phrase, source):
 
 
 def sans_nombres_inventes(r, source, champs_texte=("titre_court", "justification"), listes=("points_cles", "actions")):
-    """Retire ce qui cite un chiffre introuvable dans le texte source (année, montant, code...)."""
+    """Retire ce qui cite un chiffre (année, montant, code...) ou un délai introuvable dans le texte source."""
+    faux = lambda phrase: nombres_absents(phrase, source) or controles.expressions_absentes(phrase, source)
     for c in champs_texte:
-        if r.get(c) and nombres_absents(r[c], source):
+        if r.get(c) and faux(r[c]):
             r[c] = ""
     for c in listes:
-        r[c] = [x for x in r[c] if not nombres_absents(x if isinstance(x, str) else x["texte"], source)]
+        r[c] = [x for x in r[c] if not faux(x)]
     phrases = re.split(r"(?<=[.!?])\s+", r["resume"])
-    gardees = [p for p in phrases if not nombres_absents(p, source)]
+    gardees = [p for p in phrases if not faux(p)]
     if gardees:
         r["resume"] = " ".join(gardees)
     return r
@@ -125,11 +129,12 @@ def controler(brut, texte):
 
 
 def _resultat(brut, article, texte, modele):
-    r = sans_nombres_inventes(controler(brut, article["titre"] + "\n" + texte), article["titre"] + "\n" + texte)
+    source = controles.source_complete(article, texte)
+    r = sans_nombres_inventes(controles.corriger_comptes(controler(brut, source), source), source)
     # Une date de publication ou de signature (souvent dans le titre) n'est pas une échéance.
     r["dates"] = [d for d in r["dates"] if d["date"] != article.get("date")
                   and not date_presente(d["date"], article["titre"])]
-    return {**r, "modele": modele}
+    return {**r, "modele": modele, "version": config.VERSION_SYNTHESE}
 
 
 def _demande(article, texte):
@@ -141,7 +146,7 @@ def _local(consigne, demande, modele, reflexion=None):
     """Modèle servi par Ollama sur la machine qui exécute la collecte."""
     reflexion = config.REFLEXION_LOCALE if reflexion is None else reflexion
     corps = {"model": modele, "stream": False, "format": "json", "think": reflexion,
-             "options": {"temperature": 0.1, "num_ctx": 16384, "num_predict": 6000 if reflexion else 1500},
+             "options": {"temperature": 0.1, "num_ctx": 16384, "num_predict": 6000 if reflexion else 2500},
              "messages": [{"role": "system", "content": consigne}, {"role": "user", "content": demande}]}
     r = requests.post(config.OLLAMA_URL, json=corps, timeout=3600)
     if not r.ok:
@@ -183,4 +188,13 @@ def appeler(consigne, demande, cle, modele, reflexion=None):
 def synthetiser(article, texte, cle, modele):
     if not cle:
         texte = texte[:config.CARACTERES_MAX_LOCAL]
-    return _resultat(appeler(CONSIGNE, _demande(article, texte), cle, modele), article, texte, modele)
+    source = controles.source_complete(article, texte)
+    r = _resultat(appeler(CONSIGNE, _demande(article, texte), cle, modele), article, texte, modele)
+    r = controles.appliquer_avis(r, article, texte)
+    try:
+        r = controles.relire(r, source, lambda consigne, demande: appeler(consigne, demande, cle, modele))
+    except (CleRefusee, QuotaEpuise):
+        raise
+    except Exception as e:  # relecture impossible : la synthèse reste, avec les seuls contrôles automatiques
+        print(f"::warning::Relecture impossible ({type(e).__name__} : {str(e)[:200]}) : {article['url']}")
+    return controles.appliquer_regles(r, article, source)

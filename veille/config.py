@@ -70,6 +70,8 @@ REFLEXION_LOCALE = False
 REFLEXION_HEBDO = True
 # Synthèses refaites avec le modèle actuel quand elles viennent de ces modèles moins bons.
 MODELES_A_REFAIRE = {"qwen3.5:4b"}
+# À augmenter quand la consigne ou les contrôles changent : les synthèses d'une version antérieure sont refaites la nuit.
+VERSION_SYNTHESE = 2
 SYNTHESES_MAX_LOCAL = 15
 CARACTERES_MAX_HEBDO = 9_000   # synthèses des textes transmises pour rédiger celle de la semaine
 HEBDO_MAX = 3                  # synthèses hebdomadaires rédigées par exécution

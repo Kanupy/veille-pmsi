@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import config, hebdo, sorties, sources, synthese
+from . import config, controles, hebdo, sorties, sources, synthese
 
 RACINE = Path(__file__).resolve().parent.parent
 ARTICLES = RACINE / "site/data/articles.json"
@@ -70,7 +70,9 @@ def fournisseur():
 
 
 def a_refaire(a):
-    return bool(a["synthese"]) and a["synthese"].get("modele") in config.MODELES_A_REFAIRE and a.get("echecs", 0) < 3
+    s = a["synthese"]
+    return bool(s) and a.get("echecs", 0) < 3 and (
+        s.get("modele") in config.MODELES_A_REFAIRE or s.get("version", 1) < config.VERSION_SYNTHESE)
 
 
 def completer_syntheses(articles, minutes=None):
@@ -146,8 +148,12 @@ def collecter():
 
 def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
     articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
+    for a in articles:
+        fichier = ATTENTE / f"{a['id']}.txt"
+        if a["synthese"] and fichier.exists():
+            controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, fichier.read_text("utf-8")))
     cle, modele, _ = fournisseur()
-    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines, fin)
+    semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines, fin, a_refaire)
     ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})
     (RACINE / "site/feed.xml").write_bytes(sorties.flux_rss(semaines, articles, os.environ.get("SITE_URL", "")))
 
