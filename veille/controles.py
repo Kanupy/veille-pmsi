@@ -141,18 +141,20 @@ Réponds par un objet JSON :
 avec un élément par affirmation et un par action."""
 
 
-def citation_presente(citation, source_norme):
+def citation_presente(citation, source_norme, tolerance=.2):
     """La citation figure dans la source, à quelques caractères près (césures et espaces des PDF).
     Une citation abrégée par « ... » est acceptée si chacun de ses morceaux y figure."""
     morceaux = [m for m in re.split(r"\.{3}|…", citation) if norme(m)]
-    return len(norme(citation).split()) >= 4 and all(_morceau_present(norme(m), source_norme) for m in morceaux)
+    return len(norme(citation).split()) >= 4 and all(_morceau_present(norme(m), source_norme, tolerance) for m in morceaux)
 
 
-def _morceau_present(c, source_norme):
+def _morceau_present(c, source_norme, tolerance):
     if c in source_norme or c.replace(" ", "") in source_norme.replace(" ", ""):
         return True
+    if not tolerance:
+        return False
     bloc = SequenceMatcher(None, c, source_norme, autojunk=False).find_longest_match(0, len(c), 0, len(source_norme))
-    return bloc.size >= 0.8 * len(c)
+    return bloc.size >= (1 - tolerance) * len(c)
 
 
 def demande_relecture(affirmations, source, actions=()):
