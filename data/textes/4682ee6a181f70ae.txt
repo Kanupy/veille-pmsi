@@ -1,0 +1,187 @@
+Validation : décembre 2026 Documents : 1 Télécharger l'avis Ajouter à ma selection Partager Partager sur Partager sur Facebook - facebook.com - Nouvelle fenêtre Partager sur Tweeter - Partager sur Twitter - twitter.com - Nouvelle fenêtre Partager sur LinkedIn - linkedin.com - Nouvelle fenêtre Impression Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie Avis et décisions de la HAS - 
+
+
+
+	
+		Mis en ligne le 
+	
+		
+		
+			21 déc. 2026 Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie Documents Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie Voir aussi Evaluation des technologies de santé 21/12/2026 Séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiat... Avis et décisions de la HAS 21/12/2026 Décision n 2026.0272/DC/SEAP du 17 décembre 2026 du collège de la HAS portant adoption du rapport d’évaluation ... Toutes nos publications sur Addictions Anxiété et névroses Biologie Dépression et troubles de l'humeur Enfants - Adolescents Schizophrénie et troubles délirants Techniques et procédures de diagnostic - divers Traitement médicamenteux Troubles mentaux et comportementaux - divers Troubles neurodéveloppementaux Troubles personnalité et comportement adulte
+
+Document joint :
+ 
+ 
+5 avenue du Stade de France - F 93218 Saint-Denis La Plaine CEDEX - Tél. : +33(0) 1 55 93 70 00 
+www.has-sante.fr  -  N° SIRET : 110 000 445 00020 - code APE : 8411 Z 
+Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la Haute 
+Autorité de santé relatif à l’inscription sur la liste des actes et prestations 
+mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de 
+séquençage haut débit ciblé des panels de gènes impliqués dans la 
+pharmacogénétique des traitements de psychiatrie et de neurologie 
+ 
+ 
+ 
+ 
+Le collège de la Haute Autorité de santé ayant valablement délibéré en sa séance du 17 décembre 2026, 
+ 
+Vu le code de la sécurité sociale, et notamment son article L. 162-1-7 ; 
+Vu la liste des actes et prestations adoptée par la décision de l’Union nationale des caisses d’assurance maladie 
+du 11 mars 2005, modifiée ; 
+Vu la liste des actes et prestations pour la partie relative aux actes de biologie médicale, telle qu'elle a été définie 
+par la décision de l’Union nationale des caisses d’assurance maladie du 4 mai 2006, modifiée ;  
+Vu la saisine pluriannuelle de la Direction générale de l’offre de soins (DGOS) du 27 octobre 2021 ;  
+Vu le rapport d’évaluation technologique intitulé « Séquençage haut débit ciblé des panels de gènes impliqués 
+dans la pharmacogénétique des traitements de psychiatrie et de neurologie » adopté par la décision 
+n°2026.0272/DC/SEAP du 17 décembre 2026 du collège de la Haute Autorité de santé ; 
+ 
+ 
+ADOPTE L’AVIS SUIVANT : 
+ 
+ 
+Considérant l’ensemble des éléments recueillis et analysés dans le rapport d’évaluation technologique susvisé, 
+notamment : 
+– les conclusions de l’analyse critique de la littérature synthétique ;  
+– les avis de la Commission de la transparence (CT) de la Haute Autorité de santé (HAS) ainsi que les données 
+figurant dans les résumés de caractéristiques de produits des médicaments concernés ; 
+– le niveau de preuve des associations entre les variants génétiques constitutionnels et la réponse aux 
+traitements, selon les classifications CPIC ou ClinPGx ;  
+– la position des experts consultés ainsi que les points de vue des organismes professionnels, des associations 
+de patients et d’usagers, des syndicats des industriels et l’avis de l’Agence de la biomédecine ; 
+ 
+la Haute Autorité de santé considère que le service attendu de l'acte de séquençage haut débit ciblé d'un gène ou 
+d'un panel de gènes à visée pharmacogénétique diffère selon les médicaments concernés, les indications et les 
+situations cliniques dans lesquelles cet acte est réalisé. 
+ 
+En conséquence, la HAS émet un avis favorable à l'inscription de cet acte sur la liste des actes et prestations, 
+mentionnée à l'article L. 162-1-7 du code de la sécurité sociale, dans les seules situations pour lesquelles le 
+service attendu est jugé suffisant, et un avis défavorable dans celles pour lesquelles le service attendu est jugé 
+insuffisant. 
+ 
+Les conclusions relatives aux différentes situations évaluées sont présentées ci-après. 
+1. Dans le cadre d’un traitement par un antidépresseur tricyclique (inhibiteur non sélectif de la recapture 
+des monoamines) mentionné ci-dessous : 
+L’analyse pharmacogénétique permet d’identifier les variants génétiques constitutionnels susceptibles 
+d’altérer le métabolisme des traitements mentionnés ci-dessous et d’accroître le risque de toxicité (notamment 
+d’effets anticholinergiques, d’effets cardiaques, d’hypotension orthostatique) ou d’inefficacité, liés à une 
+exposition inadaptée aux antidépresseurs tricycliques. 
+ 
+ 
+ 
+ 
+ Page 2 / 7 
+ Une association pharmacogénétique forte est établie entre les gènes CYP2C19 et CYP2D6 et l’amitriptyline, 
+la clomipramine, l’imipramine, la trimipramine et la doxépine. Pour la désipramine et la nortriptyline, 
+cette association forte concerne uniquement le gène CYP2D6. 
+ Les principaux variants à rechercher pour le gène CYP2C19 comprennent les allèles rs4244285 (*2), 
+rs4986893 (*3), rs12248560 (*17). 
+ Pour le gène CYP2D6, l’analyse porte notamment sur les variants rs16947, rs1135840, rs35742686, 
+rs3892097, rs5030655, rs5030656, rs1065852, rs28371706, rs59421388, rs61736512, rs1058164, 
+rs28371725 permettant notamment d’identifier les allèles *2, *3, *4, *5, *6, *9, *10, *17, *29 et *41. Elle inclut 
+également la recherche des variations du nombre de copies (duplications, multiplications et délétions) et des 
+gènes hybrides. Ces analyses sont réalisées à partir de l’ADN constitutionnel du patient. 
+ 
+ Génotypage avant initiation du traitement : le génotypage des gènes CYP2C19 et CYP2D6 est préconisé chez 
+les adultes présentant un risque élevé de toxicité, et pour lesquels un traitement par amitriptyline, 
+clomipramine, imipramine, trimipramine ou doxépine est envisagé. Pour la désipramine ou la 
+nortriptyline, le génotypage concerne uniquement le gène CYP2D6. Cette préconisation s’applique 
+notamment en présence de facteurs susceptibles1 de modifier l’exposition au médicament ou en cas de 
+coprescription d’inhibiteurs ou d’inducteurs du CYP2D6 ou du CYP2C19 susceptibles de modifier le phénotype 
+métabolique. 
+Dans ces situations, le génotypage permet d’identifier les patients présentant un risque accru d’effets 
+indésirable et d’orienter, le cas échéant, une adaptation de la stratégie thérapeutique ou de la 
+posologie [service attendu (SA) suffisant et amélioration du service attendu (ASA) de niveau III]. 
+ 
+Génotypage après initiation du traitement : le recours au génotypage peut être envisagé, à titre optionnel, en 
+deuxième intention, chez les patients traités par amitriptyline, clomipramine, imipramine, trimipramine, 
+doxépine, désipramine ou nortriptyline, après évaluation clinique du patient, réalisation d’un suivi 
+thérapeutique pharmacologique (STP) et exclusion des facteurs non génétiques susceptibles d’expliquer les 
+anomalies observées. Il concerne les situations dans lesquelles les concentrations plasmatiques ou le rapport 
+métabolite/molécule-mère demeurent inexpliqués, afin de guider, le cas échéant, une adaptation posologique 
+ou le choix d’une alternative thérapeutique [SA suffisant et ASA de niveau III]. 
+ 
+Suivi thérapeutique pharmacologique : après l’initiation d’un traitement par amitriptyline, clomipramine, 
+imipramine, trimipramine, doxépine, désipramine ou nortriptyline, la HAS considère qu’en cas 
+d’inefficacité thérapeutique ou de toxicité inexpliquée, il convient de recourir au suivi thérapeutique 
+pharmacologique (STP), fondé sur la mesure des concentrations plasmatiques de la molécule-mère et de ses 
+métabolites, afin d’évaluer l’exposition médicamenteuse et de guider les adaptations posologiques [SA 
+suffisant et ASA de niveau III]. 
+ 
+2. Dans le cadre d’un traitement avec un inhibiteur sélectif de la recapture de la sérotonine (ISRS) mentionné 
+ci-dessous : 
+L’analyse pharmacogénétique permet d’identifier les variants génétiques constitutionnels susceptibles de 
+modifier le métabolisme des traitements mentionnés ci-dessous et d’accroître le risque d’effets indésirables, 
+notamment de prise de poids, de sédation, d’effets anticholinergiques et de troubles sexuels ou d’inefficacité 
+liés à une exposition inadaptée aux ISRS. 
+ Une association pharmacogénétique forte est établie entre le gène CYP2D6 et la fluvoxamine et la 
+paroxétine, entre le gène CYP2C19 et le citalopram et l’escitalopram, ainsi qu’entre les gènes CYP2B6 et 
+CYP2C19 et la sertraline. En revanche, aucune association pharmacogénétique forte n’est établie entre le 
+gène CYP2D6 et la fluoxétine. 
+Les principaux variants à rechercher pour le gène CYP2B6 comprennent les allèles rs3745274 (*9, *6 et autres 
+allèles à activité diminuée), rs28399499 (*18), rs2279343 (*4 ou *6 selon la fonctionnalité). 
+Pour le gène CYP2C19, les variants recherchés comprennent notamment les allèles rs4244285 (*2), 
+rs4986893 (*3), rs12248560 (*17). 
+ Pour le gène CYP2D6, l’analyse porte notamment sur les variants rs16947, rs1135840, rs35742686, 
+rs3892097, rs5030655, rs5030656, rs1065852, rs28371706, rs59421388, rs61736512, rs1058164, 
+rs28371725 permettant notamment d’identifier les allèles *2, *3, *4, *5, *6, *9, *10, *17, *29 et *41. Elle inclut 
+ 
+1 Ces facteurs comprennent notamment l’origine ethnique du patient, une insuffisance rénale ou hépatique, un âge avancé, la présence de 
+comorbidités multiples, le tabagisme fumé, des antécédents d’inefficacité thérapeutique ou d’effets indésirables sous des médicaments 
+métabolisés par le CYP2C19 et/ou le CYP2D6, ainsi que la suspicion d’un phénotype de métaboliseur lent, intermédiaire, rapide ou ultrarapide 
+pour l’une ou l’autre de ces enzymes. 
+ 
+ 
+ 
+ 
+ Page 3 / 7 
+également la recherche des variations du nombre de copies (duplications, multiplications et délétions) et des 
+gènes hybrides. Ces analyses sont réalisées à partir de l’ADN constitutionnel du patient. 
+ 
+ Génotypage avant initiation du traitement : avant l’initiation du traitement, le recours systématique au 
+génotypage des gènes pour lesquels une association pharmacogénétique forte est établie n’est pas justifié 
+chez les adultes pour lesquels un traitement par citalopram, escitalopram, fluvoxamine, paroxétine ou 
+sertraline est envisagé [SA insuffisant]. 
+En effet, bien qu’une association pharmacogénétique forte soit établie entre les variants du CYP2D6 et la 
+pharmacocinétique de la fluvoxamine ou de la paroxétine, ceux du CYP2C19 et la pharmacocinétique du 
+citalopram et de l’escitalopram, ainsi que ceux du CYP2B6 et CYP2C19 et la pharmacocinétique de la 
+sertraline, les données analysées ne permettent pas, à ce jour, d’établir l’utilité clinique d’un génotypage 
+systématique pour guider la prise en charge thérapeutique. 
+ 
+ Génotypage après initiation du traitement : après l’initiation d’un traitement par citalopram, escitalopram, 
+fluvoxamine, paroxétine ou sertraline, le recours au génotypage peut être envisagé, à titre optionnel, en 
+deuxième intention, après évaluation clinique du patient, réalisation d’un suivi thérapeutique 
+pharmacologique (STP) et exclusion des facteurs non génétiques susceptibles d’expliquer les anomalies 
+observées. Il concerne les situations dans lesquelles les concentrations plasmatiques ou le rapport 
+métabolite/molécule-mère demeurent inexpliqués, afin de guider, le cas échéant, une adaptation posologique 
+ou le choix d’une alternative thérapeutique [SA suffisant et ASA de niveau III]. 
+ 
+ Suivi thérapeutique pharmacologique : après l’initiation d’un traitement par citalopram, escitalopram, 
+fluvoxamine, paroxétine ou sertraline, la HAS considère qu’en cas d’inefficacité thérapeutique ou de toxicité 
+inexpliquée, il convient de recourir au suivi thérapeutique pharmacologique (STP), fondé sur la mesure des 
+concentrations plasmatiques de la molécule-mère et de ses métabolites, afin d’évaluer l’exposition 
+médicamenteuse et de guider les adaptations posologiques [SA suffisant et ASA de niveau III]. 
+ 
+Concernant la fluoxétine, en l’absence d’association pharmacogénétique forte établie, le génotypage n’est 
+préconisé ni avant, ni après l’initiation du traitement [SA insuffisant]. 
+Lors de l'initiation du traitement par fluoxétine, la HAS considère qu’il convient de recourir au suivi 
+thérapeutique pharmacologique fondé sur la mesure des concentrations sanguines, afin d’optimiser le 
+traitement par fluoxétine [SA suffisant et ASA de niveau III]. 
+Le rapport métabolite/molécule-mère permet par ailleurs d’apprécier indirectement le métabolisme de la 
+fluoxétine et devrait, à ce titre être systématiquement fourni par les laboratoires. 
+ 
+3. Dans le cadre d’un traitement par mirtazapine, venlafaxine ou vortioxétine : 
+Une association pharmacogénétique forte est établie entre le gène CYP2D6 et la venlafaxine et la 
+vortioxétine. En revanche, aucune association pharmacogénétique forte n’est établie entre le gène CYP2D6 
+et la mirtazapine. 
+Les principaux variants à rechercher pour le gène CYP2D6 comprennent les variants rs16947, rs1135840, 
+rs35742686, rs3892097, rs5030655, rs5030656, rs1065852, rs28371706, rs59421388, rs61736512, 
+rs1058164, rs28371725 permettant notamment d’identifier les allèles *2, *3, *4, *5, *6, *9, *10, *17, *29 et *41 
+du gène CYP2D6. L’analyse inclut également la recherche des variations du nombre de copies (duplications, 
+multiplications et délétions) et des gènes hybrides. Ces analyses sont réalisées à partir de l’ADN 
+constitutionnel du patient. 
+ 
+Génotypage avant initiation du traitement : avant l’initiation du traitement par venlafaxine ou vortioxétine, le 
+recours systématique au génotypage du gène CYP2D6 n’est pas justifié chez les adultes pour lesquels un 
+traitement par venlafaxine ou vortioxétine est envisagé [SA insuffisant].  
+En effet, bien qu’une association pharmacogénétique forte soit établie entre les variants du CYP2D6 et la 
+pharmacocinétique de la venlafaxine ou de

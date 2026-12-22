@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T13:20:04+00:00",
+ "maj": "2026-12-22T00:10:58+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -46,7 +46,7 @@
     "4682ee6a181f70ae",
     "12a851513e532c1f"
    ],
-   "en_attente": 4
+   "en_attente": 2
   },
   {
    "lundi": "2026-12-14",
@@ -136,10 +136,10 @@
    "lundi": "2026-12-07",
    "synthese": {
     "titre": "Radiations médicaments en sus et mises à jour MAGIC 2027",
-    "resume": "Cette semaine, plusieurs textes modifient le périmètre du tarif en sus hospitalier avec la radiation de spécialités comme YTTRIGA, TOCILIZUMAB ou LANADELUMAB au 1er janvier 2027. Parallèlement, l'ATIH impose des mises à jour logicielles critiques pour les transmissions DRUIDES M11 (version MAGIC 5.12.x) et lance la version 2027 du catalogue CSAR pour la réadaptation. Enfin, la HAS inscrit de nouveaux actes de génétique (séquençage ciblé, Sanger chez apparentés, TAAN migrants) sur la liste des prestations remboursables.",
+    "resume": "Cette semaine, plusieurs textes modifient le périmètre du tarif en sus hospitalier avec la radiation effective au 1er janvier 2027 de spécialités comme les YTTRIGA, le tocilizumab, le lanadelumab et la zevalin. Parallèlement, l'ATIH impose des mises à jour logicielles critiques pour les transmissions DRUIDES M11 (version MAGIC 5.12.x) et lance la version 2027 du catalogue CSAR pour la réadaptation. Enfin, la HAS enrichit la liste des actes remboursables avec de nouveaux séquençages génétiques ciblés et Sanger.",
     "points_cles": [
      {
-      "texte": "Radiation effective au 1er janvier 2027 de multiples spécialités pharmaceutiques (YTTRIGA, TOCILIZUMAB, LANADELUMAB, ZEVALIN et 13 autres) du tarif en sus hospitalier.",
+      "texte": "Radiation effective au 1er janvier 2027 de multiples spécialités pharmaceutiques (YTTRIGA, tocilizumab, lanadelumab, trabectedine, yondelis, besponsa, zevalin) du tarif en sus hospitalier.",
       "textes": [
        "cdd5e6b706f41e32",
        "4f06effcc935d6ac",
@@ -148,16 +148,15 @@
       ]
      },
      {
-      "texte": "Mise à jour obligatoire des composants logiciels DRUIDES vers la version MAGIC 5.12.0 (et 5.12.1 pour certains établissements de psychiatrie) pour les transmissions M11 2026.",
+      "texte": "Mise à jour obligatoire des composants logiciels DRUIDES vers la version MAGIC 5.12.0 (et 5.12.1 pour certains établissements de psychiatrie) et intégration du fichier MRC.",
       "textes": [
        "f90241c5add95c51"
       ]
      },
      {
-      "texte": "Inscription sur la LAP de nouveaux actes de génétique : séquençage haut débit ciblé (pharmacogénétique), séquençage Sanger chez apparentés et techniques TAAN pour migrants.",
+      "texte": "Inscription sur la LAP de nouveaux actes de séquençage haut débit ciblé en pharmacogénétique et de séquençage Sanger chez les apparentés pour le dépistage de maladies rares.",
       "textes": [
        "549aa88342835746",
-       "e33f94be9cef50cd",
        "0f2f3ed0ba160705"
       ]
      },
@@ -168,22 +167,28 @@
       ]
      },
      {
-      "texte": "Publication d'une documentation centralisée et d'un guide méthodologique provisoire par l'ATIH pour accompagner les réformes de financement de la dialyse et de la radiothérapie en 2027.",
+      "texte": "Inscription sur la LAP des techniques d'amplification des acides nucléiques (TAAN) pour la prise en charge médicale spécifique des personnes migrantes.",
+      "textes": [
+       "e33f94be9cef50cd"
+      ]
+     },
+     {
+      "texte": "Publication de documentation centralisée par l'ATIH accompagnant les réformes de financement de la dialyse et de la radiothérapie entrant en vigueur en 2027.",
       "textes": [
        "af3b80e14fd8ef25"
       ]
      }
     ],
     "actions": [
-     "Mettre à jour les règles de facturation et nomenclatures pour exclure les spécialités radiées (YTTRIGA, TOCILIZUMAB, LANADELUMAB, ZEVALIN) du tarif en sus avant le 1er janvier 2027.",
-     "Autoriser l'accès au dépôt JFrog Artifactory de l'ATIH et mettre à jour les composants logiciels DRUIDES vers la version MAGIC 5.12.0 minimum.",
-     "Mettre à jour les paramètres des logiciels de codage et de groupage pour intégrer le catalogue CSAR 2027 et éviter les erreurs CM90.",
-     "Vérifier les prescriptions et administrations de tocilizumab, lanadelumab et zevalin pour s'assurer qu'elles ne relèvent plus du remboursement en sus.",
-     "Informer les services cliniques (immunologie, infectiologie, génétique) et biologiques des nouvelles indications remboursables pour le séquençage ciblé, Sanger et TAAN."
+     "Mettre à jour les règles de facturation et nomenclatures pour exclure les spécialités radiées (YTTRIGA, tocilizumab, etc.) du tarif en sus avant le 1er janvier 2027.",
+     "Autoriser l'accès au dépôt JFrog Artifactory de l'ATIH et mettre à jour les composants logiciels DRUIDES vers la version MAGIC 5.12.0/5.12.1.",
+     "Mettre à jour les nomenclatures de codage des services de réadaptation vers le catalogue CSAR 2027 avant le 1er janvier 2027.",
+     "Vérifier et ajuster les protocoles de bilan de santé migrants pour intégrer ou exclure les nouveaux codes TAAN selon les indications cliniques HAS.",
+     "Télécharger et consulter le guide méthodologique MCO 2027 version provisoire sur la plateforme ATIH pour préparer les réformes dialyse et radiothérapie."
     ],
     "modele": "qwen3.5:9b"
    },
-   "empreinte": "d72a31e6edd8aa7b",
+   "empreinte": "e0506cdef3aed9fb",
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -468,7 +473,8 @@
    ],
    "id": "fa6c04748ded8e08",
    "ajoute_le": "2026-12-21",
-   "synthese": null
+   "synthese": null,
+   "echecs": 1
   },
   {
    "source": "ATIH",
@@ -481,7 +487,24 @@
    ],
    "id": "addfcda1c9d983a3",
    "ajoute_le": "2026-12-21",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Correction de deux coquilles dans le guide méthodologique HAD 2027",
+    "resume": "Cette version corrigée intègre la rectification de deux erreurs typographiques présentes dans la version provisoire.",
+    "points_cles": [
+     "Publication d'une correction de version provisoire",
+     "Deux coquilles ont été rectifiées"
+    ],
+    "champs": [
+     "HAD"
+    ],
+    "theme": "Autre",
+    "importance": "faible",
+    "justification": "Il s'agit uniquement de corrections de forme sans impact sur les règles de codage, de recueil ou de facturation.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "HAS",
@@ -494,7 +517,30 @@
    ],
    "id": "4682ee6a181f70ae",
    "ajoute_le": "2026-12-21",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription à la liste des actes HAS pour le séquençage pharmacogénétique en psychiatrie",
+    "resume": "La HAS inscrit sur la liste des actes et prestations l'acte de séquençage haut débit ciblé des panels de gènes à visée pharmacogénétique. Cette décision concerne spécifiquement les traitements antidépresseurs tricycliques, ISRS et certains autres molécules en psychiatrie et neurologie. L'avis distingue les situations où le service attendu est suffisant (génotypage préconisé ou optionnel) de celles où il est insuffisant.",
+    "points_cles": [
+     "Inscription à la liste des actes du séquençage pharmacogénétique ciblé",
+     "Distinction selon les molécules : génotypage systématique ou non avant traitement",
+     "Génotypage optionnel en deuxième intention après échec thérapeutique initial",
+     "Recours obligatoire au suivi thérapeutique pharmacologique (STP) en cas d'inefficacité"
+    ],
+    "champs": [
+     "Psychiatrie"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet avis modifie directement le cadre de facturation et de remboursement des actes de biologie médicale en psychiatrie.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les nomenclatures d'actes pour inclure le séquençage pharmacogénétique ciblé",
+     "Adapter les protocoles de recueil biologique selon les molécules prescrites (antidépresseurs tricycliques vs ISRS)",
+     "Former les équipes aux indications validées par la HAS avant et après initiation du traitement"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "Ministère / BO Santé",
@@ -507,7 +553,8 @@
    ],
    "id": "12a851513e532c1f",
    "ajoute_le": "2026-12-21",
-   "synthese": null
+   "synthese": null,
+   "echecs": 1
   },
   {
    "source": "Journal officiel",
@@ -1996,31 +2043,33 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Nouveaux indicateurs de vigilance chirurgicale disponibles",
-    "resume": "La DGOS, la HAS et l'ATIH mettent à disposition des résultats d'indicateurs de vigilance en chirurgie (IVC) pour améliorer la qualité et la sécurité des soins. Ces cinq nouveaux outils analysent spécifiquement les risques post-opératoires comme les réhospitalisations ou les infections, complétant ainsi les indicateurs existants. Ils visent à aider les équipes à identifier des situations méritant d'être interrogées sans dresser de palmarès entre établissements.",
+    "titre_court": "Nouveaux indicateurs de vigilance en chirurgie disponibles depuis décembre 2026",
+    "resume": "La DGOS, la HAS et l'ATIH mettent à disposition des résultats d'indicateurs de vigilance en chirurgie (IVC) pour compléter les IQSS. Ces cinq indicateurs spécifiques aux spécialités chirurgicales couvrent les réadmissions à 3 jours, les réhospitalisations MCO à 7 jours, la mortalité à 30 jours, les infections du site opératoire et les hémorragies post-opératoires. Ils constituent un mécanisme d'alerte pour identifier des situations nécessitant une interrogation et améliorer la sécurité des soins sans dresser de palmarès.",
     "points_cles": [
-     "Les IVC portent sur la réadmission à 3 jours (ambulatoire), la réhospitalisation à 7 jours, la mortalité à 30 jours, les infections et les hémorragies.",
-     "Ces indicateurs s'inscrivent dans la réforme des autorisations d'activités de soins initiée en 2021.",
-     "Ils permettent aux établissements d'analyser finement leurs pratiques et de travailler à des mesures correctrices.",
-     "L'objectif est d'améliorer la qualité sans juger directement les établissements ni créer de classement.",
-     "Les résultats sont calculés annuellement et servent de signaux d'alerte pour le dialogue avec l'ARS."
+     "5 nouveaux indicateurs de vigilance en chirurgie (IVC) introduits dans le cadre de la réforme 2021",
+     "Les IVC complètent les IQSS en se focalisant sur la spécialité chirurgicale",
+     "Accès aux résultats des 2 premiers IVC depuis le 7 décembre 2026 sur plateforme ATIH",
+     "Les 3 autres indicateurs seront disponibles au cours du 1er semestre 2027"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Qualité et indicateurs",
     "importance": "moyenne",
-    "justification": "Il s'agit d'un outil d'aide à la décision pour l'amélioration continue des pratiques, sans impact direct sur le codage, la facturation ou les recettes.",
-    "dates": [],
-    "actions": [
-     "Accéder aux résultats des deux premiers indicateurs sur la plateforme sécurisée depuis le 7 décembre 2026.",
-     "Analyser les pratiques chirurgicales à la lumière des résultats disponibles pour identifier des situations méritant d'être interrogées.",
-     "Mettre en œuvre des mesures correctrices basées sur l'analyse des indicateurs de vigilance.",
-     "Utiliser ces outils pour nourrir le dialogue avec l'Agence Régionale de Santé (ARS)."
+    "justification": "Ces indicateurs servent de signaux d'alerte pour l'amélioration continue des pratiques sans impact direct immédiat sur la facturation ou le codage.",
+    "dates": [
+     {
+      "date": "2026-12-07",
+      "objet": "Mise à disposition des résultats des 2 premiers IVC"
+     }
     ],
-    "modele": "qwen3.5:4b"
-   },
-   "echecs": 2
+    "actions": [
+     "Accéder aux résultats des 2 premiers IVC sur la plateforme sécurisée ATIH depuis le 7 décembre 2026",
+     "Analyser finement les pratiques à la lumière des résultats reçus pour identifier les situations méritant interrogation",
+     "Préparer l'analyse des 3 autres indicateurs prévus au cours du 1er semestre 2027"
+    ],
+    "modele": "qwen3.5:9b"
+   }
   },
   {
    "source": "ATIH",
