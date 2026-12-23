@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 45
     environment:
       name: github-pages
-      url: ${{ steps.publication.outputs.page_url }}
+      url: ${{ steps.publication.outputs.page_url || steps.seconde.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -70,4 +70,11 @@ jobs:
         with:
           path: site
       - id: publication
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # GitHub ne retrouve parfois pas le site qui vient d'être déposé : une seconde tentative suffit en général.
+      - if: ${{ steps.publication.outcome == 'failure' }}
+        run: sleep 60
+      - id: seconde
+        if: ${{ steps.publication.outcome == 'failure' }}
         uses: actions/deploy-pages@v5
