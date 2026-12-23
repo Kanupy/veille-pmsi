@@ -32,6 +32,8 @@ EXCLUSIONS = [
     r"portant (nomination|délégation|inscription|cessation)", r"tableau d.avancement",
     r"liste d.aptitude", r"délégation de signature", r"commission administrative paritaire",
     r"personnes autorisées à exercer", r"parcours de consolidation des compétences",
+    # Versements mensuels propres à un seul établissement.
+    r"fixant les? montants?\b.*service de santé des armées",
 ]
 RE_MOTS = re.compile("|".join(MOTS_CLES), re.I)
 RE_EXCLUS = re.compile("|".join(EXCLUSIONS), re.I)
