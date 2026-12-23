@@ -91,3 +91,10 @@ def test_un_lot_illisible_ne_perd_pas_les_autres(monkeypatch):
         return {"changements": [{"texte": "La dialyse est hebdomadaire.", "citation": "Le recueil est hebdomadaire pour la dialyse"}]}
     r = guides.lire(guide(), interroger)
     assert [p["page"] for p in r["points"]] == [2] and r["document"] == "https://www.atih.sante.fr/g.pdf"
+
+
+def test_guides_refaits_en_premier_et_avis_en_dernier():
+    avis = art(id="a", date="2026-12-18", synthese=synth(statut="avis"))
+    texte = art(id="t", date="2026-12-17", synthese=synth())
+    g = {**guide(synthese=synth()), "id": "g", "date": "2026-12-10"}
+    assert [x["id"] for x in sorted([avis, texte, g], key=principal.priorite_refaite, reverse=True)] == ["g", "t", "a"]

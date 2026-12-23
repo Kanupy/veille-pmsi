@@ -75,6 +75,11 @@ def a_refaire(a):
         guides.a_lire(a) or s.get("modele") in config.MODELES_A_REFAIRE or s.get("version", 1) < config.VERSION_SYNTHESE)
 
 
+def priorite_refaite(a):
+    """Les guides à lire d'abord, les avis de la HAS en dernier : les règles fixes les ont déjà corrigés."""
+    return guides.a_lire(a), a["synthese"].get("statut") != "avis", a["date"]
+
+
 def lire_guide(a, cle, modele):
     """Relève les changements du guide joint. En cas d'échec, la synthèse se fait sur la page seule."""
     try:
@@ -96,7 +101,7 @@ def completer_syntheses(articles, minutes=None):
         print(f"Aucun LLM pour cette exécution : {len(attente)} article(s) sans synthèse.")
         return
     if modele not in config.MODELES_A_REFAIRE:
-        attente += sorted((a for a in articles if a_refaire(a)), key=recent, reverse=True)
+        attente += sorted((a for a in articles if a_refaire(a)), key=priorite_refaite, reverse=True)
     maximum = len(attente) if minutes else config.SYNTHESES_MAX_LOCAL if local else config.SYNTHESES_MAX
     fin = time.monotonic() + minutes * 60 if minutes else None
     pause, de_suite = 0 if local else config.PAUSE_SYNTHESE, 0
