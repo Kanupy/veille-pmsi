@@ -166,6 +166,8 @@ def collecter():
 
 
 def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
+    # Une exclusion ajoutée dans config.py vaut aussi pour les textes déjà publiés. L'ATIH n'est jamais triée.
+    articles = [a for a in articles if a["source"] == "ATIH" or not config.RE_EXCLUS.search(a["titre"])]
     articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
     for a in articles:
         fichier = ATTENTE / f"{a['id']}.txt"

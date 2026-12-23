@@ -27,6 +27,8 @@ def synth(**k):
     ("Arrêté relatif au recueil et au traitement des données d’activité médicale et PMSI", True),
     ("Arrêté fixant la liste des personnes autorisées à exercer, loi de financement de la sécurité sociale", False),
     ("Arrêté portant nomination à l'ATIH", False),
+    ("Arrêté fixant le montant dû au titre de l’activité des soins médicaux et de réadaptation au Service de santé des armées", False),
+    ("Décret relatif au financement des établissements de santé et du Service de santé des armées", True),
     ("Arrêté relatif au statut de protection du loup", False)])
 def test_tri(titre, attendu):
     assert config.est_pertinent(titre) is attendu
@@ -299,3 +301,14 @@ def test_pannes_durables_seulement(monkeypatch, tmp_path, capsys):
     sortie = capsys.readouterr().out
     assert "**A** : dernière collecte réussie le 18/12/2026 à 11 h 00" in sortie and "**D** : dernière collecte réussie jamais" in sortie
     assert "**B**" not in sortie
+
+
+def test_exclusion_retire_les_textes_deja_publies(monkeypatch, tmp_path):
+    monkeypatch.setattr(principal, "RACINE", tmp_path)
+    monkeypatch.setattr(principal, "ARTICLES", tmp_path / "site/data/articles.json")
+    monkeypatch.setattr(principal, "ATTENTE", tmp_path)
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
+    exclu = art(id="e", source="Journal officiel", titre="Arrêté portant nomination")
+    principal.publier({}, [exclu, art(id="g", source="Journal officiel"), art(id="h", titre="Arrêté portant nomination")], {})
+    d = json.loads(principal.ARTICLES.read_text("utf-8"))
+    assert {a["id"] for a in d["articles"]} == {"g", "h"} and "e" not in d["semaines"][0]["textes"]
