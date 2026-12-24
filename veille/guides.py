@@ -258,7 +258,7 @@ def _controler(brut, lot):
         lues = [*pages.items(), *(avant.items() if suppression else [])]
         page = next((p for p, t in lues if controles.citation_presente(c["citation"], controles.norme(t), 0)), None)
         if page and not (not suppression and _mots_barres(lot, page) & set(controles.norme(texte).split())) \
-                and not synthese.nombres_absents(texte, source) and not controles.expressions_absentes(texte, source) \
+                and not synthese.nombres_absents(texte, "\n".join(pages.get(p, "") for p in (page - 1, page, page + 1))) and not controles.expressions_absentes(texte, source) \
                 and not _fin_inventee(texte, c["citation"], lot, page) \
                 and not (RE_RENVOI.search(controles.norme(c["citation"])) and not RE_CONDITION.search(texte)):
             sortie.append({"texte": texte, "page": page})

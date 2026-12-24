@@ -130,3 +130,11 @@ def test_lecture_ancienne_retiree_du_site():
     b = guide(nouveautes={"points": [], "version": guides.VERSION}, synthese=synth())
     guides.retirer_ancienne_lecture(b)
     assert b["synthese"]
+
+
+def test_nombre_pris_dans_une_autre_page_refuse():
+    lot = [(127, "【L'association avec le MP 25 est possible】"), (137, "【Prise en charge de situations à risque de détérioration clinique】")]
+    citation = "Prise en charge de situations à risque"
+    brut = {"changements": [{"texte": "Le MP 25 vise les situations à risque.", "citation": citation},
+                            {"texte": "Un mode vise les situations à risque.", "citation": citation}]}
+    assert [c["texte"][:7] for c in guides._controler(brut, lot)] == ["Un mode"]
