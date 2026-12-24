@@ -143,7 +143,9 @@ def _phrases_en_colonnes(tableau):
     for morceaux in tableau:
         for rang, c in morceaux.items():
             tailles.setdefault(rang, []).append(len(c))
-    return sum(sum(t) / len(t) >= 15 for t in tailles.values()) >= 2
+    moyennes = [sum(t) / len(t) for t in tailles.values() if len(t) >= LIGNES_COLONNE]
+    # Une colonne de codes : chaque ligne se lit avec son libellé, on ne sépare pas les colonnes.
+    return sum(m >= 15 for m in moyennes) >= 2 and min(moyennes) >= 5
 
 
 def _blancs(c):
@@ -242,8 +244,10 @@ RE_CONDITION = re.compile(r"\b(?:si|s'il|en cas|lorsqu\w*|quand|pour|jusqu\w*|à
 def _fin_inventee(texte, citation, lot, page):
     """Vrai si le changement annonce une suppression que le guide ne montre pas : rien de tel dans le passage cité,
     et des mots qui viennent du texte ajouté, ou aucun mot barré."""
-    if not RE_FIN.search(texte) or RE_REMPLACE.search(texte) or RE_NIE.search(controles.norme(citation)):
+    if not RE_FIN.search(texte) or RE_REMPLACE.search(texte):
         return False
+    if RE_NIE.search(controles.norme(citation)):  # « ne peut pas » ne prouve pas « ne peut plus »
+        return not any("〖" in l for p, l in lot if p == page)
     mots = {m for m in controles.norme(texte).split() if len(m) > 4}
     barres = " ".join(b for p, l in lot if p == page for b in re.findall(r"〖(.*?)〗", l))
     ajoutes = " ".join(b for p, l in lot if p == page for b in re.findall(r"【(.*?)】", l))

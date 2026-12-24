@@ -118,6 +118,7 @@ def test_suppression_inventee_refusee():
     brut = {"changements": [
         {"texte": "Les modalités collective et pluriprofessionnelle ne sont plus renseignées.", "citation": "modalité collective, modalité pluriprofessionnelle"},
         {"texte": "Les étapes de réalisation de l'appareillage ne sont plus renseignées.", "citation": "les étapes de réalisation de l’appareillage"},
+        {"texte": "Les unités de crise ne peuvent pas être ambulatoires.", "citation": "Les unités de crise ne peuvent pas être des unités ambulatoires"},
         {"texte": "Les unités de crise ne peuvent plus être ambulatoires.", "citation": "Les unités de crise ne peuvent pas être des unités ambulatoires"},
         {"texte": "Les actes des RSS de radiothérapie utilisent la nomenclature précédente.", "citation": "dans ces RSS doivent toujours utiliser la nomenclature précédente"}]}
     assert [c["texte"][:20] for c in guides._controler(brut, lot)] == ["Les étapes de réalis", "Les unités de crise "]
