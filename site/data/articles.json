@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T13:16:54+00:00",
+ "maj": "2026-12-24T04:13:39+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -39,29 +39,29 @@
   {
    "lundi": "2026-12-21",
    "synthese": {
-    "titre": "Radiation neuromodulateur et avis HAS pharmacogénétique",
-    "resume": "La semaine est marquée par la radiation du code 3423161 (neuromodulateur des racines sacrées) de la liste des produits pris en charge en sus des prestations d'hospitalisation, suite à l'avis favorable de la CNEDiMTS. Parallèlement, la HAS exprime son soutien à l'inscription de l'acte de séquençage haut débit ciblé pour les traitements de psychiatrie et neurologie, avec des recommandations spécifiques selon les classes médicamenteuses. D'un point de vue financier, la dotation complémentaire qualité urgences 2026 est publiée sur la base des indicateurs 2024-2025, tandis que les montants dus au Service de santé des armées pour août et septembre sont notifiés sans majoration.",
+    "titre": "Radiation du neuromodulateur et ajout des implants cardiaques",
+    "resume": "Par ailleurs, la HAS partage son avis sur l'inscription d'un acte de séquençage haut débit ciblé en pharmacogénétique psychiatrie et neurologie, conditionné à des situations cliniques précises. Enfin, la Dotation complémentaire qualité urgences 2026 est publiée avec ses résultats basés sur les données 2024-2025, tandis qu'une correction mineure touche le guide méthodologique HAD 2027.",
     "points_cles": [
      {
-      "texte": "Radiation du code 3423161 (neuromodulateur des racines sacrées) de la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "texte": "Ajout du code LPP 3145153 correspondant aux implants cardiaques à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
       "textes": [
-       "6ca5bf9986ea0ab5"
+       "2350f071f1c2b58b"
       ]
      },
      {
-      "texte": "La HAS est favorable à l'inscription de l'acte de séquençage haut débit ciblé pour les traitements de psychiatrie et neurologie avec des recommandations différenciées.",
+      "texte": "La HAS est favorable à l'inscription de l'acte de séquençage haut débit ciblé des panels de gènes pour la pharmacogénétique en psychiatrie et neurologie sous conditions cliniques.",
       "textes": [
        "4682ee6a181f70ae"
       ]
      },
      {
-      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences basée sur les indicateurs 2024-2025.",
+      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences (DCQ) avec un montant de 88,507 M€ calculé sur les données 2024-2025.",
       "textes": [
        "c6253dbec49a5257"
       ]
      },
      {
-      "texte": "Mise à jour du guide méthodologique HAD 2027 incluant la correction de deux erreurs typographiques.",
+      "texte": "Mise à jour du guide méthodologique HAD 2027 corrigeant deux erreurs typographiques de la version provisoire.",
       "textes": [
        "addfcda1c9d983a3"
       ]
@@ -70,14 +70,14 @@
     "actions": [
      "Radié le code 3423161 de la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation",
      "Mettre à jour les nomenclatures et logiciels de facturation pour exclure ce code du remboursement en sus des prestations d'hospitalisation",
-     "Vérifier la réception des fonds correspondant aux montants notifiés pour septembre 2026",
-     "Vérifier la réception des montants notifiés pour le mois d'août 2026",
-     "Confronter les relevés d'activité transmis avec les montants versés par la CNMSS"
+     "Mettre à jour le référentiel LPP dans le logiciel de facturation pour inclure le code 3145153",
+     "Paramétrer les logiciels de recueil (RSS) pour permettre la saisie du nouveau produit",
+     "Informer les équipes cliniques et codage que les implants cardiaques sont désormais facturables en sus des prestations d'hospitalisation"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "4194fbe68e78a7fc",
+   "empreinte": "013cff73756cdb43",
    "textes": [
     "2350f071f1c2b58b",
     "c6253dbec49a5257",
@@ -85,7 +85,7 @@
     "addfcda1c9d983a3",
     "4682ee6a181f70ae"
    ],
-   "en_attente": 1
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-14",
@@ -462,10 +462,43 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319105",
    "date": "2026-12-23",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "2350f071f1c2b58b",
    "ajoute_le": "2026-12-23",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Ajout des implants cardiaques à la liste des produits pris en charge en sus des prestations d'hospitalisation",
+    "resume": "Un nouvel arrêté du 21 décembre 2026 ajoute le code LPP 3145153 correspondant aux implants cardiaques à la liste des produits et prestations pris en charge. Cette modification s'applique en sus des prestations d'hospitalisation, conformément au cadre réglementaire existant.",
+    "points_cles": [
+     "Ajout du code LPP 3145153 pour les implants cardiaques",
+     "Modification de l'arrêté du 2 mars 2005"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet arrêté modifie directement la liste des produits facturables, impactant le recueil de données et la facturation des séjours concernés.",
+    "dates": [
+     {
+      "date": "2027-01-05",
+      "objet": "Entrée en vigueur (date calculée d'après la publication)"
+     }
+    ],
+    "actions": [
+     "Mettre à jour le référentiel LPP dans le logiciel de facturation pour inclure le code 3145153",
+     "Paramétrer les logiciels de recueil (RSS) pour permettre la saisie du nouveau produit",
+     "Informer les équipes cliniques et codage que les implants cardiaques sont désormais facturables en sus des prestations d'hospitalisation"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "ATIH",
@@ -1403,27 +1436,31 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Mises à jour des fonctions groupages MCO, HAD et SMR pour l'année 2027",
-    "resume": "L'ATIH met à disposition les liens vers les pages dédiées aux fonctions de groupage pour les secteurs MCO, HAD et SMR correspondant à l'année 2027. Ces documents techniques remplacent ou complètent les guides antérieurs concernant la configuration des outils de recueil.",
+    "titre_court": "Mises à jour des guides techniques pour les fonctions groupages MCO, HAD et SMR 2027",
+    "resume": "L'ATIH met à disposition les liens vers les pages dédiées aux fonctions de groupage pour les secteurs MCO, HAD et SMR correspondant à l'année 2027.",
     "points_cles": [
-     "Disponibilité des guides techniques pour le groupage en 2027",
-     "Couverture des secteurs MCO, HAD et SMR",
-     "Accès aux ressources sur le site atih.sante.fr"
+     "Disponibilité des guides techniques pour les groupages MCO, HAD et SMR 2027",
+     "Accès aux liens directs vers les pages de documentation ATIH",
+     "Mise à jour des outils techniques relatifs au groupage"
     ],
     "champs": [
      "MCO",
      "SMR",
      "HAD"
     ],
-    "theme": "Groupage et logiciels",
+    "theme": "Recueil et transmission",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une information de veille concernant la mise à disposition des outils techniques pour l'année suivante, sans instruction impérative immédiate.",
+    "justification": "Il s'agit d'une information de mise à jour documentaire permettant aux équipes de se référer aux nouvelles règles de groupage pour l'année 2027.",
     "dates": [],
     "actions": [
-     "Accéder aux pages dédiées sur le site ATIH pour consulter les guides groupage 2027",
-     "Vérifier la compatibilité des logiciels de recueil avec les nouvelles spécifications 2027"
+     "Accéder aux liens vers les guides techniques MCO, HAD et SMR 2027 sur le site de l'ATIH"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 2
+    }
    }
   },
   {
@@ -1473,27 +1510,28 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Synthèse activité urgences MCO 2025 : hausse de la gravité et des passages psychiatriques",
-    "resume": "L'ATIH publie la synthèse de l'activité des urgences des établissements MCO pour l'année 2025. Le nombre total de passages augmente de 0,5 % (soit 105 000 unités), mais cette hausse masque une tendance à la gravité accrue des prises en charge. Les passages suivis d'hospitalisation progressent de 3,9 %, tandis que les passages non hospitalisés diminuent de 0,5 %. Une attention particulière est portée aux populations fragiles (âges extrêmes) et à l'augmentation significative des motifs psychiatriques.",
+    "titre_court": "Synthèse ATIH activité urgences MCO 2025 : hausse gravité et psychiatrie",
+    "resume": "La synthèse de l'activité des urgences MCO en 2025 révèle une légère augmentation globale des passages (+0,5 %) masquant une progression significative des prises en charge graves et hospitalières. Les données issues du PMSI et des RPU mettent en évidence une forte hausse des motifs psychiatriques chez les adolescentes et une concentration de l'activité sur les périodes de permanence des soins.",
     "points_cles": [
-     "Hausse limitée du volume global (+0,5 %) mais progression forte des passages graves (+3,9 %)",
-     "Recours aux urgences élevé chez les âges extrêmes et augmentation des passages psychiatriques",
-     "Décalage temporel de l'activité : hausse la nuit/week-end contre baisse en heures ouvrées",
-     "Analyse croisée des données PMSI et RPU pour évaluer la qualité et l'exhaustivité"
+     "Hausse limitée globale (+0,5 %) mais progression marquée des passages graves (CCMU 3-5) et hospitalisés",
+     "Augmentation spécifique des urgences psychiatriques (+7,6 % général, +12 % chez les adolescentes)",
+     "Concentration de l'activité sur la nuit, week-ends et jours fériés",
+     "Recours aux urgences élevé aux âges extrêmes (moins d'un an et 80 ans ou plus)"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Analyses et positions",
     "importance": "moyenne",
-    "justification": "Ce document fournit une analyse statistique de l'activité qui est importante à connaître pour le suivi des indicateurs, sans modifier directement les règles de codage ou de facturation.",
+    "justification": "Ce document fournit des indicateurs de tendance et des analyses démographiques utiles pour la gestion stratégique du DIM, sans modifier les règles de codage ni de facturation immédiates.",
     "dates": [],
-    "actions": [
-     "Intégrer les données de gravité (CCMU) dans le suivi des indicateurs d'activité",
-     "Surveiller spécifiquement l'évolution des passages psychiatriques et des adolescents",
-     "Ajuster les plans de permanence pour anticiper la hausse nocturne et week-end"
-    ],
-    "modele": "qwen3.5:9b"
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 7,
+     "retirees": 0
+    }
    }
   },
   {
@@ -1509,20 +1547,18 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout des implants mammaires à la liste des produits pris en charge en sus",
-    "resume": "Un nouvel arrêté du 15 décembre 2026 modifie la liste des produits et prestations remboursables en sus de l'hospitalisation. Il intègre spécifiquement les implants mammaires au code LPP 3139879 dans le cadre de l'article L. 165-1 du code de la sécurité sociale. Cette modification entre en vigueur treize jours après la publication au Journal officiel.",
+    "titre_court": "Ajout des implants mammaires à la liste des produits pris en charge en sus des prestations d'hospitalisation",
+    "resume": "Un arrêté du 15 décembre 2026 ajoute le code LPP 3139879 correspondant aux implants mammaires à l'annexe de l'arrêté du 2 mars 2005. Cette modification intègre ces produits dans la liste des prestations remboursables en sus des prestations d'hospitalisation.",
     "points_cles": [
      "Ajout du code LPP 3139879 pour les implants mammaires",
-     "Intégration dans la liste des produits pris en charge en sus de l'hospitalisation",
-     "Application de l'article L. 165-1 du code de la sécurité sociale",
-     "Entrée en vigueur au treizième jour suivant la publication"
+     "Intégration dans la liste des produits pris en charge en sus de l'hospitalisation"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce changement impacte directement le remboursement des actes de chirurgie mammaire et les recettes associées.",
+    "justification": "Cet arrêté modifie directement la liste des produits facturables en sus de l'hospitalisation, impactant le recouvrement.",
     "dates": [
      {
       "date": "2026-12-30",
@@ -1531,9 +1567,14 @@
     ],
     "actions": [
      "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3139879",
-     "Informer les équipes chirurgicales et codage des nouvelles prestations remboursables en sus"
+     "Informer les équipes de codage et de facturation de l'ajout des implants mammaires dans la liste des produits pris en charge"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 2
+    }
    }
   },
   {
@@ -1550,9 +1591,9 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Guide méthodologique HAD 2027 : mise à disposition du fichier GHPC",
-    "resume": "Guide méthodologique HAD 2027 : Fichier GHPC. Ce document inclut désormais le fichier de la classification GHPC au format Excel, destiné à accompagner les établissements dans leur travail de codage.",
+    "resume": "Guide méthodologique HAD 2027 : Fichier GHPC. Ce document complète la version provisoire déjà publiée et inclut le fichier Excel correspondant.",
     "points_cles": [
-     "Mise à disposition d'un fichier Excel pour la classification GHPC",
+     "Mise à disposition du fichier Excel de la classification GHPC",
      "Complément à la version provisoire du guide méthodologique HAD 2027"
     ],
     "champs": [
@@ -1560,12 +1601,15 @@
     ],
     "theme": "Codage et nomenclatures",
     "importance": "moyenne",
-    "justification": "Ce document fournit un outil d'aide au codage mais ne modifie pas les règles de facturation ou les seuils de contrôle.",
+    "justification": "Il s'agit d'une information de mise à disposition de documents de référence pour le codage en HAD.",
     "dates": [],
-    "actions": [
-     "Télécharger le fichier GHPC au format Excel pour consultation ou utilisation dans les logiciels de codage"
-    ],
-    "modele": "qwen3.5:9b"
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 5,
+     "retirees": 1
+    }
    }
   },
   {
@@ -1584,13 +1628,12 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Mise en ligne des regroupements GHM pour 2027 liés aux réformes CMD06K",
-    "resume": "Des modifications ont été apportées aux données de 2027 concernant le regroupement des racines GHM. Ces changements s'inscrivent dans le cadre de la refonte de la nomenclature CMD06K ainsi que des réformes spécifiques en radiothérapie et dialyse.",
+    "titre_court": "",
+    "resume": "Des modifications ont été apportées aux données de 2027 pour le regroupement des racines GHM. Ces changements sont liés à la refonte de la nomenclature CMD06K ainsi qu'aux réformes spécifiques concernant la radiothérapie et la dialyse.",
     "points_cles": [
-     "Mise en ligne effective le 17/12/2026",
-     "Modifications liées au regroupement des racines GHM pour 2027",
-     "Impact de la refonte de la CMD06K",
-     "Intégration des réformes radiothérapie et dialyse"
+     "Modifications du regroupement GHM pour l'année 2027",
+     "Lien avec la refonte de la CMD06K",
+     "Intégration des réformes de radiothérapie et de dialyse"
     ],
     "champs": [
      "MCO",
@@ -1598,14 +1641,15 @@
     ],
     "theme": "Codage et nomenclatures",
     "importance": "forte",
-    "justification": "Ces modifications concernent directement la structure des données de codage (CMD06K) pour l'année suivante, impactant le groupage.",
+    "justification": "Ces modifications impactent directement le codage des séjours pour les années futures.",
     "dates": [],
-    "actions": [
-     "Intégrer les nouvelles règles de regroupement des racines dans les logiciels de codage",
-     "Mettre à jour les référentiels locaux pour la CMD06K et les spécialités concernées (radiothérapie, dialyse)",
-     "Former les équipes de codage aux modifications liées aux réformes 2027"
-    ],
-    "modele": "qwen3.5:9b"
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 3
+    }
    }
   },
   {
@@ -1622,32 +1666,32 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Radiation de codes LPP pour implants cardiaques et orthopédiques",
-    "resume": "Un arrêté du 14 décembre 2026 modifie la liste des produits pris en charge en sus de l'hospitalisation. Il procède à la radiation de plusieurs codes LPP concernant des valves cardiaques, ligaments articulaires artificiels et implants ORL. Cette mesure s'applique aux séjours où le coût du produit est désormais couvert par les forfaits d'hospitalisation.",
+    "titre_court": "",
+    "resume": "L'arrêté du 14 décembre 2026 modifie la liste des produits pris en charge en sus des forfaits d'hospitalisation.",
     "points_cles": [
-     "Radiation de codes LPP relatifs à des ligaments articulaires artificiels",
-     "Radiation de codes LPP relatifs à des implants ORL (trachée, phonatoire)",
-     "Radiation de codes LPP relatifs à des endoprothèses veineuses auto-expansibles"
+     "Radiation de codes LPP pour valves cardiaques (Vascutek, Abbott, Medtronic, etc.)",
+     "Radiation de codes LPP pour ligaments articulaires artificiels du rachis et du genou",
+     "Radiation de codes LPP pour endoprothèses veineuses auto-expansibles"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ces radiations impactent directement la facturation des séjours hospitaliers en retirant les produits du régime de prise en charge supplémentaire.",
+    "justification": "La radiation impacte directement la facturation des séjours concernés, car ces produits ne seront plus facturés en sus du forfait mais intégrés à celui-ci.",
     "dates": [
      {
       "date": "2027-01-01",
       "objet": "Entrée en vigueur de l'arrêté et application des radiations"
      }
     ],
-    "actions": [
-     "Mettre à jour les nomenclatures internes (LPP) pour supprimer les codes radiés",
-     "Ajuster les règles de facturation pour ne plus solliciter la prise en charge supplémentaire sur ces produits",
-     "Vérifier l'absence de ces références dans les bases de données des logiciels de codage et de recueil",
-     "Informer les services de chirurgie cardiaque, orthopédie et ORL de l'évolution du financement de leurs implants"
-    ],
-    "modele": "qwen3.5:9b"
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 7
+    }
    }
   },
   {
@@ -1666,11 +1710,10 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Mises à jour des fonctions groupages MCO, HAD et SMR pour l'année 2026",
-    "resume": "L'ATIH publie les liens d'accès aux guides de documentation relatifs aux nouvelles fonctions de groupage pour les secteurs MCO, HAD et SMR. Ces documents techniques sont disponibles à partir du 15 décembre 2026.",
+    "resume": "L'ATIH met à disposition les liens vers les guides techniques relatifs aux fonctions de groupage pour les secteurs MCO, HAD et SMR correspondant au cycle 2026.",
     "points_cles": [
-     "Publication des guides de fonctions groupages pour 2026",
-     "Couverture des secteurs MCO, HAD et SMR",
-     "Accès direct aux notices techniques sur le site de l'ATIH"
+     "Publication des guides techniques pour le groupage MCO, HAD et SMR en 2026",
+     "Accès aux documentation sur les évolutions des fonctions de groupage"
     ],
     "champs": [
      "MCO",
@@ -1679,14 +1722,17 @@
     ],
     "theme": "Groupage et logiciels",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une mise à jour technique des outils de recueil sans impact immédiat sur la facturation ou le codage des dossiers en cours.",
+    "justification": "Il s'agit d'une information de mise à jour technique concernant les outils de recueil sans échéance contraignante immédiate ni changement de règles de facturation.",
     "dates": [],
     "actions": [
-     "Accéder aux pages dédiées pour consulter le guide Groupage MCO 2026",
-     "Télécharger ou lire le guide Groupage SMR 2026",
-     "Consulter la documentation relative au Groupage HAD 2026"
+     "Accéder aux guides techniques via les liens ATIH pour le groupage MCO, HAD et SMR 2026"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 3
+    }
    }
   },
   {
@@ -1705,13 +1751,12 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Enquête ATIH achat consommation médicaments 2026 déclaration février mars",
-    "resume": "Le Ministère lance l'enquête annuelle sur les achats et consommations de médicaments en établissements de santé pour l'année 2026. Les structures doivent transmettre les quantités (achetées, délivrées, rétrocédées) et les prix d'achat via la plateforme ATIH dédiée. Cette collecte alimente les tableaux de bord régionaux et nationaux pour piloter les politiques publiques et le financement.",
+    "titre_court": "Enquête ATIH achat consommation médicaments 2026 : calendrier et données à recueillir",
+    "resume": "Note d’information n° DGS/PP2/2026/179 du 11 décembre 2026 relative à l’enquête achat et consommation des médicaments à l’hôpital menée par l’Agence technique de l’information sur l’hospitalisation (ATIH). Cette collecte rétrospective concerne les achats, délivrances et rétrocessions de l'année 2026, avec une transmission prévue entre le 1er février et le 31 mars 2027. Les données recueillies serviront au pilotage des politiques publiques, notamment pour le suivi des génériques/biosimilaires et la construction des listes spécifiques HAD et SMR.",
     "points_cles": [
-     "Enquête annuelle rétrospective sur les achats et consommations de médicaments 2026",
-     "Transmission obligatoire des quantités en UCD et des prix d'achat via la plateforme ATIH",
-     "Calendrier de recueil prévu du 1er février au 31 mars 2027",
-     "Les données servent à piloter les politiques publiques et construire les listes spécifiques HAD/SMR"
+     "Enquête annuelle rétrospective sur les achats et consommations de médicaments (année 2026)",
+     "Données à collecter : quantités en UCD, prix d'achat unitaires TTC, codes FINESS et UCD",
+     "Exploitation des données pour le pilotage des politiques publiques et les listes HAD/SMR"
     ],
     "champs": [
      "MCO",
@@ -1721,20 +1766,25 @@
     ],
     "theme": "Recueil et transmission",
     "importance": "forte",
-    "justification": "La participation est essentielle pour la représentativité des données, le financement et la construction des listes spécifiques (HAD/SMR).",
+    "justification": "La participation est essentielle pour la représentativité des données nationales, le financement et l'orientation des politiques publiques de médicaments.",
     "dates": [
      {
       "date": "2027-03-31",
-      "objet": "Fin du calendrier de recueil des données"
+      "objet": "Fin du calendrier prévisionnel de recueil des données"
      }
     ],
     "actions": [
-     "Recueillir les quantités achetées, délivrées et rétrocédées ainsi que les prix d'achat pour chaque spécialité pharmaceutique",
+     "Recueillir pour chaque spécialité pharmaceutique les quantités achetées, délivrées et rétrocédées en nombre entier d'UCD",
+     "Collecter le prix moyen pondéré d'achat unitaire TTC et le dernier prix d'achat unitaire TTC",
      "Transmettre les données sur la plateforme ATIH dédiée entre le 1er février et le 31 mars 2027",
-     "Vérifier l'exhaustivité des informations (FINESS, code UCD) avant envoi",
-     "Diffuser cette note auprès de l'ensemble des établissements de santé"
+     "Assurer la diffusion de cette note auprès des établissements de santé via les ARS"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 2
+    }
    }
   },
   {
@@ -1750,31 +1800,80 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Version provisoire du Guide Méthodologique Psychiatrie 2027 publiée",
-    "resume": "L'ATIH a mis en ligne le 15 décembre 2026 la version provisoire du Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie. Ce document définit les règles applicables au 1er janvier 2027 pour la production des données en psychiatrie. Les modifications par rapport à l'édition 2026 sont signalées par un surlignage jaune dans le texte.",
+    "titre_court": "Guide Méthodologique Psychiatrie 2027 : version provisoire et changements majeurs",
+    "resume": "Le Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie pour 2027 est publié en version provisoire le 15 décembre 2026. Il définit les nouvelles règles de codage, notamment la réévaluation annuelle du diagnostic principal et l'exclusion des unités gérontopsychiatriques ou d'accueil de la prise en charge ambulatoire. Des modifications importantes concernent également les fichiers de transmission (passage de VID-HOSP à VID-IPP pour certains établissements) et la nomenclature des professions éligibles.",
     "points_cles": [
-     "Publication de la version provisoire du guide",
-     "Champ d'application : secteur psychiatrique",
-     "Date d'entrée en vigueur prévue au 1er janvier 2027",
-     "Mise en évidence des modifications par rapport à 2026"
+     "Réévaluation annuelle impérative du diagnostic principal en ambulatoire",
+     "Exclusion des unités de gérontopsychiatrie, grands adolescents et centres d'accueil de l'activité ambulatoire",
+     "Changement de fichier de transmission : passage de VID-HOSP à VID-IPP pour les anciens ex-OQN",
+     "Élargissement du code M aux dentistes et sage-femmes, et du code S aux pairs aidants et sophrologues",
+     "Inclusion des établissements pénitentiaires dans le recueil de l'acte"
     ],
     "champs": [
      "Psychiatrie"
     ],
     "theme": "Recueil et transmission",
-    "importance": "moyenne",
-    "justification": "Il s'agit d'une information de veille nécessaire pour anticiper les changements méthodologiques avant l'année suivante.",
-    "dates": [
-     {
-      "date": "2027-01-01",
-      "objet": "Date d'application des règles de recueil définies dans le guide"
-     }
-    ],
+    "importance": "forte",
+    "justification": "Ce document modifie les règles de codage, la nomenclature des professions et les fichiers de transmission, impactant directement le recueil et la facturation.",
+    "dates": [],
     "actions": [
-     "Prendre connaissance de la version provisoire du guide pour identifier les évolutions par rapport à 2026",
-     "Vérifier l'impact des modifications sur les processus actuels de production en psychiatrie"
+     "Réévaluer annuellement le diagnostic principal pour tous les patients en ambulatoire",
+     "Vérifier la classification des unités (exclure gérontopsychiatrie, grands adolescents, etc. de l'ambulatoire)",
+     "Adapter les fichiers de transmission : remplacer VID-HOSP par VID-IPP pour les anciens ex-OQN",
+     "Mettre à jour les listes de professions éligibles dans le logiciel de recueil (ajout dentistes, pairs aidants, etc.)"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 14,
+     "retirees": 1
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_m%C3%A9thodologique_PSY_Provisoire_v2027.pdf",
+    "pages": 88,
+    "points": [
+     {
+      "texte": "Le diagnostic principal en ambulatoire doit impérativement être réévalué annuellement, quel que soit le type d'établissement.",
+      "page": 28
+     },
+     {
+      "texte": "Les unités de gérontopsychiatrie, grands adolescents, centres d'accueil et crise ne peuvent plus être des unités de prise en charge ambulatoires.",
+      "page": 29
+     },
+     {
+      "texte": "Les établissements anciennement financés par l'objectif quantifié national (ex-OQN) ne produisent plus de fichier VID-HOSP pour leur activité ambulatoire et doivent produire un fichier VID-IPP à la place.",
+      "page": 46
+     },
+     {
+      "texte": "Les établissements anciennement financés par l'objectif quantifié national (ex-OQN) ne produisent plus de fichier VID-HOSP pour leur activité ambulatoire et doivent produire un fichier VID-IPP.",
+      "page": 46
+     },
+     {
+      "texte": "Le nombre de formes d'activités éligibles passe de trois à quatre.",
+      "page": 77
+     },
+     {
+      "texte": "Les réunions cliniques incluent désormais la définition du projet de vie, la fixation d'échéances et d'objectifs intermédiaires, ainsi que la synthèse des évaluations.",
+      "page": 81
+     },
+     {
+      "texte": "Les établissements pénitentiaires visés aux articles L. 162-22 a, b et c du code de la sécurité sociale sont concernés par le recueil de cet acte.",
+      "page": 82
+     },
+     {
+      "texte": "Le code M inclut désormais les professions de médecin, sage-femme et chirurgien-dentistes selon le Code de la santé publique.",
+      "page": 84
+     },
+     {
+      "texte": "Le code S inclut désormais les aides-soignants, socio-esthéticiens, pairs aidants, médiateurs de santé, sophrologues, animateurs et musicothérapeutes.",
+      "page": 85
+     },
+     {
+      "texte": "Le personnel administratif est exclu du recueil car il ne réalise pas de soins.",
+      "page": 85
+     }
+    ]
    }
   },
   {
@@ -1792,12 +1891,12 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Mises à jour des outils techniques pour le Programme de Groupage 2026",
-    "resume": "L'ATIH met à disposition les liens vers les guides et documentations relatifs aux versions 2026 des Programmes de Groupage (PdG) pour les secteurs MCO, HAD et SMR. Ces ressources techniques concernent la mise à jour des logiciels utilisés pour le recueil des données d'activité.",
+    "titre_court": "Mises à jour des outils techniques Programme de Groupage MCO HAD SMR 2026",
+    "resume": "Programme de Groupage MCO,HAD,SMR 2026. Ces ressources techniques permettent d'accéder aux spécifications des logiciels dédiés au groupage pour chaque secteur d'activité.",
     "points_cles": [
-     "Publication des documents techniques pour le PdG MCO 2026",
-     "Publication des documents techniques pour le PdG HAD 2026",
-     "Publication des documents techniques pour le PdG SMR 2026"
+     "Publication des guides techniques PdG MCO, HAD et SMR pour 2026",
+     "Accès aux documentation sur les outils de groupage par secteur",
+     "Liens directs vers les pages officielles de l'ATIH"
     ],
     "champs": [
      "MCO",
@@ -1806,13 +1905,17 @@
     ],
     "theme": "Groupage et logiciels",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une information de mise à jour technique permettant aux équipes de se procurer les guides nécessaires pour la configuration des outils.",
+    "justification": "Il s'agit d'une information technique concernant la disponibilité des outils pour l'année suivante, sans contrainte immédiate de mise en conformité.",
     "dates": [],
     "actions": [
-     "Accéder aux pages dédiées sur le site de l'ATIH pour télécharger les guides MCO, HAD et SMR 2026",
-     "Vérifier la compatibilité des logiciels actuels avec les spécifications du PdG 2026"
+     "Vérifier la compatibilité des logiciels actuels avec les spécifications 2026"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 2
+    }
    }
   },
   {
@@ -1832,12 +1935,12 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Publication des guides méthodologiques et nomenclatures pour la campagne PMSI 2027",
-    "resume": "Dans le cadre de la campagne PMSI 2027, l'ATIH a mis en ligne plusieurs documents officiels incluant les guides méthodologiques pour les secteurs MCO, HAD, SMR et Psychiatrie. Les nomenclatures CIM-10 FR à usage PMSI, la CCAM descriptive CSAR ainsi que le guide de codage sont également disponibles. Des documents spécifiques couvrent les thématiques des réformes 2027, de la radiothérapie et de la dialyse.",
+    "resume": "Dans le cadre de la campagne PMSI 2027, l'ATIH a mis en ligne plusieurs documents officiels incluant les guides méthodologiques pour les secteurs MCO, HAD, SMR et Psychiatrie. Les nomenclatures CIM-10 FR à usage PMSI, la CCAM descriptive CSAR ainsi que le guide de codage sont également disponibles. Des documents spécifiques couvrent les réformes 2027 concernant la radiothérapie et la dialyse.",
     "points_cles": [
-     "Mise en ligne des guides méthodologiques pour MCO, HAD, SMR et Psychiatrie",
+     "Publication des guides méthodologiques pour MCO, HAD, SMR et Psychiatrie",
      "Disponibilité des nomenclatures CIM-10 FR et CCAM descriptive CSAR",
-     "Publication du guide de codage et documentation sur les réformes 2027",
-     "Couverture des thématiques radiothérapie et dialyse"
+     "Documents dédiés aux réformes 2027 (radiothérapie, dialyse)",
+     "Les manuels de groupage seront publiés ultérieurement"
     ],
     "champs": [
      "MCO",
@@ -1847,15 +1950,19 @@
     ],
     "theme": "Recueil et transmission",
     "importance": "moyenne",
-    "justification": "Ces documents constituent la base de référence pour le recueil des données mais ne comportent pas d'échéance immédiate ou de rejet automatique.",
+    "justification": "Ces documents constituent la base normative pour le recueil des données mais ne comportent pas d'échéance immédiate de rejet ou de changement tarifaire.",
     "dates": [],
     "actions": [
-     "Télécharger les guides méthodologiques MCO, HAD, SMR et PSY pour la campagne 2027",
-     "Accéder aux nomenclatures CIM-10 FR et CCAM descriptive CSAR en format texte",
-     "Prendre connaissance de la documentation relative aux réformes 2027, radiothérapie et dialyse",
-     "Attendre la publication prochaine des manuels de groupage"
+     "Télécharger les guides méthodologiques par secteur d'activité",
+     "Consulter les nomenclatures CIM-10 FR et CCAM descriptive CSAR",
+     "Prendre connaissance des documents sur la radiothérapie et la dialyse"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 0
+    }
    }
   },
   {
@@ -1939,19 +2046,19 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Réformes du financement dialyse et radiothérapie entrant en vigueur en 2027",
-    "resume": "L'ATIH publie une documentation centralisée pour accompagner la mise en œuvre des réformes de financement de la dialyse et de la radiothérapie. Ces nouvelles règles entrent en vigueur au 1er janvier 2027. Un guide méthodologique MCO version provisoire est également disponible.",
+    "titre_court": "Réformes du financement dialyse et radiothérapie 2027",
+    "resume": "L'ATIH publie une documentation centralisée pour accompagner la mise en œuvre des réformes de financement de la dialyse et de la radiothérapie. Ces nouvelles règles entrent en vigueur au 1er janvier 2027. Le guide méthodologique MCO 2027 (version provisoire) est également disponible.",
     "points_cles": [
      "Entrée en vigueur des réformes le 1er janvier 2027",
-     "Documentation dédiée pour les établissements et éditeurs",
-     "Guide méthodologique MCO 2027 mis à disposition"
+     "Documentation dédiée pour la dialyse et la radiothérapie",
+     "Publication du guide méthodologique MCO 2027"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ces réformes impactent directement le modèle économique des établissements via de nouveaux modes de financement.",
+    "justification": "Ces réformes impactent directement les modalités de financement de deux secteurs d'activité majeurs.",
     "dates": [
      {
       "date": "2027-01-01",
@@ -1959,11 +2066,15 @@
      }
     ],
     "actions": [
-     "Accéder aux pages centralisées de documentation sur les réformes dialyse et radiothérapie",
-     "Télécharger le guide méthodologique MCO 2027 version provisoire",
-     "Suivre les mises à jour des documents d'intérêt sur la plateforme ATIH"
+     "Accéder aux pages centralisant la documentation sur les réformes dialyse et radiothérapie",
+     "Télécharger le guide méthodologique MCO 2027 (version provisoire)"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 0
+    }
    }
   },
   {
@@ -1977,20 +2088,25 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Convention de coopération 2027 entre la HAS et l'Atih approuvée",
-    "resume": "Le collège de la Haute Autorité de santé a validé le projet de convention de coopération pour l'année 2027 entre la HAS et l'Agence technique de l'information sur l'hospitalisation. Cette décision, prise lors de la séance du 10 décembre 2026, autorise la signature du document par le directeur général de la HAS.",
+    "titre_court": "Avis favorable à la convention HAS-ATIH pour 2027",
+    "resume": "Le collège de la Haute Autorité de santé a délibéré le 10 décembre 2026 et rendu un avis favorable à la signature du projet de convention de coopération entre la HAS et l'Agence technique de l'information sur l'hospitalisation pour l'année 2027.",
     "points_cles": [
-     "Validation du projet de convention pour 2027",
-     "Partenariat entre la HAS et l'Atih",
-     "Décision publiée au Bulletin officiel"
+     "Avis favorable à la signature de la convention",
+     "Partenariat HAS-ATIH pour l'année 2027",
+     "Décision prise par le collège de la HAS"
     ],
     "champs": [],
     "theme": "Autre",
     "importance": "faible",
-    "justification": "Il s'agit d'une information institutionnelle concernant le cadre de coopération sans impact direct immédiat sur les processus opérationnels du DIM (codage, facturation ou recueil).",
+    "justification": "Il s'agit d'une information générale sur un partenariat administratif sans impact direct immédiat sur les règles de codage, de facturation ou de recueil.",
     "dates": [],
     "actions": [],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 6,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2042,31 +2158,72 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Guide méthodologique HAD 2027 : Version Provisoire disponible",
-    "resume": "L'ATIH a mis en ligne le 10 décembre 2026 la version provisoire du Guide méthodologique pour la production des recueils d'information standardisés de l'hospitalisation à domicile. Ce document, annexe de l'arrêté du 23 décembre 2016 modifié, s'applique aux établissements publics ou privés dès le 1er janvier 2027. Les modifications par rapport à la version 2026 sont signalées par un surlignage jaune.",
+    "titre_court": "Guide méthodologique HAD 2027 : nouvelles règles de surveillance et de prise en charge",
+    "resume": "L'ATIH publie la version provisoire du Guide méthodologique pour les recueils d'information standardisés de l'hospitalisation à domicile applicable au 1er janvier 2027. Ce document annexe l'arrêté du 23 décembre 2016 et introduit des modifications significatives concernant la surveillance médicale protocolisée des associations avec le MP 25 ainsi que les objectifs de la prise en charge thérapeutique. Les changements portent sur l'impossibilité de réaliser une partie de cette surveillance à distance, son adaptation à la pathologie définie par le projet psychologique ou social, et sa destination vers un médecin recevant les paramètres cliniques ou biologiques.",
     "points_cles": [
-     "Publication de la version provisoire du Guide méthodologique HAD 2027",
-     "Entrée en vigueur prévue au 1er janvier 2027",
-     "Document annexe de l'arrêté du 23 décembre 2016 modifié",
-     "Mise en évidence des modifications par rapport à la version 2026"
+     "La surveillance médicale protocolisée de l'association MP 25 ne peut plus être partiellement réalisée à distance",
+     "Cette surveillance doit être adaptée à la pathologie définie par le projet psychologique et/ou social",
+     "Le suivi des situations à risque de détérioration clinique devient applicable",
+     "La prise en charge thérapeutique vise à éviter ou raccourcir une hospitalisation avec hébergement"
     ],
     "champs": [
      "HAD"
     ],
     "theme": "Recueil et transmission",
-    "importance": "moyenne",
-    "justification": "Il s'agit d'une information de veille nécessaire pour anticiper les changements méthodologiques avant l'année suivante.",
+    "importance": "forte",
+    "justification": "Ce texte modifie les règles de production des données (surveillance, objectifs thérapeutiques) dont le respect est conditionnel pour la validité du recueil.",
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Date d'application du guide méthodologique"
+      "objet": "Entrée en vigueur des nouvelles règles de surveillance et de suivi des situations à risque"
      }
     ],
     "actions": [
-     "Prendre connaissance de la version provisoire du Guide méthodologique HAD 2027",
-     "Vérifier les modifications par rapport à la version 2026 signalées par le surlignage jaune"
+     "Adapter les protocoles de surveillance médicale pour les associations MP 25 afin qu'ils ne soient plus partiellement réalisés à distance",
+     "Veiller à ce que la surveillance soit destinée à un médecin recevant les paramètres cliniques et/ou biologiques",
+     "S'assurer que la prise en charge thérapeutique est organisée en coopération avec les acteurs du parcours pour éviter une hospitalisation avec hébergement",
+     "Mettre en place le suivi des situations à risque de détérioration clinique"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 14,
+     "retirees": 1
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_HAD_2027_provisoire_V2.pdf",
+    "pages": 151,
+    "points": [
+     {
+      "texte": "La surveillance médicale protocolisée de l'association avec le MP 25 ne peut plus être réalisée en partie à distance dans un contexte spécifique.",
+      "page": 127
+     },
+     {
+      "texte": "La surveillance médicale protocolisée de l'association avec le MP 25 doit être adaptée à la pathologie définie par le projet psychologique et/ou sociale.",
+      "page": 127
+     },
+     {
+      "texte": "La surveillance médicale protocolisée de l'association avec le MP 25 doit être destinée à un médecin qui reçoit les paramètres cliniques et/ou biologiques.",
+      "page": 127
+     },
+     {
+      "texte": "La prise en charge thérapeutique (mise en œuvre ou adaptation de traitements avec évaluation de l'efficacité et de la tolérance) s'organise en coopération avec les autres acteurs du parcours, hospitalier ou de ville.",
+      "page": 127
+     },
+     {
+      "texte": "La prise en charge thérapeutique a pour objectif d'éviter ou de raccourcir une hospitalisation avec hébergement afin d'éviter une décompensation et de stabiliser le patient.",
+      "page": 127
+     },
+     {
+      "texte": "La prise en charge thérapeutique nécessite un encadrement HAD à la suite de la demande du médecin de ville ou hospitalier afin d'éviter une hospitalisation avec hébergement.",
+      "page": 127
+     },
+     {
+      "texte": "Le suivi des situations à risque de détérioration clinique est applicable à partir du 1er janvier 2027.",
+      "page": 137
+     }
+    ]
    }
   },
   {
@@ -2082,31 +2239,201 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Version provisoire du Guide méthodologique MCO 2027 applicable au 1er janvier",
-    "resume": "L'ATIH a publié le 10 décembre 2026 la version provisoire du Guide méthodologique pour l'année 2027. Ce document, annexe de l'arrêté du 23 décembre 2016, régit la production des informations relatives à l'activité médicale et sa facturation en médecine, chirurgie, obstétrique et odontologie. Les modifications par rapport à la version 2026 sont signalées par un surlignage jaune.",
+    "titre_court": "Guide méthodologique MCO 2027 : nouvelles règles de codage et de recueil",
+    "resume": "Le guide provisoire publié le 10 décembre 2026 définit les modalités de production des informations pour l'activité médicale applicable au 1er janvier 2027. Il introduit des changements majeurs concernant la gestion des séquences de dialyse, des épisodes de soins de radiothérapie et la facturation des séances sans admission administrative. Des codes spécifiques (Z51.02, Z49.3) et une nouvelle nomenclature d'actes sont imposés pour ces activités.",
     "points_cles": [
-     "Publication de la version provisoire du Guide méthodologique MCO 2027",
-     "Champ d'application : activité médicale, chirurgie, obstétrique et odontologie",
-     "Date d'entrée en vigueur prévue : 1er janvier 2027",
-     "Indication des modifications par rapport à la version 2026 via un surlignage jaune"
+     "Production systématique de RUM pour chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sans admission administrative",
+     "Passage au codage par séquence ou épisode de soins pour la dialyse chronique et la radiothérapie à partir du 1er janvier 2027",
+     "Remplacement des codes précédents par le code Z51.02 pour le diagnostic principal des épisodes de soins de radiothérapie",
+     "Nouvelle nomenclature d'actes applicable aux traitements de radiothérapie démarrant en 2027",
+     "Gestion spécifique des transitions entre unités médicales et des situations de transition ou de repli en dialyse"
     ],
     "champs": [
      "MCO"
     ],
-    "theme": "Recueil et transmission",
-    "importance": "moyenne",
-    "justification": "Il s'agit d'une information de veille nécessaire pour anticiper les changements méthodologiques avant l'année suivante.",
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Ce texte modifie les règles fondamentales de codage, de définition des RUM et de facturation pour plusieurs activités majeures (dialyse, radiothérapie), impactant directement la valorisation financière.",
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Date d'application du Guide méthodologique 2027"
+      "objet": "Entrée en vigueur des nouvelles règles de codage et de recueil pour les activités médicales"
      }
     ],
     "actions": [
-     "Prendre connaissance de la version provisoire du Guide méthodologique MCO 2027",
-     "Identifier les modifications par rapport à la version 2026 grâce au surlignage jaune"
+     "Mettre à jour les logiciels de recueil pour gérer la production de RUM sans admission administrative et les nouveaux codes Z51.02, Z49.3",
+     "Paramétrer le recueil des dates de début et de fin effectifs pour les actes de dialyse chronique hors péritonéale",
+     "Former les équipes aux nouvelles règles de codage des épisodes de soins de radiothérapie et à l'utilisation des codes ZZMP827 et ZZLP025",
+     "Vérifier la configuration des unités médicales pour assurer le respect des modalités autorisées (centre adulte/enfant, autodialyse, etc.)"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 14,
+     "retirees": 0
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20m%C3%A9thodologique%20MCO%202027%20VersionProvisoire.pdf",
+    "pages": 173,
+    "points": [
+     {
+      "texte": "Les séances de chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sanguines produisent un RUM même sans admission administrative.",
+      "page": 14
+     },
+     {
+      "texte": "Les séquences de dialyse et épisodes de soins produisent un ou plusieurs RUM même sans admission administrative.",
+      "page": 14
+     },
+     {
+      "texte": "Le nombre de séances doit être renseigné uniquement si le motif d'admission est une séance et non une séquence ou un épisode de soins.",
+      "page": 26
+     },
+     {
+      "texte": "Pour les actes de dialyse, la date de début de l'acte est systématiquement à recueillir.",
+      "page": 29
+     },
+     {
+      "texte": "La variable 'Traitement radiosensibilisant concomitant' s'applique aux épisodes de soins de radiothérapie (DP = Z51.02).",
+      "page": 32
+     },
+     {
+      "texte": "La variable 'Radiothérapie adaptative' précise si le traitement utilise un nouveau contourage en dehors de la préparation, avec des modalités 'online' ou 'offline'.",
+      "page": 33
+     },
+     {
+      "texte": "Pour les établissements relevant de l'échelle tarifaire privée, la règle sur le cumul des forfaits D et consultation externe ne s'applique pas ; il faut se référer à une circulaire spécifique.",
+      "page": 52
+     },
+     {
+      "texte": "Le code Z51.02 remplace les codes précédents pour coder le diagnostic principal des épisodes de soins de radiothérapie à partir du 1er janvier 2027.",
+      "page": 107
+     },
+     {
+      "texte": "Le code Z51.01 reste utilisé pour les résumés standardisés de radiothérapie réalisés en hospitalisation pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
+      "page": 107
+     },
+     {
+      "texte": "Le code Z51.00 est utilisé pour les résumés standardisés de préparation à la radiothérapie pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
+      "page": 107
+     },
+     {
+      "texte": "Le code Z92.3 n'est justifié en DA pour les séjours et épisodes de soins de radiothérapie que si des critères spécifiques d'irradiation antérieure ou cumulée sont remplis.",
+      "page": 110
+     },
+     {
+      "texte": "Depuis le 1er janvier 2027, les activités d'épuration extrarénale et de radiothérapie sont recueillies à la séquence ou à l'épisode de soins, et non plus à la séance.",
+      "page": 150
+     },
+     {
+      "texte": "Pour un RSS de dialyse chronique, les dates définissent une séquence hebdomadaire plutôt qu'une période continue de présence. L'appartenance d'un acte à une semaine est déterminée par sa date de fin.",
+      "page": 158
+     },
+     {
+      "texte": "Un changement d'unité médicale au cours d'une semaine de dialyse entraîne la production d'un nouveau RUM, même si les deux unités correspondent à la même modalité autorisée de dialyse.",
+      "page": 158
+     },
+     {
+      "texte": "Les mouvements entre unités médicales d'un établissement sont codés comme des mutations (avec codes de provenance et destination) pour attester de la continuité, même si les périodes des RUM successifs ne sont pas contiguës.",
+      "page": 158
+     },
+     {
+      "texte": "La date de début du RSS et du premier RUM peut être située dans la semaine précédente si un acte commence le dernier jour d'une semaine et se termine le premier jour de la suivante.",
+      "page": 158
+     },
+     {
+      "texte": "Un même RUM peut comporter plusieurs actes de dialyse. Les unités médicales doivent porter une autorisation correspondant à la modalité de traitement (centre adulte/enfant, unité médicalisée, autodialyse, domicile, péritonéale).",
+      "page": 158
+     },
+     {
+      "texte": "Pour un patient donné, un RSS de dialyse est constitué pour chaque semaine calendaire et pour chaque établissement dans lequel la prise en charge est réalisée.",
+      "page": 158
+     },
+     {
+      "texte": "Un changement de modalité autorisé au cours de la semaine entraîne la production d'un nouveau RUM au sein du même RSS.",
+      "page": 159
+     },
+     {
+      "texte": "Les unités RSS de séquence hebdomadaire de dialyse chronique sont réservées à l'insuffisance rénale chronique ; les prises en charge pour insuffisance rénale aiguë relèvent d'autres unités médicales.",
+      "page": 159
+     },
+     {
+      "texte": "Le diagnostic principal de chaque RUM de la séquence hebdomadaire est codé Z49.3 Prise en charge forfaitisée de dialyse ; l'insuffisance rénale chronique est un diagnostic relié.",
+      "page": 159
+     },
+     {
+      "texte": "La situation de transition (changement programmé de technique ou de centre) est signalée par le diagnostic associé Z49.5 Dialyse en situation de transition, maintenu jusqu'à 6 semaines.",
+      "page": 159
+     },
+     {
+      "texte": "La situation de repli (séquences de dialyse chronique en centre pendant une hospitalisation complète) est signalée par le diagnostic associé Z49.4 Dialyse en situation de repli, valable jusqu'à 8 semaines.",
+      "page": 159
+     },
+     {
+      "texte": "Lorsque la dialyse à domicile nécessite l'intervention d'un infirmier, elle est identifiée par le diagnostic associé Z76.880 Sujet ayant recours aux services de santé dans d'autres circonstances précisées.",
+      "page": 159
+     },
+     {
+      "texte": "Pour les actes de dialyse chronique hors dialyse péritonéale, les horaires de début et de fin sont obligatoirement renseignés, correspondant au début et à la fin effectifs de l'épuration.",
+      "page": 160
+     },
+     {
+      "texte": "Les dates du RSS d'épisode de radiothérapie ne décrivent pas une présence continue mais regroupent des prises en charge discontinues (retour domicile, pauses).",
+      "page": 163
+     },
+     {
+      "texte": "Le diagnostic principal est codé Z51.02 pour les RSS monoRUM d'épisode, ou Z51.01/Z51.00 si le patient est hospitalisé pour la réalisation du traitement.",
+      "page": 163
+     },
+     {
+      "texte": "Le codage du contexte de réirradiation (Z92.3) n'est justifié que si les faisceaux se recoupent avec une irradiation antérieure, si la dose cumulée doit être calculée ou tracée, ou si un volume cible est dans un organe déjà irradié.",
+      "page": 164
+     },
+     {
+      "texte": "Une nouvelle description des actes de radiothérapie est applicable à partir du 1er janvier 2027, tandis que les traitements démarrés avant le 31 décembre 2026 continuent d'être enregistrés avec la nomenclature précédente.",
+      "page": 164
+     },
+     {
+      "texte": "L'acte ZZMP827 de reprise de préparation en cours de traitement fait partie des actes de préparation, distincts des actes d'irradiation (séance), de curiethérapie et de gestes complémentaires.",
+      "page": 164
+     },
+     {
+      "texte": "L'acte ZZLP025 est utilisé pour enregistrer les anesthésies générales complémentaires réalisées lors des préparations ou des séances d'irradiation, lorsque cela s'avère médicalement justifié.",
+      "page": 164
+     },
+     {
+      "texte": "Pour la transition 2026-2027, les traitements de radiothérapie démarrant le 1er janvier 2027 sont recueillis comme des épisodes de soins.",
+      "page": 165
+     },
+     {
+      "texte": "Les traitements démarrés en 2026 et se poursuivant en 2027 ne sont pas des épisodes de soins mais des RSS résiduels clôturés à la fin du traitement.",
+      "page": 165
+     },
+     {
+      "texte": "Les RSS résiduels des traitements de 2026 doivent utiliser les formats de données du RSS 2027 (formats 024 et 124).",
+      "page": 165
+     },
+     {
+      "texte": "Les actes renseignés dans les RSS de radiothérapie doivent utiliser la nomenclature d'actes précédente utilisée en 2026.",
+      "page": 165
+     },
+     {
+      "texte": "En cas de panne nécessitant un changement de technique, il ne faut pas considérer qu'un nouvel épisode de soin a démarré.",
+      "page": 165
+     },
+     {
+      "texte": "En cas de panne avec changement de technique, coder l'acte ZZMP827 de reprise de préparation à la place de l'acte de préparation de la seconde technique.",
+      "page": 165
+     },
+     {
+      "texte": "L'irradiation cutanée superficielle nécessite un unique RSS dont le nombre de forfaits correspond au nombre de tumeurs traitées.",
+      "page": 165
+     },
+     {
+      "texte": "L'activité libérale à l'hôpital est non facturable à l'assurance maladie (cocher VIDHOSP) avec le motif 'activité libérale'.",
+      "page": 166
+     }
+    ]
    }
   },
   {
@@ -2124,7 +2451,7 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Mise en ligne de la version 2027 du catalogue CSAR pour le codage des actes de réadaptation",
-    "resume": "La version 2027 du catalogue CSAR est mise en ligne avec quelques ajustements mineurs par rapport à la version précédente. À partir du 1er janvier 2027, ce catalogue devient la nomenclature de référence obligatoire pour le codage des actes de réadaptation. Le CSARR reste utilisable uniquement de manière dérogatoire jusqu'au dimanche 27 juin 2027.",
+    "resume": "La version 2027 du catalogue CSAR est mise en ligne avec quelques ajustements mineurs par rapport à la version 2026. À partir du 1er janvier 2027, ce catalogue devient la nomenclature de référence obligatoire pour le codage des actes de réadaptation. Le CSARR reste utilisable uniquement de manière dérogatoire jusqu'au dimanche 27 juin 2027.",
     "points_cles": [
      "Le CSAR 2027 est la nomenclature de référence à partir du 1er janvier 2027",
      "Le CSARR reste autorisé en dérogation jusqu'au dimanche 27 juin 2027",
@@ -2135,7 +2462,7 @@
     ],
     "theme": "Codage et nomenclatures",
     "importance": "forte",
-    "justification": "Le non-respect de la date limite entraîne un rejet du groupage et une non-valorisation des recettes.",
+    "justification": "Le changement de nomenclature de référence impacte directement la valorisation des séjours via le groupage.",
     "dates": [
      {
       "date": "2027-01-01",
@@ -2143,15 +2470,21 @@
      },
      {
       "date": "2027-06-27",
-      "objet": "Date limite d'utilisation dérogatoire du CSARR ; les actes réalisés après cette date doivent impérativement être codés en CSAR"
+      "objet": "Fin de la période dérogatoire d'utilisation du CSARR"
      }
     ],
     "actions": [
-     "Mettre à jour les nomenclatures de codage des services de réadaptation vers la version CSAR 2027 avant le 1er janvier 2027",
-     "Informer les équipes de réadaptation que le CSARR ne sera plus accepté pour les actes réalisés après le dimanche 27 juin 2027",
-     "Vérifier les paramètres des logiciels de codage et de groupage pour éviter l'erreur CM90 sur les transmissions futures"
+     "Mettre à jour les logiciels de codage et de groupage pour intégrer le catalogue CSAR 2027",
+     "Vérifier que les intervenants attendus sont bien listés dans la nouvelle version du catalogue",
+     "Prévenir les équipes de réadaptation de l'interdiction d'utiliser le CSARR après le dimanche 27 juin 2027",
+     "Surveiller les transmissions pour éviter les erreurs de groupage (CM90) et les GMT non valorisés (9999)"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2167,32 +2500,37 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Nouveaux indicateurs de vigilance en chirurgie disponibles depuis décembre 2026",
-    "resume": "La DGOS, la HAS et l'ATIH mettent à disposition des résultats d'indicateurs de vigilance en chirurgie (IVC) pour compléter les IQSS. Ces cinq indicateurs spécifiques aux spécialités chirurgicales couvrent les réadmissions à 3 jours, les réhospitalisations MCO à 7 jours, la mortalité à 30 jours, les infections du site opératoire et les hémorragies post-opératoires. Ils constituent un mécanisme d'alerte pour identifier des situations nécessitant une interrogation et améliorer la sécurité des soins sans dresser de palmarès.",
+    "titre_court": "Mise à disposition des indicateurs de vigilance en chirurgie (IVC) par l'ATIH",
+    "resume": "La DGOS, la HAS et l'ATIH annoncent la mise à disposition des résultats de cinq nouveaux indicateurs de vigilance en chirurgie (IVC). Ces indicateurs complètent les IQSS en se focalisant sur la spécialité chirurgicale pour assurer une amélioration continue. Ils portent notamment sur les réhospitalisations à 3 et 7 jours, la mortalité hospitalière à 30 jours, l'infection du site opératoire et l'hémorragie post-opératoire.",
     "points_cles": [
-     "5 nouveaux indicateurs de vigilance en chirurgie (IVC) introduits dans le cadre de la réforme 2021",
-     "Les IVC complètent les IQSS en se focalisant sur la spécialité chirurgicale",
-     "Accès aux résultats des 2 premiers IVC depuis le 7 décembre 2026 sur plateforme ATIH",
-     "Les 3 autres indicateurs seront disponibles au cours du 1er semestre 2027"
+     "Les IVC complètent les IQSS pour une analyse fine des pratiques chirurgicales",
+     "Cinq indicateurs couvrent la réadmission à 3 jours, la réhospitalisation MCO à 7 jours, la mortalité à 30 jours, l'infection du site opératoire et l'hémorragie post-opératoire",
+     "L'objectif est d'identifier des situations méritant interrogation sans dresser de palmarès classant les établissements",
+     "Les résultats sont calculés annuellement pour nourrir le dialogue avec l'ARS"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Qualité et indicateurs",
     "importance": "moyenne",
-    "justification": "Ces indicateurs servent de signaux d'alerte pour l'amélioration continue des pratiques sans impact direct immédiat sur la facturation ou le codage.",
+    "justification": "Il s'agit d'un nouveau dispositif de suivi qualité qui apporte des signaux d'alerte pour l'amélioration des pratiques sans impact immédiat sur la facturation ou le codage.",
     "dates": [
      {
       "date": "2026-12-07",
-      "objet": "Mise à disposition des résultats des 2 premiers IVC"
+      "objet": "Accès des établissements aux résultats des 2 premiers IVC sur la plateforme sécurisée de l'ATIH"
      }
     ],
     "actions": [
-     "Accéder aux résultats des 2 premiers IVC sur la plateforme sécurisée ATIH depuis le 7 décembre 2026",
-     "Analyser finement les pratiques à la lumière des résultats reçus pour identifier les situations méritant interrogation",
-     "Préparer l'analyse des 3 autres indicateurs prévus au cours du 1er semestre 2027"
+     "Se connecter à la plateforme sécurisée de l'ATIH pour consulter les résultats des indicateurs dès le 7 décembre 2026",
+     "Analyser les résultats des IVC disponibles pour identifier les situations méritant d'être interrogées dans chaque spécialité chirurgicale",
+     "Préparer l'analyse progressive des 3 autres indicateurs qui arriveront au cours du 1er semestre 2027"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2208,32 +2546,72 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Version provisoire du Guide méthodologique SMR 2027 publiée par l'ATIH",
-    "resume": "L'ATIH a mis en ligne le 9 décembre 2026 la version provisoire du Guide méthodologique relatif à la production des informations pour la facturation en soins médicaux et de réadaptation. Ce document s'applique aux activités médicales dès le 1er janvier 2027. Les modifications par rapport à l'édition 2026 sont signalées par un surlignage jaune.",
+    "titre_court": "Guide méthodologique SMR 2027 : version provisoire et changements majeurs",
+    "resume": "L'ATIH publie le 9 décembre 2026 la version provisoire du Guide méthodologique pour la production des informations relatives à l'activité médicale (SMR) applicable au 1er janvier 2027. Ce document introduit un nouveau catalogue spécifique des actes de réadaptation (CSAR) remplaçant le CSARR, ainsi que de nouvelles règles de codage et de structure des modulateurs. Les codes principaux passeront à cinq caractères et les anciens champs relatifs aux modalités ou niveaux de technicité seront supprimés.",
     "points_cles": [
-     "Publication de la version provisoire du Guide méthodologique SMR 2027",
-     "Champ d'application : activité médicale et réadaptation",
-     "Date d'entrée en vigueur effective : 1er janvier 2027",
-     "Mise en évidence des évolutions par rapport à la version 2026 via un surlignage jaune"
+     "Remplacement du catalogue CSARR par le nouveau catalogue CSAR",
+     "Passage des codes principaux des actes de 7 à 5 caractères",
+     "Suppression du modulateur caractéristique du patient au profit de codes lieu, temps et technicité",
+     "Abolition des champs relatifs aux modalités (collective/pluriprofessionnelle) et étapes d'appareillage"
     ],
     "champs": [
      "SMR"
     ],
-    "theme": "Recueil et transmission",
-    "importance": "moyenne",
-    "justification": "Il s'agit d'une information de veille nécessaire pour anticiper les changements méthodologiques avant l'année suivante.",
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Ce texte modifie la structure même des données à recueillir (nomenclature, longueur des codes, champs supprimés), impactant directement le processus de codage et de facturation.",
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Date d'application du guide pour la facturation"
+      "objet": "Entrée en vigueur des nouvelles règles de production et de facturation SMR"
      }
     ],
     "actions": [
-     "Prendre connaissance de la version provisoire du Guide méthodologique SMR 2027",
-     "Identifier les modifications par rapport à la version 2026 grâce au surlignage jaune",
-     "Planifier l'adaptation des processus de recueil et de facturation pour le 1er janvier 2027"
+     "Prendre connaissance de la version provisoire du guide pour anticiper les changements structurels",
+     "Vérifier la compatibilité des logiciels de codage avec le nouveau catalogue CSAR et les codes à 5 caractères",
+     "Mettre à jour les procédures de recueil pour supprimer les champs obsolètes (modalités, étapes d'appareillage, modulateur patient)",
+     "Préparer la migration vers la nouvelle structure des modulateurs basée sur lieu, temps et technicité"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 0
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20M%C3%A9thodologique%20SMR%202027%20provisoire%20V1.pdf",
+    "pages": 117,
+    "points": [
+     {
+      "texte": "Le catalogue spécifique des actes de rééducation et réadaptation (CSARR) est remplacé par le Catalogue spécifique des actes de réadaptation (CSAR).",
+      "page": 27
+     },
+     {
+      "texte": "Une année PMSI SMR peut contenir des journées calendaires d'une autre année.",
+      "page": 40
+     },
+     {
+      "texte": "Le Guide de lecture et de codage du CSARR est remplacé par le Guide de lecture et de codage du CSAR.",
+      "page": 53
+     },
+     {
+      "texte": "Les codes principaux des actes du nouveau catalogue comportent cinq caractères au lieu de sept.",
+      "page": 53
+     },
+     {
+      "texte": "La structure des modulateurs change : le modulateur caractéristique du patient est supprimé et remplacé par des codes de lieu, de temps et de technicité.",
+      "page": 53
+     },
+     {
+      "texte": "Les modules ou niveaux de technicité associés aux modulateurs éligibles ne sont plus renseignés dans le codage.",
+      "page": 53
+     },
+     {
+      "texte": "Les modalités (collective, pluriprofessionnelle) et les étapes d'appareillage (codes A, B, C) ne sont plus à renseigner.",
+      "page": 53
+     }
+    ]
    }
   },
   {
@@ -2253,26 +2631,29 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Mise à disposition du fichier CCAM descriptive au format NX V8500",
-    "resume": "L'ATIH publie le fichier de la CCAM descriptive mis à jour au format NX V8500. Ce document technique est accessible via un lien dédié sur la plateforme d'actualités. Il concerne les secteurs d'activité HAD, MCO, Psychiatrie et SMR.",
+    "resume": "CCAM Descriptive au format NX V8500. Ce document technique concerne les secteurs d'activité HAD, MCO, PSY et SMR. Il s'agit d'une mise à jour des outils techniques pour l'accès aux données de nomenclature.",
     "points_cles": [
-     "Publication du fichier CCAM descriptive version NX V8500",
-     "Accessibilité via le portail des actualités de l'ATIH",
-     "Champ d'application : HAD, MCO, Psychiatrie et SMR"
+     "Format NX V8500 disponible",
+     "Concerne les secteurs HAD, MCO, PSY et SMR"
     ],
     "champs": [
      "MCO",
      "SMR",
-     "HAD",
-     "Psychiatrie"
+     "HAD"
     ],
     "theme": "Codage et nomenclatures",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une mise à jour technique de la nomenclature sans impact immédiat sur les règles de codage ou de facturation.",
+    "justification": "Il s'agit d'une mise à jour technique permettant l'accès aux données de référence sans impact immédiat sur la facturation ou le recueil.",
     "dates": [],
     "actions": [
      "Télécharger le fichier CCAM descriptive au format NX V8500 via le lien fourni"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 2
+    }
    }
   },
   {
@@ -2288,31 +2669,40 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Radiation de la spécialité ZEVALIN du remboursement en hospitalisation",
-    "resume": "L'arrêté du 3 décembre 2026 retire la spécialité ZEVALIN (ibritumomab tiuxétan) de la liste des médicaments remboursables en sus des prestations d'hospitalisation. Cette mesure intervient car le produit a cessé sa commercialisation définitive depuis le 4 janvier 2024. L'entrée en vigueur de cette radiation est prévue au 1er janvier 2027.",
+    "titre_court": "Radiation de la spécialité Zevalin du remboursement en sus des prestations d'hospitalisation",
+    "resume": "L'arrêté du 3 décembre 2026 retire la spécialité ZEVALIN (ibritumomab tiuxétan) de la liste des médicaments remboursables en sus des prestations d'hospitalisation. Cette mesure intervient car l'autorisation de mise sur le marché de ce produit a cessé d'être valide depuis le 4 janvier 2024. L'entrée en vigueur de cette radiation est prévue au 1er janvier 2027.",
     "points_cles": [
-     "Radiation de la spécialité ZEVALIN (Code UCD : 3400892585048)",
-     "Arrêté publié le 3 décembre 2026",
-     "Entrée en vigueur au 1er janvier 2027",
-     "Produit concerné par un arrêt de commercialisation depuis janvier 2024"
+     "Radiation de la spécialité ZEVALIN (code UCD 3400892585048) de la liste des produits remboursables",
+     "Motif : arrêt définitif de commercialisation et fin de validité de l'AMM le 4 janvier 2024",
+     "Entrée en vigueur de la radiation au 1er janvier 2027",
+     "Application à l'ensemble des indications du produit"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "moyenne",
-    "justification": "Ce texte modifie la liste des produits facturables en sus, impactant les recettes liées à cette spécialité désormais non remboursable.",
+    "justification": "Cet arrêté modifie la liste des produits facturables en sus de l'hospitalisation, impactant le codage et la facturation des séjours concernés.",
     "dates": [
      {
+      "date": "2024-01-04",
+      "objet": "Fin de validité de l'autorisation de mise sur le marché du produit ZEVALIN."
+     },
+     {
       "date": "2027-01-01",
-      "objet": "Entrée en vigueur de la radiation et fin du remboursement en sus"
+      "objet": "Date d'entrée en vigueur de la radiation de la spécialité ZEVALIN."
      }
     ],
     "actions": [
-     "Mettre à jour les listes de produits facturables pour exclure le Code UCD 3400892585048",
-     "Ajuster les règles de facturation des séjours incluant cette spécialité avant le 1er janvier 2027"
+     "Mettre à jour les nomenclatures et logiciels de codage pour exclure le code UCD 3400892585048 (ZEVALIN) des séjours éligibles au remboursement en sus.",
+     "Ajuster les règles de facturation pour ne plus inclure cette spécialité dans le calcul du forfait d'hospitalisation à partir du 1er janvier 2027."
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2329,27 +2719,31 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Modification des montants de reversement pour la fusion soins-dépendance",
-    "resume": "Un arrêté du 3 décembre 2026 modifie les dispositions relatives aux montants de reversement vers l'État ou la sécurité sociale. Cette modification concerne spécifiquement les départements participant à l'expérimentation de fusion des sections « soins » et « dépendance ». L'imputation de ces sommes sur le concours prévu par l'article L. 223-8 du code de la sécurité sociale est également ajustée.",
+    "titre_court": "Modification des montants de reversement et d'imputation pour les départements expérimentation fusion soins-dépendance",
+    "resume": "Un arrêté du 3 décembre 2026 modifie l'arrêté du 28 octobre 2025 relatif aux montants de reversement et à leur imputation sur le concours de la sécurité sociale. Cette modification concerne spécifiquement les départements participant à l'expérimentation de fusion des sections « soins » et « dépendance ». Le texte remplace une mention provisoire par un montant définitif et met à jour l'annexe correspondante.",
     "points_cles": [
-     "Suppression du caractère provisionnel pour les montants de reversement",
-     "Remplacement de l'annexe précédente par une nouvelle annexe fixant les nouveaux montants",
-     "Concerne uniquement les départements participant à l'expérimentation de fusion",
-     "Lien avec la loi n° 2023-1250 du 26 décembre 2023 et ses articles 79, 81 et 82"
+     "Remplacement de la mention « A titre provisionnel, au » par « Au »",
+     "Remplacement de l'annexe de l'arrêté du 28 octobre 2025 par une nouvelle annexe",
+     "Concerne les départements participant à l'expérimentation fusion soins/dépendance",
+     "Base légale : article 79 de la LFSS 2024 et avis des instances sociales"
     ],
     "champs": [
      "SMR"
     ],
     "theme": "Financement et tarifs",
     "importance": "moyenne",
-    "justification": "Ce texte ajuste les règles de financement pour une expérimentation spécifique, impactant la gestion des concours d'État sans modifier les nomenclatures ou le codage.",
+    "justification": "Ce texte ajuste les règles de reversement financier pour une expérimentation spécifique, impactant la gestion des concours de l'État sans modifier le codage ou la facturation directe.",
     "dates": [],
     "actions": [
-     "Intégrer la nouvelle annexe dans le système de gestion financière des établissements concernés",
-     "Vérifier la participation au dispositif expérimental de fusion pour s'assurer de l'application des nouveaux montants",
-     "Mettre à jour les tableaux de bord de contrôle de gestion relatifs aux reversements"
+     "Mettre à jour les paramètres financiers ou les tableaux de bord pour intégrer la nouvelle annexe relative aux départements expérimentation",
+     "Vérifier que les mentions provisoires des précédents arrêtés sont bien remplacées par les montants définitifs dans les systèmes de gestion"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 0
+    }
    }
   },
   {
