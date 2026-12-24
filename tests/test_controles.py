@@ -92,3 +92,10 @@ def test_semaine_chiffre_absent_du_texte_cite():
     r = {"titre": "", "resume": "Des codes sont ajoutés.", "points_cles": [
         {"texte": "Hausse de 19 euros", "textes": ["a"]}, {"texte": "20 codes ajoutés", "textes": ["a"]}, {"texte": "Sans source", "textes": []}]}
     assert [p["texte"] for p in hebdo._verifier(r, "20 codes ajoutés, 19 euros", [a, b])["points_cles"]] == ["20 codes ajoutés"]
+
+
+def test_resume_sans_liaison_orpheline_et_actions_a_l_infinitif():
+    assert controles.sans_liaison("Par ailleurs, la HAS est favorable.") == "La HAS est favorable."
+    assert controles.sans_liaison("La HAS est favorable. Enfin, rien.") == "La HAS est favorable. Enfin, rien."
+    ok = lambda x: bool(controles.RE_CONSIGNE.match(x))
+    assert ok("Mettre à jour le LPP") and ok("Ne pas coder l'acte") and ok("S'assurer du suivi") and not ok("Radié le code 3423161")

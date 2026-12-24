@@ -170,6 +170,7 @@ def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
     articles = [a for a in articles if a["source"] == "ATIH" or not config.RE_EXCLUS.search(a["titre"])]
     articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
     for a in articles:
+        guides.retirer_ancienne_lecture(a)
         fichier = ATTENTE / f"{a['id']}.txt"
         if a["synthese"] and fichier.exists():
             controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, guides.completer(a, fichier.read_text("utf-8"))))

@@ -237,6 +237,16 @@ def source_complete(article, texte):
     return f"{article['titre']}\nPublié le {d.day} {MOIS[d.month - 1]} {d.year}\n{texte}"
 
 
+RE_LIAISON = re.compile(r"(?:Par ailleurs|Enfin|En outre|De plus|Cependant|Toutefois|Parallèlement|Néanmoins|Également),?\s+(\w)")
+# Une consigne commence par un infinitif ; « Radié le code... » décrit ce que le texte a déjà fait.
+RE_CONSIGNE = re.compile(r"(?:Ne (?:pas|plus) |S'|Se )?\w+(?:er|ir|re)\b", re.I)
+
+
+def sans_liaison(resume):
+    """« Par ailleurs, ... » en tête de résumé : la phrase qui précédait a été retirée par un contrôle."""
+    return RE_LIAISON.sub(lambda m: m[1].upper(), resume, count=1) if RE_LIAISON.match(resume) else resume
+
+
 def resume_lisible(resume, article):
     """« Il ajoute... » sans la phrase qui précédait, retirée par un contrôle : le titre officiel la remplace."""
     if resume != NON_CONFIRME and RE_SANS_SUJET.match(resume):
@@ -253,6 +263,7 @@ def appliquer_regles(r, article, texte):
             r[champ] = ""
     for champ in ("points_cles", "actions"):
         r[champ] = [x for x in r[champ] if not expressions_absentes(x, texte)]
+    r["actions"] = [x for x in r["actions"] if RE_CONSIGNE.match(x.replace("’", "'"))]
     r["resume"] = " ".join(p for p in phrases(r["resume"]) if not expressions_absentes(p, texte)) or NON_CONFIRME
-    r["resume"] = resume_lisible(r["resume"], article)
+    r["resume"] = resume_lisible(sans_liaison(r["resume"]), article)
     return ajouter_date_relative(appliquer_avis(r, article, texte), article, texte)
