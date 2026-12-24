@@ -145,4 +145,4 @@ def test_comparaison_sans_texte_barre_refusee():
     brut = {"changements": [{"texte": "Les expertises médicolégales sont incluses, alors qu'elles étaient exclues précédemment.",
                              "citation": "les activités d’expertises « médicolégales »"}]}
     assert guides._controler(brut, lot) == []
-    assert guides.RE_PUCE.match(" les activités") and not guides.RE_PUCE.match("Le recueil")
+    assert guides.RE_PUCE.match("\uf0b7 les activités") and not guides.RE_PUCE.match("Le recueil")
