@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-24T05:56:58+00:00",
+ "maj": "2026-12-24T09:31:11+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-24T05:56:58+00:00"
+   "derniere_reussite": "2026-12-24T09:31:10+00:00"
   }
  },
  "semaines": [
@@ -40,7 +40,7 @@
    "lundi": "2026-12-21",
    "synthese": {
     "titre": "Radiation du neuromodulateur et ajout des implants cardiaques",
-    "resume": "Par ailleurs, la HAS partage son avis sur l'inscription d'un acte de séquençage haut débit ciblé en pharmacogénétique psychiatrie et neurologie, conditionné à des situations cliniques précises. Enfin, la Dotation complémentaire qualité urgences 2026 est publiée avec ses résultats basés sur les données 2024-2025, tandis qu'une correction mineure touche le guide méthodologique HAD 2027.",
+    "resume": "La HAS partage son avis sur l'inscription d'un acte de séquençage haut débit ciblé en pharmacogénétique psychiatrie et neurologie, conditionné à des situations cliniques précises. Enfin, la Dotation complémentaire qualité urgences 2026 est publiée avec ses résultats basés sur les données 2024-2025, tandis qu'une correction mineure touche le guide méthodologique HAD 2027.",
     "points_cles": [
      {
       "texte": "Ajout du code LPP 3145153 correspondant aux implants cardiaques à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
@@ -68,7 +68,6 @@
      }
     ],
     "actions": [
-     "Radié le code 3423161 de la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation",
      "Mettre à jour les nomenclatures et logiciels de facturation pour exclure ce code du remboursement en sus des prestations d'hospitalisation",
      "Mettre à jour le référentiel LPP dans le logiciel de facturation pour inclure le code 3145153",
      "Paramétrer les logiciels de recueil (RSS) pour permettre la saisie du nouveau produit",
@@ -166,7 +165,7 @@
     "693cef3b9fdce017",
     "46231e61710d5172"
    ],
-   "en_attente": 0
+   "en_attente": 1
   },
   {
    "lundi": "2026-12-07",
@@ -241,7 +240,7 @@
     "087b7f3689cd882d",
     "f90241c5add95c51"
    ],
-   "en_attente": 0
+   "en_attente": 3
   },
   {
    "lundi": "2026-11-30",
@@ -614,7 +613,6 @@
      }
     ],
     "actions": [
-     "Radié le code 3423161 de la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation",
      "Mettre à jour les nomenclatures et logiciels de facturation pour exclure ce code du remboursement en sus des prestations d'hospitalisation"
     ],
     "modele": "qwen3.5:9b",
@@ -1837,83 +1835,7 @@
    ],
    "id": "991df5fe83668d67",
    "ajoute_le": "2026-12-18",
-   "synthese": {
-    "pertinent": true,
-    "titre_court": "Guide Méthodologique Psychiatrie 2027 : version provisoire et changements majeurs",
-    "resume": "Le Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie pour 2027 est publié en version provisoire le 15 décembre 2026. Il définit les nouvelles règles de codage, notamment la réévaluation annuelle du diagnostic principal et l'exclusion des unités gérontopsychiatriques ou d'accueil de la prise en charge ambulatoire. Des modifications importantes concernent également les fichiers de transmission (passage de VID-HOSP à VID-IPP pour certains établissements) et la nomenclature des professions éligibles.",
-    "points_cles": [
-     "Réévaluation annuelle impérative du diagnostic principal en ambulatoire",
-     "Exclusion des unités de gérontopsychiatrie, grands adolescents et centres d'accueil de l'activité ambulatoire",
-     "Changement de fichier de transmission : passage de VID-HOSP à VID-IPP pour les anciens ex-OQN",
-     "Élargissement du code M aux dentistes et sage-femmes, et du code S aux pairs aidants et sophrologues",
-     "Inclusion des établissements pénitentiaires dans le recueil de l'acte"
-    ],
-    "champs": [
-     "Psychiatrie"
-    ],
-    "theme": "Recueil et transmission",
-    "importance": "forte",
-    "justification": "Ce document modifie les règles de codage, la nomenclature des professions et les fichiers de transmission, impactant directement le recueil et la facturation.",
-    "dates": [],
-    "actions": [
-     "Réévaluer annuellement le diagnostic principal pour tous les patients en ambulatoire",
-     "Vérifier la classification des unités (exclure gérontopsychiatrie, grands adolescents, etc. de l'ambulatoire)",
-     "Adapter les fichiers de transmission : remplacer VID-HOSP par VID-IPP pour les anciens ex-OQN",
-     "Mettre à jour les listes de professions éligibles dans le logiciel de recueil (ajout dentistes, pairs aidants, etc.)"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 14,
-     "retirees": 1
-    }
-   },
-   "nouveautes": {
-    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_m%C3%A9thodologique_PSY_Provisoire_v2027.pdf",
-    "pages": 88,
-    "points": [
-     {
-      "texte": "Le diagnostic principal en ambulatoire doit impérativement être réévalué annuellement, quel que soit le type d'établissement.",
-      "page": 28
-     },
-     {
-      "texte": "Les unités de gérontopsychiatrie, grands adolescents, centres d'accueil et crise ne peuvent plus être des unités de prise en charge ambulatoires.",
-      "page": 29
-     },
-     {
-      "texte": "Les établissements anciennement financés par l'objectif quantifié national (ex-OQN) ne produisent plus de fichier VID-HOSP pour leur activité ambulatoire et doivent produire un fichier VID-IPP à la place.",
-      "page": 46
-     },
-     {
-      "texte": "Les établissements anciennement financés par l'objectif quantifié national (ex-OQN) ne produisent plus de fichier VID-HOSP pour leur activité ambulatoire et doivent produire un fichier VID-IPP.",
-      "page": 46
-     },
-     {
-      "texte": "Le nombre de formes d'activités éligibles passe de trois à quatre.",
-      "page": 77
-     },
-     {
-      "texte": "Les réunions cliniques incluent désormais la définition du projet de vie, la fixation d'échéances et d'objectifs intermédiaires, ainsi que la synthèse des évaluations.",
-      "page": 81
-     },
-     {
-      "texte": "Les établissements pénitentiaires visés aux articles L. 162-22 a, b et c du code de la sécurité sociale sont concernés par le recueil de cet acte.",
-      "page": 82
-     },
-     {
-      "texte": "Le code M inclut désormais les professions de médecin, sage-femme et chirurgien-dentistes selon le Code de la santé publique.",
-      "page": 84
-     },
-     {
-      "texte": "Le code S inclut désormais les aides-soignants, socio-esthéticiens, pairs aidants, médiateurs de santé, sophrologues, animateurs et musicothérapeutes.",
-      "page": 85
-     },
-     {
-      "texte": "Le personnel administratif est exclu du recueil car il ne réalise pas de soins.",
-      "page": 85
-     }
-    ]
-   }
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -2195,75 +2117,7 @@
    ],
    "id": "f41b9bc09f469480",
    "ajoute_le": "2026-12-18",
-   "synthese": {
-    "pertinent": true,
-    "titre_court": "Guide méthodologique HAD 2027 : nouvelles règles de surveillance et de prise en charge",
-    "resume": "L'ATIH publie la version provisoire du Guide méthodologique pour les recueils d'information standardisés de l'hospitalisation à domicile applicable au 1er janvier 2027. Ce document annexe l'arrêté du 23 décembre 2016 et introduit des modifications significatives concernant la surveillance médicale protocolisée des associations avec le MP 25 ainsi que les objectifs de la prise en charge thérapeutique. Les changements portent sur l'impossibilité de réaliser une partie de cette surveillance à distance, son adaptation à la pathologie définie par le projet psychologique ou social, et sa destination vers un médecin recevant les paramètres cliniques ou biologiques.",
-    "points_cles": [
-     "La surveillance médicale protocolisée de l'association MP 25 ne peut plus être partiellement réalisée à distance",
-     "Cette surveillance doit être adaptée à la pathologie définie par le projet psychologique et/ou social",
-     "Le suivi des situations à risque de détérioration clinique devient applicable",
-     "La prise en charge thérapeutique vise à éviter ou raccourcir une hospitalisation avec hébergement"
-    ],
-    "champs": [
-     "HAD"
-    ],
-    "theme": "Recueil et transmission",
-    "importance": "forte",
-    "justification": "Ce texte modifie les règles de production des données (surveillance, objectifs thérapeutiques) dont le respect est conditionnel pour la validité du recueil.",
-    "dates": [
-     {
-      "date": "2027-01-01",
-      "objet": "Entrée en vigueur des nouvelles règles de surveillance et de suivi des situations à risque"
-     }
-    ],
-    "actions": [
-     "Adapter les protocoles de surveillance médicale pour les associations MP 25 afin qu'ils ne soient plus partiellement réalisés à distance",
-     "Veiller à ce que la surveillance soit destinée à un médecin recevant les paramètres cliniques et/ou biologiques",
-     "S'assurer que la prise en charge thérapeutique est organisée en coopération avec les acteurs du parcours pour éviter une hospitalisation avec hébergement",
-     "Mettre en place le suivi des situations à risque de détérioration clinique"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 14,
-     "retirees": 1
-    }
-   },
-   "nouveautes": {
-    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_HAD_2027_provisoire_V2.pdf",
-    "pages": 151,
-    "points": [
-     {
-      "texte": "La surveillance médicale protocolisée de l'association avec le MP 25 ne peut plus être réalisée en partie à distance dans un contexte spécifique.",
-      "page": 127
-     },
-     {
-      "texte": "La surveillance médicale protocolisée de l'association avec le MP 25 doit être adaptée à la pathologie définie par le projet psychologique et/ou sociale.",
-      "page": 127
-     },
-     {
-      "texte": "La surveillance médicale protocolisée de l'association avec le MP 25 doit être destinée à un médecin qui reçoit les paramètres cliniques et/ou biologiques.",
-      "page": 127
-     },
-     {
-      "texte": "La prise en charge thérapeutique (mise en œuvre ou adaptation de traitements avec évaluation de l'efficacité et de la tolérance) s'organise en coopération avec les autres acteurs du parcours, hospitalier ou de ville.",
-      "page": 127
-     },
-     {
-      "texte": "La prise en charge thérapeutique a pour objectif d'éviter ou de raccourcir une hospitalisation avec hébergement afin d'éviter une décompensation et de stabiliser le patient.",
-      "page": 127
-     },
-     {
-      "texte": "La prise en charge thérapeutique nécessite un encadrement HAD à la suite de la demande du médecin de ville ou hospitalier afin d'éviter une hospitalisation avec hébergement.",
-      "page": 127
-     },
-     {
-      "texte": "Le suivi des situations à risque de détérioration clinique est applicable à partir du 1er janvier 2027.",
-      "page": 137
-     }
-    ]
-   }
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -2276,204 +2130,7 @@
    ],
    "id": "d69813d3103010c3",
    "ajoute_le": "2026-12-18",
-   "synthese": {
-    "pertinent": true,
-    "titre_court": "Guide méthodologique MCO 2027 : nouvelles règles de codage et de recueil",
-    "resume": "Le guide provisoire publié le 10 décembre 2026 définit les modalités de production des informations pour l'activité médicale applicable au 1er janvier 2027. Il introduit des changements majeurs concernant la gestion des séquences de dialyse, des épisodes de soins de radiothérapie et la facturation des séances sans admission administrative. Des codes spécifiques (Z51.02, Z49.3) et une nouvelle nomenclature d'actes sont imposés pour ces activités.",
-    "points_cles": [
-     "Production systématique de RUM pour chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sans admission administrative",
-     "Passage au codage par séquence ou épisode de soins pour la dialyse chronique et la radiothérapie à partir du 1er janvier 2027",
-     "Remplacement des codes précédents par le code Z51.02 pour le diagnostic principal des épisodes de soins de radiothérapie",
-     "Nouvelle nomenclature d'actes applicable aux traitements de radiothérapie démarrant en 2027",
-     "Gestion spécifique des transitions entre unités médicales et des situations de transition ou de repli en dialyse"
-    ],
-    "champs": [
-     "MCO"
-    ],
-    "theme": "Codage et nomenclatures",
-    "importance": "forte",
-    "justification": "Ce texte modifie les règles fondamentales de codage, de définition des RUM et de facturation pour plusieurs activités majeures (dialyse, radiothérapie), impactant directement la valorisation financière.",
-    "dates": [
-     {
-      "date": "2027-01-01",
-      "objet": "Entrée en vigueur des nouvelles règles de codage et de recueil pour les activités médicales"
-     }
-    ],
-    "actions": [
-     "Mettre à jour les logiciels de recueil pour gérer la production de RUM sans admission administrative et les nouveaux codes Z51.02, Z49.3",
-     "Paramétrer le recueil des dates de début et de fin effectifs pour les actes de dialyse chronique hors péritonéale",
-     "Former les équipes aux nouvelles règles de codage des épisodes de soins de radiothérapie et à l'utilisation des codes ZZMP827 et ZZLP025",
-     "Vérifier la configuration des unités médicales pour assurer le respect des modalités autorisées (centre adulte/enfant, autodialyse, etc.)"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 14,
-     "retirees": 0
-    }
-   },
-   "nouveautes": {
-    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20m%C3%A9thodologique%20MCO%202027%20VersionProvisoire.pdf",
-    "pages": 173,
-    "points": [
-     {
-      "texte": "Les séances de chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sanguines produisent un RUM même sans admission administrative.",
-      "page": 14
-     },
-     {
-      "texte": "Les séquences de dialyse et épisodes de soins produisent un ou plusieurs RUM même sans admission administrative.",
-      "page": 14
-     },
-     {
-      "texte": "Le nombre de séances doit être renseigné uniquement si le motif d'admission est une séance et non une séquence ou un épisode de soins.",
-      "page": 26
-     },
-     {
-      "texte": "Pour les actes de dialyse, la date de début de l'acte est systématiquement à recueillir.",
-      "page": 29
-     },
-     {
-      "texte": "La variable 'Traitement radiosensibilisant concomitant' s'applique aux épisodes de soins de radiothérapie (DP = Z51.02).",
-      "page": 32
-     },
-     {
-      "texte": "La variable 'Radiothérapie adaptative' précise si le traitement utilise un nouveau contourage en dehors de la préparation, avec des modalités 'online' ou 'offline'.",
-      "page": 33
-     },
-     {
-      "texte": "Pour les établissements relevant de l'échelle tarifaire privée, la règle sur le cumul des forfaits D et consultation externe ne s'applique pas ; il faut se référer à une circulaire spécifique.",
-      "page": 52
-     },
-     {
-      "texte": "Le code Z51.02 remplace les codes précédents pour coder le diagnostic principal des épisodes de soins de radiothérapie à partir du 1er janvier 2027.",
-      "page": 107
-     },
-     {
-      "texte": "Le code Z51.01 reste utilisé pour les résumés standardisés de radiothérapie réalisés en hospitalisation pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
-      "page": 107
-     },
-     {
-      "texte": "Le code Z51.00 est utilisé pour les résumés standardisés de préparation à la radiothérapie pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
-      "page": 107
-     },
-     {
-      "texte": "Le code Z92.3 n'est justifié en DA pour les séjours et épisodes de soins de radiothérapie que si des critères spécifiques d'irradiation antérieure ou cumulée sont remplis.",
-      "page": 110
-     },
-     {
-      "texte": "Depuis le 1er janvier 2027, les activités d'épuration extrarénale et de radiothérapie sont recueillies à la séquence ou à l'épisode de soins, et non plus à la séance.",
-      "page": 150
-     },
-     {
-      "texte": "Pour un RSS de dialyse chronique, les dates définissent une séquence hebdomadaire plutôt qu'une période continue de présence. L'appartenance d'un acte à une semaine est déterminée par sa date de fin.",
-      "page": 158
-     },
-     {
-      "texte": "Un changement d'unité médicale au cours d'une semaine de dialyse entraîne la production d'un nouveau RUM, même si les deux unités correspondent à la même modalité autorisée de dialyse.",
-      "page": 158
-     },
-     {
-      "texte": "Les mouvements entre unités médicales d'un établissement sont codés comme des mutations (avec codes de provenance et destination) pour attester de la continuité, même si les périodes des RUM successifs ne sont pas contiguës.",
-      "page": 158
-     },
-     {
-      "texte": "La date de début du RSS et du premier RUM peut être située dans la semaine précédente si un acte commence le dernier jour d'une semaine et se termine le premier jour de la suivante.",
-      "page": 158
-     },
-     {
-      "texte": "Un même RUM peut comporter plusieurs actes de dialyse. Les unités médicales doivent porter une autorisation correspondant à la modalité de traitement (centre adulte/enfant, unité médicalisée, autodialyse, domicile, péritonéale).",
-      "page": 158
-     },
-     {
-      "texte": "Pour un patient donné, un RSS de dialyse est constitué pour chaque semaine calendaire et pour chaque établissement dans lequel la prise en charge est réalisée.",
-      "page": 158
-     },
-     {
-      "texte": "Un changement de modalité autorisé au cours de la semaine entraîne la production d'un nouveau RUM au sein du même RSS.",
-      "page": 159
-     },
-     {
-      "texte": "Les unités RSS de séquence hebdomadaire de dialyse chronique sont réservées à l'insuffisance rénale chronique ; les prises en charge pour insuffisance rénale aiguë relèvent d'autres unités médicales.",
-      "page": 159
-     },
-     {
-      "texte": "Le diagnostic principal de chaque RUM de la séquence hebdomadaire est codé Z49.3 Prise en charge forfaitisée de dialyse ; l'insuffisance rénale chronique est un diagnostic relié.",
-      "page": 159
-     },
-     {
-      "texte": "La situation de transition (changement programmé de technique ou de centre) est signalée par le diagnostic associé Z49.5 Dialyse en situation de transition, maintenu jusqu'à 6 semaines.",
-      "page": 159
-     },
-     {
-      "texte": "La situation de repli (séquences de dialyse chronique en centre pendant une hospitalisation complète) est signalée par le diagnostic associé Z49.4 Dialyse en situation de repli, valable jusqu'à 8 semaines.",
-      "page": 159
-     },
-     {
-      "texte": "Lorsque la dialyse à domicile nécessite l'intervention d'un infirmier, elle est identifiée par le diagnostic associé Z76.880 Sujet ayant recours aux services de santé dans d'autres circonstances précisées.",
-      "page": 159
-     },
-     {
-      "texte": "Pour les actes de dialyse chronique hors dialyse péritonéale, les horaires de début et de fin sont obligatoirement renseignés, correspondant au début et à la fin effectifs de l'épuration.",
-      "page": 160
-     },
-     {
-      "texte": "Les dates du RSS d'épisode de radiothérapie ne décrivent pas une présence continue mais regroupent des prises en charge discontinues (retour domicile, pauses).",
-      "page": 163
-     },
-     {
-      "texte": "Le diagnostic principal est codé Z51.02 pour les RSS monoRUM d'épisode, ou Z51.01/Z51.00 si le patient est hospitalisé pour la réalisation du traitement.",
-      "page": 163
-     },
-     {
-      "texte": "Le codage du contexte de réirradiation (Z92.3) n'est justifié que si les faisceaux se recoupent avec une irradiation antérieure, si la dose cumulée doit être calculée ou tracée, ou si un volume cible est dans un organe déjà irradié.",
-      "page": 164
-     },
-     {
-      "texte": "Une nouvelle description des actes de radiothérapie est applicable à partir du 1er janvier 2027, tandis que les traitements démarrés avant le 31 décembre 2026 continuent d'être enregistrés avec la nomenclature précédente.",
-      "page": 164
-     },
-     {
-      "texte": "L'acte ZZMP827 de reprise de préparation en cours de traitement fait partie des actes de préparation, distincts des actes d'irradiation (séance), de curiethérapie et de gestes complémentaires.",
-      "page": 164
-     },
-     {
-      "texte": "L'acte ZZLP025 est utilisé pour enregistrer les anesthésies générales complémentaires réalisées lors des préparations ou des séances d'irradiation, lorsque cela s'avère médicalement justifié.",
-      "page": 164
-     },
-     {
-      "texte": "Pour la transition 2026-2027, les traitements de radiothérapie démarrant le 1er janvier 2027 sont recueillis comme des épisodes de soins.",
-      "page": 165
-     },
-     {
-      "texte": "Les traitements démarrés en 2026 et se poursuivant en 2027 ne sont pas des épisodes de soins mais des RSS résiduels clôturés à la fin du traitement.",
-      "page": 165
-     },
-     {
-      "texte": "Les RSS résiduels des traitements de 2026 doivent utiliser les formats de données du RSS 2027 (formats 024 et 124).",
-      "page": 165
-     },
-     {
-      "texte": "Les actes renseignés dans les RSS de radiothérapie doivent utiliser la nomenclature d'actes précédente utilisée en 2026.",
-      "page": 165
-     },
-     {
-      "texte": "En cas de panne nécessitant un changement de technique, il ne faut pas considérer qu'un nouvel épisode de soin a démarré.",
-      "page": 165
-     },
-     {
-      "texte": "En cas de panne avec changement de technique, coder l'acte ZZMP827 de reprise de préparation à la place de l'acte de préparation de la seconde technique.",
-      "page": 165
-     },
-     {
-      "texte": "L'irradiation cutanée superficielle nécessite un unique RSS dont le nombre de forfaits correspond au nombre de tumeurs traitées.",
-      "page": 165
-     },
-     {
-      "texte": "L'activité libérale à l'hôpital est non facturable à l'assurance maladie (cocher VIDHOSP) avec le motif 'activité libérale'.",
-      "page": 166
-     }
-    ]
-   }
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -2583,75 +2240,7 @@
    ],
    "id": "50c2a15d19a43d9b",
    "ajoute_le": "2026-12-18",
-   "synthese": {
-    "pertinent": true,
-    "titre_court": "Guide méthodologique SMR 2027 : version provisoire et changements majeurs",
-    "resume": "L'ATIH publie le 9 décembre 2026 la version provisoire du Guide méthodologique pour la production des informations relatives à l'activité médicale (SMR) applicable au 1er janvier 2027. Ce document introduit un nouveau catalogue spécifique des actes de réadaptation (CSAR) remplaçant le CSARR, ainsi que de nouvelles règles de codage et de structure des modulateurs. Les codes principaux passeront à cinq caractères et les anciens champs relatifs aux modalités ou niveaux de technicité seront supprimés.",
-    "points_cles": [
-     "Remplacement du catalogue CSARR par le nouveau catalogue CSAR",
-     "Passage des codes principaux des actes de 7 à 5 caractères",
-     "Suppression du modulateur caractéristique du patient au profit de codes lieu, temps et technicité",
-     "Abolition des champs relatifs aux modalités (collective/pluriprofessionnelle) et étapes d'appareillage"
-    ],
-    "champs": [
-     "SMR"
-    ],
-    "theme": "Codage et nomenclatures",
-    "importance": "forte",
-    "justification": "Ce texte modifie la structure même des données à recueillir (nomenclature, longueur des codes, champs supprimés), impactant directement le processus de codage et de facturation.",
-    "dates": [
-     {
-      "date": "2027-01-01",
-      "objet": "Entrée en vigueur des nouvelles règles de production et de facturation SMR"
-     }
-    ],
-    "actions": [
-     "Prendre connaissance de la version provisoire du guide pour anticiper les changements structurels",
-     "Vérifier la compatibilité des logiciels de codage avec le nouveau catalogue CSAR et les codes à 5 caractères",
-     "Mettre à jour les procédures de recueil pour supprimer les champs obsolètes (modalités, étapes d'appareillage, modulateur patient)",
-     "Préparer la migration vers la nouvelle structure des modulateurs basée sur lieu, temps et technicité"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 13,
-     "retirees": 0
-    }
-   },
-   "nouveautes": {
-    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20M%C3%A9thodologique%20SMR%202027%20provisoire%20V1.pdf",
-    "pages": 117,
-    "points": [
-     {
-      "texte": "Le catalogue spécifique des actes de rééducation et réadaptation (CSARR) est remplacé par le Catalogue spécifique des actes de réadaptation (CSAR).",
-      "page": 27
-     },
-     {
-      "texte": "Une année PMSI SMR peut contenir des journées calendaires d'une autre année.",
-      "page": 40
-     },
-     {
-      "texte": "Le Guide de lecture et de codage du CSARR est remplacé par le Guide de lecture et de codage du CSAR.",
-      "page": 53
-     },
-     {
-      "texte": "Les codes principaux des actes du nouveau catalogue comportent cinq caractères au lieu de sept.",
-      "page": 53
-     },
-     {
-      "texte": "La structure des modulateurs change : le modulateur caractéristique du patient est supprimé et remplacé par des codes de lieu, de temps et de technicité.",
-      "page": 53
-     },
-     {
-      "texte": "Les modules ou niveaux de technicité associés aux modulateurs éligibles ne sont plus renseignés dans le codage.",
-      "page": 53
-     },
-     {
-      "texte": "Les modalités (collective, pluriprofessionnelle) et les étapes d'appareillage (codes A, B, C) ne sont plus à renseigner.",
-      "page": 53
-     }
-    ]
-   }
+   "synthese": null
   },
   {
    "source": "ATIH",
