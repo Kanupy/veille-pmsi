@@ -138,3 +138,11 @@ def test_nombre_pris_dans_une_autre_page_refuse():
     brut = {"changements": [{"texte": "Le MP 25 vise les situations à risque.", "citation": citation},
                             {"texte": "Un mode vise les situations à risque.", "citation": citation}]}
     assert [c["texte"][:7] for c in guides._controler(brut, lot)] == ["Un mode"]
+
+
+def test_comparaison_sans_texte_barre_refusee():
+    lot = [(10, "Sont exclues du dispositif :"), (10, "【 les activités d’expertises « médicolégales »】")]
+    brut = {"changements": [{"texte": "Les expertises médicolégales sont incluses, alors qu'elles étaient exclues précédemment.",
+                             "citation": "les activités d’expertises « médicolégales »"}]}
+    assert guides._controler(brut, lot) == []
+    assert guides.RE_PUCE.match(" les activités") and not guides.RE_PUCE.match("Le recueil")
