@@ -124,7 +124,7 @@ function carteTexte(a) {
     if (points.length) corps.append(el("details", { class: "changements" },
       el("summary", {}, `${points.length} changement${points.length > 1 ? "s" : ""} relevé${points.length > 1 ? "s" : ""} dans le guide`),
       el("ul", {}, ...points.map((p) => el("li", {}, p.texte + " ", lien(`${a.nouveautes.document}#page=${p.page}`, `p. ${p.page}`)))),
-      el("p", { class: "infos" }, "Relevé automatique des passages surlignés par l'ATIH, qui peut être incomplet.")));
+      el("p", { class: "infos" }, "Relevé automatique des passages surlignés par l'ATIH, qui peut être incomplet ou se tromper : vérifiez la page indiquée avant d'appliquer un changement.")));
   } else if (a.extrait) corps.append(el("p", {}, a.extrait));
   const infos = [s?.theme, a.champs.join(", ")].filter(Boolean);
   if (infos.length) corps.append(el("p", { class: "infos" }, ...infos.map((x) => el("span", {}, x))));

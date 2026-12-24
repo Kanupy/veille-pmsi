@@ -125,7 +125,7 @@ def rediger(lundi_iso, textes, cle, modele):
         print(f"::warning::Relecture de la semaine du {lundi_iso} impossible ({type(e).__name__} : {str(e)[:200]})")
     if not r["resume"] and not r["points_cles"]:
         raise ValueError("rien n'a été confirmé par la relecture")
-    r["resume"] = r["resume"] or "Les points confirmés par la relecture sont listés ci-dessous."
+    r["resume"] = controles.sans_liaison(r["resume"]) or "Les points confirmés par la relecture sont listés ci-dessous."
     return {**r, "modele": modele, "version": config.VERSION_SYNTHESE}
 
 
@@ -158,6 +158,8 @@ def semaines(articles, anciennes, cle, modele, maximum, fin=None, a_refaire=lamb
         s = dict(connues.get(l) or {"lundi": l, "synthese": None, "empreinte": None})
         if s["synthese"]:
             s["synthese"] = nettoyer_ancienne(s["synthese"], pertinents)
+            s["synthese"]["resume"] = controles.sans_liaison(s["synthese"]["resume"])
+            s["synthese"]["actions"] = [x for x in s["synthese"]["actions"] if controles.RE_CONSIGNE.match(x.replace("’", "'"))]
         s["textes"] = [a["id"] for a in sorted(textes, key=lambda a: a["date"], reverse=True)]
         s["en_attente"] = len(en_attente)
         empreinte = _empreinte(pertinents)
