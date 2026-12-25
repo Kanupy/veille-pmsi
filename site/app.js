@@ -109,6 +109,21 @@ function liste(intitule, elements) {
   return elements.length ? [el("h4", {}, intitule), el("ul", {}, ...elements.map((x) => el("li", {}, x)))] : [];
 }
 
+// Passages modifiés d'un guide, tels qu'ils figurent dans le PDF : 【ajouté】, 〖supprimé〗, le reste donne le contexte.
+function passagesGuide({ document: pdf, passages }) {
+  const parPage = new Map();
+  for (const p of passages) parPage.set(p.page, [...(parPage.get(p.page) ?? []), p.texte]);
+  const morceaux = (t) => t.split(/(【[^】]*】|〖[^〗]*〗)/).filter(Boolean).map((m) =>
+    m[0] === "【" ? el("mark", {}, m.slice(1, -1)) : m[0] === "〖" ? el("del", {}, m.slice(1, -1)) : m);
+  const n = parPage.size;
+  return el("details", { class: "changements" },
+    el("summary", {}, `Passages modifiés dans le guide (${n} page${n > 1 ? "s" : ""})`),
+    el("p", { class: "infos legende" }, el("span", {}, "Texte exact du PDF : ", el("mark", {}, "ajouté"), ", ", el("del", {}, "supprimé"),
+      ". La mise en page des tableaux peut être perdue : ouvrez la page pour le contexte.")),
+    ...[...parPage].map(([page, textes]) => el("section", {}, el("h4", {}, lien(`${pdf}#page=${page}`, `Page ${page}`)),
+      ...textes.map((t) => el("p", {}, ...morceaux(t))))));
+}
+
 // Un texte de la semaine : une ligne qui se déplie sur sa synthèse.
 function carteTexte(a) {
   const s = a.synthese;
@@ -120,11 +135,7 @@ function carteTexte(a) {
     corps.append(el("p", {}, s.resume), ...liste("Points clés", s.points_cles), ...liste("À faire", s.actions),
       ...liste("Dates", s.dates.map((d) => `${jour(d.date)} : ${d.objet}`)),
       ...(s.justification ? [el("h4", {}, "Pourquoi ce niveau d'impact"), el("p", {}, s.justification)] : []));
-    const points = a.nouveautes?.points ?? [];
-    if (points.length) corps.append(el("details", { class: "changements" },
-      el("summary", {}, `${points.length} changement${points.length > 1 ? "s" : ""} relevé${points.length > 1 ? "s" : ""} dans le guide`),
-      el("ul", {}, ...points.map((p) => el("li", {}, p.texte + " ", lien(`${a.nouveautes.document}#page=${p.page}`, `p. ${p.page}`)))),
-      el("p", { class: "infos" }, "Relevé automatique des passages surlignés par l'ATIH, qui peut être incomplet ou se tromper : vérifiez la page indiquée avant d'appliquer un changement.")));
+    if (a.nouveautes?.passages?.length) corps.append(passagesGuide(a.nouveautes));
   } else if (a.extrait) corps.append(el("p", {}, a.extrait));
   const infos = [s?.theme, a.champs.join(", ")].filter(Boolean);
   if (infos.length) corps.append(el("p", { class: "infos" }, ...infos.map((x) => el("span", {}, x))));
@@ -234,7 +245,7 @@ function preparer(donnees) {
   for (const a of articles) {
     const s = a.synthese;
     a.index = simplifier([a.titre, a.extrait, a.source, s?.titre_court, s?.resume, s?.theme,
-      ...(s?.points_cles ?? []), ...(s?.actions ?? []), ...(a.nouveautes?.points ?? []).map((p) => p.texte)].filter(Boolean).join(" "));
+      ...(s?.points_cles ?? []), ...(s?.actions ?? []), ...(a.nouveautes?.passages ?? []).map((p) => p.texte.replace(/[【】〖〗]/g, ""))].filter(Boolean).join(" "));
   }
   const options = (nom, valeurs) => form.elements[nom].append(
     ...[...new Set(valeurs.filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr")).map((v) => el("option", { value: v }, v)));
