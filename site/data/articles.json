@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T13:15:32+00:00",
+ "maj": "2026-12-25T04:23:56+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -39,9 +39,15 @@
   {
    "lundi": "2026-12-21",
    "synthese": {
-    "titre": "Radiation du neuromodulateur et ajout des implants cardiaques",
-    "resume": "La HAS partage son avis sur l'inscription d'un acte de séquençage haut débit ciblé en pharmacogénétique psychiatrie et neurologie, conditionné à des situations cliniques précises. Enfin, la Dotation complémentaire qualité urgences 2026 est publiée avec ses résultats basés sur les données 2024-2025, tandis qu'une correction mineure touche le guide méthodologique HAD 2027.",
+    "titre": "Radiation neuromodulateur et ajout implants cardiaques en LPP",
+    "resume": "Une nouvelle indication thérapeutique pour le produit VUTRISIRAN (amylose ATTR-CM) sera facturée à partir du 1er janvier 2027. Les définitions de recueil ont également été élargies pour inclure les séquences et épisodes de soins en HAD et réadaptation, tandis que la HAS partage son avis sur l'inscription d'un acte de séquençage génétique en psychiatrie et neurologie.",
     "points_cles": [
+     {
+      "texte": "Radiation du code 3423161 (neuromodulateur INTERSTIM II) de la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "textes": [
+       "6ca5bf9986ea0ab5"
+      ]
+     },
      {
       "texte": "Ajout du code LPP 3145153 correspondant aux implants cardiaques à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
       "textes": [
@@ -49,21 +55,27 @@
       ]
      },
      {
-      "texte": "La HAS est favorable à l'inscription de l'acte de séquençage haut débit ciblé des panels de gènes pour la pharmacogénétique en psychiatrie et neurologie sous conditions cliniques.",
+      "texte": "Extension de l'indication thérapeutique pour le produit VUTRISIRAN au traitement de l'amylose à transthyrétine chez les patients adultes avec cardiomyopathie, applicable dès le 1er janvier 2027.",
+      "textes": [
+       "80446bb620521f1c"
+      ]
+     },
+     {
+      "texte": "Modification des textes régissant le recueil des données HAD et SMR pour intégrer la notion de « séquences de soins » et d'« épisodes de soins ».",
+      "textes": [
+       "2c76598b27924909"
+      ]
+     },
+     {
+      "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie.",
       "textes": [
        "4682ee6a181f70ae"
       ]
      },
      {
-      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences (DCQ) avec un montant de 88,507 M€ calculé sur les données 2024-2025.",
+      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences basée sur les indicateurs appliqués aux données de 2024 et 2025.",
       "textes": [
        "c6253dbec49a5257"
-      ]
-     },
-     {
-      "texte": "Mise à jour du guide méthodologique HAD 2027 corrigeant deux erreurs typographiques de la version provisoire.",
-      "textes": [
-       "addfcda1c9d983a3"
       ]
      }
     ],
@@ -71,12 +83,13 @@
      "Mettre à jour les nomenclatures et logiciels de facturation pour exclure ce code du remboursement en sus des prestations d'hospitalisation",
      "Mettre à jour le référentiel LPP dans le logiciel de facturation pour inclure le code 3145153",
      "Paramétrer les logiciels de recueil (RSS) pour permettre la saisie du nouveau produit",
-     "Informer les équipes cliniques et codage que les implants cardiaques sont désormais facturables en sus des prestations d'hospitalisation"
+     "Informer les équipes cliniques et codage que les implants cardiaques sont désormais facturables en sus des prestations d'hospitalisation",
+     "Mettre à jour les bases de données des logiciels de facturation pour inclure l'indication ATTR-CM pour le code UCD 3400890028462"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "013cff73756cdb43",
+   "empreinte": "c35e041ad38f1c63",
    "textes": [
     "80446bb620521f1c",
     "2c76598b27924909",
@@ -87,50 +100,63 @@
     "addfcda1c9d983a3",
     "4682ee6a181f70ae"
    ],
-   "en_attente": 3
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-14",
    "synthese": {
-    "titre": "Mises à jour nomenclatures, LPP et enquêtes ATIH",
-    "resume": "Cette semaine, plusieurs textes modifient les règles de codage, de facturation et de recueil des données. La HAS a procédé à de nouvelles inscriptions et désinscriptions sur la Liste des Actes et Prestations (LAP), notamment pour des actes proctologiques, endoscopiques et chirurgicaux spécifiques. Parallèlement, le Ministère lance l'enquête annuelle sur les achats de médicaments et un arrêté modifie la liste des produits pris en charge en sus de l'hospitalisation (radiation d'implants cardiaques/orthopédiques, ajout d'implants mammaires). Enfin, des mises à jour techniques concernent les regroupements GHM pour 2027 liés aux réformes CMD06K.",
+    "titre": "Fin de la pénalité qualité et nouveaux codes LPP",
+    "resume": "La semaine a été marquée par l'adoption du PLFSS 2027 avec des financements jugés insuffisants par les établissements. Parallèlement, le décret abroge la pénalité financière liée aux indicateurs de qualité tout en instaurant un nouveau dispositif de valorisation des données transmises. L'ATIH a publié les guides et nomenclatures pour la campagne PMSI 2027, incluant des mises à jour majeures pour la psychiatrie (remplacement du fichier R3A par le RPSA) et des réformes spécifiques en radiothérapie et dialyse. Enfin, de nouvelles règles encadrent la facturation des implants mammaires et l'enquête ATIH sur les achats de médicaments.",
     "points_cles": [
      {
-      "texte": "La HAS inscrit ou désinscrit plusieurs actes sur la LAP (ex: anuscopie haute résolution, chirurgie endoscopique lombaire PTED, anoplastie muqueuse) avec des conditions d'indication et de formation strictes.",
+      "texte": "Suppression de la pénalité financière liée aux indicateurs de qualité et mise en place d'un nouveau mécanisme de valorisation des données transmises.",
       "textes": [
-       "f7c88083531a9400",
-       "e9f256b920b326ea",
-       "e295ec3d45544761",
-       "a6b41aeef8840520",
-       "9d3753a2875a69cf",
-       "7b613409e98a9e8b",
-       "69784d7b1377f35c"
+       "597dd402237bcca1"
       ]
      },
      {
-      "texte": "Un arrêté modifie la liste des produits pris en charge en sus (LPP) en radiant les implants cardiaques et orthopédiques tout en ajoutant les implants mammaires.",
+      "texte": "L'arrêté du 15 décembre ajoute les implants mammaires (code LPP 3139879) à la liste des produits pris en charge en sus de l'hospitalisation.",
       "textes": [
-       "e13bebfa72947ab5",
        "686c72cdd41cdbbc"
       ]
      },
      {
-      "texte": "Le Ministère lance l'enquête ATIH sur les achats et consommations de médicaments pour 2026 avec transmission des données entre février et mars 2027.",
+      "texte": "Le Guide méthodologique Psychiatrie 2027 est publié en version provisoire avec le remplacement du fichier R3A par le fichier RPSA et l'extension du code M aux dentistes.",
+      "textes": [
+       "991df5fe83668d67"
+      ]
+     },
+     {
+      "texte": "L'enquête ATIH sur les achats et consommations de médicaments concerne les données de l'année 2026 avec une transmission prévue entre février et mars 2027.",
       "textes": [
        "da8804ee4ff47b95"
       ]
      },
      {
-      "texte": "Des modifications des regroupements GHM pour 2027 sont liées aux réformes CMD06K, radiothérapie et dialyse.",
+      "texte": "Les modifications du regroupement GHM pour 2027 concernent la refonte de la nomenclature CMD06K ainsi que les réformes spécifiques radiothérapie et dialyse.",
       "textes": [
-       "10286f7052471c2f"
+       "10286f7052471c2f",
+       "46231e61710d5172"
+      ]
+     },
+     {
+      "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale.",
+      "textes": [
+       "f7c88083531a9400"
       ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Mettre à jour les procédures internes pour cesser d'appliquer la pénalité financière liée aux indicateurs de qualité.",
+     "Vérifier que le système de recueil des données d'activité est conforme aux nouvelles exigences de transmission pour bénéficier de la valorisation.",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3139879",
+     "Vérifier que le logiciel de recueil est paramétré pour produire le fichier RPSA et non plus le R3A",
+     "Préparer la prochaine campagne budgétaire et tarifaire en identifiant les arbitrages nécessaires pour compenser les charges nouvelles (CNRACL, SMIC)"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "90b33413ebcfe14d",
+   "empreinte": "4c60953afedc6144",
    "textes": [
     "d5b4fe0f4e634019",
     "0752e0b36233bebd",
@@ -165,16 +191,16 @@
     "693cef3b9fdce017",
     "46231e61710d5172"
    ],
-   "en_attente": 1
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-07",
    "synthese": {
-    "titre": "Radiations médicaments en sus et mises à jour MAGIC 2027",
-    "resume": "Cette semaine, plusieurs textes modifient le périmètre du tarif en sus hospitalier avec la radiation effective au 1er janvier 2027 de spécialités comme les YTTRIGA, le tocilizumab, le lanadelumab et la zevalin. Parallèlement, l'ATIH impose des mises à jour logicielles critiques pour les transmissions DRUIDES M11 (version MAGIC 5.12.x) et lance la version 2027 du catalogue CSAR pour la réadaptation. Enfin, la HAS enrichit la liste des actes remboursables avec de nouveaux séquençages génétiques ciblés et Sanger.",
+    "titre": "Radiations de médicaments et mises à jour MAGIC 2027",
+    "resume": "Cette semaine, plusieurs textes modifient le périmètre des spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation, avec effet au 1er janvier 2027. Parallèlement, l'ATIH impose la mise à jour obligatoire des versions MAGIC pour les transmissions DRUIDES M11 et publie les guides méthodologiques provisoires pour 2027 (SMR, HAD, MCO). Ces documents introduisent de nouvelles règles de codage, notamment pour le catalogue CSAR, la gestion des épisodes de radiothérapie et la facturation des actes de réadaptation.",
     "points_cles": [
      {
-      "texte": "Radiation effective au 1er janvier 2027 de multiples spécialités pharmaceutiques (YTTRIGA, tocilizumab, lanadelumab, trabectedine, yondelis, besponsa, zevalin) du tarif en sus hospitalier.",
+      "texte": "Radiation de plusieurs spécialités (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) du remboursement en sus des prestations d'hospitalisation.",
       "textes": [
        "cdd5e6b706f41e32",
        "4f06effcc935d6ac",
@@ -183,41 +209,49 @@
       ]
      },
      {
-      "texte": "Mise à jour obligatoire des composants logiciels DRUIDES vers la version MAGIC 5.12.0 (et 5.12.1 pour certains établissements de psychiatrie) et intégration du fichier MRC.",
+      "texte": "Mise à jour obligatoire des logiciels de recueil et facturation vers la version MAGIC 5.12.0 (et 5.12.1 pour certains établissements psychiatriques) avant le M1 2026.",
       "textes": [
        "f90241c5add95c51"
       ]
      },
      {
-      "texte": "Inscription sur la LAP de nouveaux actes de séquençage haut débit ciblé en pharmacogénétique et de séquençage Sanger chez les apparentés pour le dépistage de maladies rares.",
+      "texte": "Le catalogue CSAR remplace le CSARR comme nomenclature de référence obligatoire pour les actes de réadaptation dès le 1er janvier 2027.",
       "textes": [
-       "549aa88342835746",
-       "0f2f3ed0ba160705"
-      ]
-     },
-     {
-      "texte": "Mise en ligne de la version 2027 du catalogue CSAR comme nomenclature de référence obligatoire pour le codage des actes de réadaptation à partir du 1er janvier 2027.",
-      "textes": [
+       "50c2a15d19a43d9b",
        "43a2eb029a60d9b1"
       ]
      },
      {
-      "texte": "Inscription sur la LAP des techniques d'amplification des acides nucléiques (TAAN) pour la prise en charge médicale spécifique des personnes migrantes.",
+      "texte": "Nouvelles règles de codage pour la gestion des RUM sans admission administrative et des épisodes de soins de radiothérapie en MCO.",
       "textes": [
-       "e33f94be9cef50cd"
+       "d69813d3103010c3",
+       "af3b80e14fd8ef25"
       ]
      },
      {
-      "texte": "Publication de documentation centralisée par l'ATIH accompagnant les réformes de financement de la dialyse et de la radiothérapie entrant en vigueur en 2027.",
+      "texte": "Modification du guide méthodologique SMR concernant le calcul du RHA et le remplacement du CSARR par le CSAR pour les soins palliatifs.",
       "textes": [
-       "af3b80e14fd8ef25"
+       "50c2a15d19a43d9b"
+      ]
+     },
+     {
+      "texte": "Nouvelles dispositions de codage en HAD pour les sédations, la douleur et l'association des modes de prise en charge.",
+      "textes": [
+       "f41b9bc09f469480"
       ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Autoriser l'accès au dépôt JFrog Artifactory (https://atih.jfrog.io) sur le port 443 via les dispositifs de sécurité de l'établissement",
+     "Mettre à jour les logiciels de recueil vers la version MAGIC 5.12.0 pour tous les établissements avant le M1 2026",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour exclure les codes UCD 3400894062066 et 3400894062127 du champ 'prise en charge en sus'",
+     "Mettre à jour les listes de médicaments facturables en sus des prestations d'hospitalisation dans le logiciel de facturation",
+     "Mettre à jour les nomenclatures et les règles de facturation pour exclure ces produits du remboursement en sus des prestations d'hospitalisation"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "e0506cdef3aed9fb",
+   "empreinte": "d21e15b97b443bad",
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -240,7 +274,7 @@
     "087b7f3689cd882d",
     "f90241c5add95c51"
    ],
-   "en_attente": 3
+   "en_attente": 0
   },
   {
    "lundi": "2026-11-30",
@@ -425,12 +459,6 @@
     "resume": "La semaine est marquée par des alertes récurrentes sur le déficit structurel des hôpitaux publics, attribué à un sous-financement plutôt qu'à une inefficience. Les fédérations hospitalières demandent un redressement des tarifs et une réforme de l'ONDAM 2027 pour éviter la fragilisation financière. Parallèlement, la HAS valide l'inscription d'une consultation infirmière dédiée au diabète de type 2 sur la liste des actes et prestations.",
     "points_cles": [
      {
-      "texte": "Alerte sur le risque qu'un ONDAM 2027 insuffisant fragilise l'activité, l'investissement et l'accès aux soins face à un sous-financement structurel de 1,7 Md€ RH et 900 M€ énergie.",
-      "textes": [
-       "f8212bea7841c9a1"
-      ]
-     },
-     {
       "texte": "Demande d'abondement de l'ONDAM pour couvrir un manque à gagner de 1,3 Md€ en 2027 via la réintégration de crédits MIGAC, FIR et la restitution du coefficient prudentiel.",
       "textes": [
        "7932daadba43eb54"
@@ -464,10 +492,45 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333535",
    "date": "2026-12-24",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "80446bb620521f1c",
    "ajoute_le": "2026-12-24",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Modification de la liste des spécialités pharmaceutiques prises en charge à l'hôpital",
+    "resume": "Arrêté du 22 décembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-23-6 du code de la sécurité sociale. Cette modification concerne spécifiquement l'extension de l'indication thérapeutique pour le produit VUTRISIRAN (AMVUTTRA) au traitement de l'amylose à transthyrétine chez les patients adultes avec cardiomyopathie. L'arrêté entre en vigueur le 1er janvier 2027.",
+    "points_cles": [
+     "Extension de l'indication du VUTRISIRAN (AMVUTTRA) pour l'amylose ATTR-CM",
+     "Maintien de la prise en charge en sus des prestations d'hospitalisation",
+     "Entrée en vigueur effective au 1er janvier 2027",
+     "Référence à l'article L. 162-23-6 du code de la sécurité sociale"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une mise à jour réglementaire de la nomenclature des produits remboursables en hospitalisation, impactant les facturations futures mais sans changement de principe de prise en charge.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur de la modification de la liste"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les bases de données des logiciels de facturation pour inclure l'indication ATTR-CM pour le code UCD 3400890028462",
+     "Vérifier que les dossiers hospitaliers relatifs à l'amylose ATTR-CM sont codés avec la nouvelle indication avant le 1er janvier 2027",
+     "Informer les équipes de pharmacie et de codage de l'extension d'indication du produit VUTRISIRAN"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 1
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -481,7 +544,42 @@
    ],
    "id": "2c76598b27924909",
    "ajoute_le": "2026-12-24",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Modification des arrêtés relatifs au recueil des données HAD et SMR pour séquences et épisodes",
+    "resume": "Un nouvel arrêté du 21 décembre 2026 modifie les textes régissant le recueil des données d'activité pour l'HAD et les soins de réadaptation. Il intègre désormais la notion de « séquences de soins » et d'« épisodes de soins » aux côtés des séjours hospitaliers dans les définitions du champ de recueil. Ces modifications visent à adapter le périmètre des données transmises pour couvrir les prises en charge continues ou événementielles.",
+    "points_cles": [
+     "Ajout des « séquences de soins » et des « épisodes de soins » au champ de recueil",
+     "Suppression de la mention relative à l'activité d'alternative à la dialyse en centre",
+     "Précision sur le parcours du patient pour les séquences et épisodes",
+     "Remplacement de « catalogue spécifique des actes de rééducation » par « catalogue spécifique des actes de réadaptation »"
+    ],
+    "champs": [
+     "SMR",
+     "HAD"
+    ],
+    "theme": "Recueil et transmission",
+    "importance": "forte",
+    "justification": "Le périmètre des données à recueillir et transmettre est élargi pour inclure les séquences et épisodes, ce qui impacte directement la configuration des logiciels de recueil et le traitement des dossiers.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur des dispositions modifiant les arrêtés de recueil HAD et SMR"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les définitions des champs de recueil pour inclure les séquences et épisodes de soins",
+     "Adapter les paramétrages logiciels pour gérer le parcours patient en séquence ou épisode selon une fréquence calendaire",
+     "Supprimer la gestion des prestations relatives à l'activité d'alternative à la dialyse en centre dans les fichiers de recueil",
+     "Vérifier que les catalogues d'actes utilisés correspondent au nouveau libellé « catalogue spécifique des actes de réadaptation »"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -489,10 +587,37 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333632",
    "date": "2026-12-24",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "SMR"
+   ],
    "id": "156017e489bfe393",
    "ajoute_le": "2026-12-24",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Fixation du plafond des dépenses pour les établissements médico-sociaux en 2026",
+    "resume": "Un nouvel arrêté modifie l'arrêté du 8 juin 2026 afin de fixer l'objectif de dépenses d'assurance maladie et le montant total annuel pour les établissements relevant de l'article L. 314-3-3 du code de l'action sociale et des familles. Pour l'année 2026, ces montants sont arrêtés à 1 088 425 633 €. Ce plafond détermine le calcul des dotations globales, forfaits, prix de journée et tarifs afférents aux prestations.",
+    "points_cles": [
+     "Plafond des dépenses fixé à 1 088 425 633 € pour 2026",
+     "Concerne les établissements de l'article L. 314-3-3 du CASF",
+     "Impact sur le calcul des dotations globales et tarifs"
+    ],
+    "champs": [
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Ce texte définit le montant global qui conditionne la valorisation financière des établissements concernés.",
+    "dates": [],
+    "actions": [
+     "Vérifier que le logiciel de facturation ou de gestion financière intègre bien le plafond de 1 088 425 633 € pour les calculs annuels"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -1514,12 +1639,10 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS favorable à la désinscription de la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus",
-    "resume": "La HAS adopte un avis favorable à la désinscription de la liste des actes et prestations (LAP) relative à la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus. Cette décision, prise le 17 décembre 2026, s'appuie sur un rapport d'évaluation technologique concluant au service rendu insuffisant pour cet acte (code HKCA001). La désinscription est effective à compter de la publication de l'avis au Bulletin officiel de la HAS.",
+    "resume": "La HAS a rendu un avis favorable à la désinscription de la liste des actes et prestations (LAP) concernant la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus. Cette décision, fondée sur le service insuffisant rendu par cette technique, intervient après l'adoption du rapport d'évaluation technologique correspondant.",
     "points_cles": [
-     "Désinscription de la LAP code HKCA001",
-     "Motif : service rendu insuffisant selon le rapport d'évaluation",
-     "Décision du collège de la HAS en date du 17 décembre 2026",
-     "Publication prévue au Bulletin officiel de la HAS"
+     "Avis favorable à la désinscription de la LAP HKCA001",
+     "Décision basée sur le rapport d'évaluation technologique adopté en parallèle"
     ],
     "champs": [
      "MCO"
@@ -1530,7 +1653,12 @@
     "dates": [],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 6,
+     "retirees": 2
+    }
    }
   },
   {
@@ -1835,7 +1963,74 @@
    ],
    "id": "991df5fe83668d67",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide Méthodologique Psychiatrie 2027 : version provisoire et changements majeurs",
+    "resume": "Le Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie pour 2027 est publié en version provisoire le 15 décembre 2026. Il définit les règles de production applicables au 1er janvier 2027, notamment la distinction des RAA selon le statut des professionnels et l'extension du code M aux dentistes. Le fichier R3A est remplacé par le fichier RPSA, et le nombre d'activités éligibles passe à quatre.",
+    "points_cles": [
+     "Le fichier R3A est remplacé par le fichier RPSA",
+     "Les actes des professionnels libéraux ou médecins salariés sont déclarés en activité de ville",
+     "Le code M inclut désormais les chirurgiens-dentistes et le code S les sophrologues",
+     "L'acte de réunion clinique ne s'applique qu'aux établissements pénitentiaires"
+    ],
+    "champs": [
+     "Psychiatrie"
+    ],
+    "theme": "Recueil et transmission",
+    "importance": "forte",
+    "justification": "Ce document modifie les fichiers produits (R3A vers RPSA), les codes de professions et les règles de déclaration des activités, impactant directement le recueil.",
+    "dates": [],
+    "actions": [
+     "Vérifier que le logiciel de recueil est paramétré pour produire le fichier RPSA et non plus le R3A",
+     "Mettre à jour les nomenclatures de professions pour inclure les chirurgiens-dentistes dans le code M et les sophrologues dans le code S",
+     "S'assurer que la déclaration des actes des professionnels libéraux ou médecins salariés est effectuée en activité de ville"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 2
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_m%C3%A9thodologique_PSY_Provisoire_v2027.pdf",
+    "pages": 88,
+    "version": 2,
+    "points": [
+     {
+      "texte": "Pour les établissements anciennement financés par l'objectif quantifié national (ex-OQN), seuls les soins ambulatoires réalisés par des professionnels non médicaux salariés donnent lieu à la production de RAA ; les actes des professionnels libéraux ou médecins salariés sont déclarés au titre de l'activité de ville.",
+      "page": 13
+     },
+     {
+      "texte": "Le recueil des soins ambulatoires dans les établissements visés aux articles d et e de l'article L. 162-22 du code de la sécurité sociale est en cours d'arbitrage, avec une information susceptible d'être modifiée dans une republication.",
+      "page": 13
+     },
+     {
+      "texte": "Le fichier R3A est remplacé par le fichier RPSA dans la liste des fichiers produits par les établissements.",
+      "page": 43
+     },
+     {
+      "texte": "Le nombre de formes d'activités éligibles passe de trois à quatre.",
+      "page": 77
+     },
+     {
+      "texte": "L'acte de réunion clinique ne s'applique qu'aux établissements pénitentiaires visés aux articles L. 162-22 a, b et c du code de la sécurité sociale.",
+      "page": 82
+     },
+     {
+      "texte": "Le code M inclut désormais les professions de médecin, sage-femme et chirurgien-dentiste selon le Code de la santé publique.",
+      "page": 84
+     },
+     {
+      "texte": "Le code S inclut désormais les aides-soignants, socio-esthéticiens, pairs aidants, médiateurs de santé, sophrologues, animateurs et musicothérapeutes.",
+      "page": 85
+     },
+     {
+      "texte": "Le personnel administratif est exclu du recueil car il ne réalise pas de soins.",
+      "page": 85
+     }
+    ]
+   }
   },
   {
    "source": "ATIH",
@@ -1941,12 +2136,12 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS favorable à l'inscription des actes d'amplification des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes",
-    "resume": "La HAS adopte un avis favorable à l'inscription sur la liste des actes et prestations (LAP) des techniques d'amplification des acides nucléiques (TAAN) dans le cadre de la prise en charge médicale des personnes migrantes. Cet avis précise les indications cliniques prioritaires, notamment pour le dépistage de la tuberculose, des IST (chlamydia/gonorrhée), du paludisme chez la femme enceinte et de certaines parasitoses. Il définit également les situations où l'utilisation de ces techniques n'est pas recommandée en première intention.",
+    "resume": "Le collège de la HAS donne un avis favorable à l'inscription sur la liste des actes et prestations (LAP) des actes d'amplification des acides nucléiques (TAAN). Cet avis précise les indications cliniques spécifiques pour le dépistage et le diagnostic chez les personnes migrantes primo-arrivantes, notamment en cas de suspicion de tuberculose, de chlamydiose/gonorrhée ou de paludisme dans certaines conditions. L'avis définit également les situations où la TAAN n'est pas indiquée en première intention (hépatites B et C, syphilis, VIH) ou ne remplace pas le dépistage sérologique systématique.",
     "points_cles": [
-     "Inscription des actes TAAN sur la LAP pour les personnes migrantes",
-     "Indication prioritaire des TAAN pour le dépistage de tuberculose et d'IST chez les primo-arrivants",
-     "Dépistage systématique du paludisme par PCR uniquement en cas de grossesse ou découverte récente",
-     "TAAN non indiquée en première intention pour le VHB, VHC, VIH, syphilis ou tétanos"
+     "Avis favorable à l'inscription des actes TAAN sur la LAP",
+     "Indication en première intention pour la tuberculose et les IST (chlamydia/gonorrhée)",
+     "Dépistage du paludisme par PCR uniquement en cas de grossesse ou découverte récente",
+     "TAAN non indiquée en première intention pour l'hépatite B, C, la syphilis ou le VIH"
     ],
     "champs": [
      "MCO",
@@ -1955,10 +2150,20 @@
     "theme": "Financement et tarifs",
     "importance": "moyenne",
     "justification": "Avis consultatif : rien ne change pour le codage ni la facturation tant qu'une décision n'est pas publiée au Journal officiel.",
-    "dates": [],
+    "dates": [
+     {
+      "date": "2026-12-14",
+      "objet": "Date de mise en ligne du document"
+     }
+    ],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 8,
+     "retirees": 0
+    }
    }
   },
   {
@@ -1975,23 +2180,27 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS favorable à l'inscription de l'acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la fluorocholine couplée à une…",
-    "resume": "La HAS valide l'inscription de l'acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la fluorocholine couplée à une tomodensitométrie sans contraste iodé sur la liste des actes et prestations (LAP). Cet acte, réservé au bilan de localisation préopératoire en première ou deuxième ligne pour l'hyperparathyroïdie primaire, remplace partiellement la scintigraphie au MIBI. L'acte ne doit pas être utilisé pour le diagnostic biologique ni pour poser l'indication chirurgicale.",
+    "resume": "Le collège de la Haute Autorité de santé a rendu un avis favorable le 10 décembre 2026 pour l'inscription sur la liste des actes et prestations (LAP) de la tomographie par émission de positons (TEP) des glandes parathyroïdes à la fluorocholine couplée à une tomodensitométrie sans contraste iodé. Cet acte, destiné au bilan de localisation préopératoire en hyperparathyroïdie primaire, complète la stratégie diagnostique existante basée sur la scintigraphie au MIBI. L'inscription s'applique aux patients éligibles à une chirurgie sans antécédent parathyroïdien, dans le cadre d'un usage strictement diagnostique.",
     "points_cles": [
-     "Inscription favorable de l'acte TEP-TDM fluorocholine à la LAP",
-     "Utilisation exclusive en bilan de localisation préopératoire d'une chirurgie mini-invasive",
-     "Remplacement partiel de la scintigraphie au MIBI (KDQL001) sans radiation d'actes existants",
-     "Population cible estimée à environ 18 000 patients par an"
+     "Avis favorable de la HAS pour l'inscription en CCAM de la TEP-TDM fluorocholine",
+     "Indication : bilan de localisation préopératoire en hyperparathyroïdie primaire avérée",
+     "Usage exclusif diagnostique, non pour le diagnostic biologique ni l'indication chirurgicale"
     ],
     "champs": [
      "MCO"
     ],
-    "theme": "Financement et tarifs",
+    "theme": "Codage et nomenclatures",
     "importance": "moyenne",
     "justification": "Avis consultatif : rien ne change pour le codage ni la facturation tant qu'une décision n'est pas publiée au Journal officiel.",
     "dates": [],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 7,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2086,12 +2295,11 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS favorable à l'inscription de l'acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez les apparentés lors du…",
-    "resume": "La HAS inscrit à la liste des actes et prestations (LAP) l'acte de séquençage par méthode de Sanger pour le dépistage chez les apparentés, suite à un diagnostic préalable de maladie rare. Cet avis valide le recours à cette technique moins coûteuse que le séquençage haut débit ciblé lorsque le variant génétique est déjà identifié. L'inscription s'applique aux indications post-natales remboursables où le SHD a déjà été validé.",
+    "resume": "Le collège de la Haute Autorité de santé donne un avis favorable à l'inscription sur la liste des actes et prestations (LAP) de l'acte de séquençage par méthode de Sanger. Cet acte concerne la recherche d'altérations génétiques identifiées chez le patient index au sein des personnes apparentées lors du diagnostic de maladies rares post-natales. Il s'applique aux indications déjà couvertes par le séquençage haut débit ciblé (SHD) pour lesquelles une altération a été préalablement identifiée.",
     "points_cles": [
-     "Inscription au tarif du séquençage Sanger pour les apparentés",
-     "Condition préalable : identification d'un variant par séquençage haut débit ciblé (SHD)",
-     "Indications concernées : cardiomyopathies, amino-acidopathies, surcharges en fer, etc.",
-     "Objectif : évaluation du risque génétique et mise en place de mesures de prévention"
+     "Avis favorable à l'inscription du séquençage Sanger sur la LAP",
+     "Concerne les apparentés de patients index avec altération génétique identifiée par SHD",
+     "Remboursement conditionné au niveau III (SA et ASA)"
     ],
     "champs": [
      "MCO",
@@ -2103,7 +2311,12 @@
     "dates": [],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 7,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2117,7 +2330,80 @@
    ],
    "id": "f41b9bc09f469480",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide méthodologique HAD 2027 : nouvelles règles de codage et de recueil",
+    "resume": "L'ATIH publie la version provisoire du Guide méthodologique applicable au 1er janvier 2027 pour les recueils d'information standardisés en hospitalisation à domicile. Ce document introduit des modifications spécifiques concernant le codage des sédations, les actes de traitement de la douleur et l'association des modes de prise en charge (MP). Des conditions strictes sont également définies pour la surveillance médicale et la fin de vie.",
+    "points_cles": [
+     "Codage en DA requis pour les actes de traitement de la douleur figurant dans la CCAM",
+     "Nouveau code applicable à partir du 1er janvier 2027 pour les situations à risque de détérioration clinique",
+     "Conditions d'association des MP30, MP14 et MP09 liées ou non au MPP",
+     "Possibilité de réaliser une partie de la surveillance médicale à distance via la télémédecine"
+    ],
+    "champs": [
+     "HAD"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Ce guide modifie directement les règles de codage (DA, MP) et les conditions de recueil applicables dès le 1er janvier 2027.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur des nouvelles règles de codage et de recueil"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les nomenclatures locales pour intégrer le nouveau code de prise en charge de situations à risque de détérioration clinique",
+     "Vérifier la configuration des logiciels de recueil pour permettre l'association conditionnelle des MP30, MP14 et MP09",
+     "Former les équipes aux nouvelles règles de codage des sédations profondes et palliatives en DA",
+     "Adapter les protocoles de surveillance médicale pour inclure les modalités de télémédecine autorisées"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 0
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_HAD_2027_provisoire_V2.pdf",
+    "pages": 151,
+    "version": 2,
+    "points": [
+     {
+      "texte": "Si le patient nécessite une sédation profonde maintenue jusqu'au décès ou une sédation palliative, ces modalités sont codées en DA dans la séquence correspondante.",
+      "page": 98
+     },
+     {
+      "texte": "Le codage en DA (Acte) est requis pour les actes de traitement de la douleur figurant dans la CCAM, quel que soit le lieu de réalisation.",
+      "page": 98
+     },
+     {
+      "texte": "En cas de fin de vie (5 derniers jours), la prise en charge implique un ajustement quotidien des médicaments et l'intervention d'au moins 2 personnels dont un professionnel de santé.",
+      "page": 99
+     },
+     {
+      "texte": "L'association du MP30 avec le MP14 (Soins de nursing lourds) est possible uniquement si les soins ne sont pas liés au MPP.",
+      "page": 126
+     },
+     {
+      "texte": "Le MP30 nécessite une prise en charge minimum incluant un passage infirmier quotidien et une coordination des soins 24h/24.",
+      "page": 126
+     },
+     {
+      "texte": "L'association du MP30 avec le MP09 (Pansements complexes) n'est possible que si le problème de santé n'est pas lié au MPP.",
+      "page": 126
+     },
+     {
+      "texte": "La surveillance médicale peut être réalisée en partie à distance dans le cadre de la télémédecine.",
+      "page": 127
+     },
+     {
+      "texte": "Le code Prise en charge de situations à risque de détérioration clinique est applicable à partir du 1er janvier 2027.",
+      "page": 137
+     }
+    ]
+   }
   },
   {
    "source": "ATIH",
@@ -2130,7 +2416,186 @@
    ],
    "id": "d69813d3103010c3",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide méthodologique MCO 2027 : nouvelles règles de codage et de recueil",
+    "resume": "Le guide provisoire publié le 10 décembre 2026 définit les modalités de production des informations pour l'activité médicale applicable au 1er janvier 2027. Il introduit des changements majeurs concernant la génération des RUM sans admission administrative, la gestion des épisodes de soins de radiothérapie et de dialyse chronique, ainsi que le remplacement de certains codes CIM-10 (Z51.02).",
+    "points_cles": [
+     "Production d'un RUM sans admission administrative pour chimiothérapie, transfusion, oxygénothérapie hyperbare, aphérèses, séquences de dialyse et radiothérapie.",
+     "Remplacement des codes Z51.00 et Z51.01 par le code Z51.02 pour les diagnostics principaux des épisodes de soins de radiothérapie à partir du 1er janvier 2027.",
+     "Recueil de l'activité de dialyse chronique par séquences hebdomadaires (RSS) et gestion spécifique des transitions techniques ou changements d'unité médicale."
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Ce texte modifie directement les règles de codage (nouveaux codes, nouvelles unités médicales) et le processus de recueil des données, impactant la facturation et le groupage.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur des nouvelles règles de codage (Z51.02, RSS pour dialyse chronique, RUM sans admission)."
+     }
+    ],
+    "actions": [
+     "Mettre à jour les nomenclatures et les logiciels de recueil pour intégrer le code Z51.02 et la gestion des séquences hebdomadaires de dialyse.",
+     "Former les équipes aux nouvelles règles de codage des épisodes de radiothérapie (monoRUM, gestion des transitions techniques avec code ZZMP827) et à la distinction entre activité libérale et hospitalisation.",
+     "Vérifier que les logiciels de groupage appliquent correctement les règles de précédence pour la typologie de prise en charge (entraînement ou chronique) et les modalités autorisées."
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 2
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20m%C3%A9thodologique%20MCO%202027%20VersionProvisoire.pdf",
+    "pages": 173,
+    "version": 2,
+    "points": [
+     {
+      "texte": "Les séances de chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sanguines produisent un RUM même sans admission administrative.",
+      "page": 14
+     },
+     {
+      "texte": "Les séquences de dialyse et épisodes de soins de radiothérapie produisent un ou plusieurs RUM même sans admission administrative.",
+      "page": 14
+     },
+     {
+      "texte": "Le nombre de séances doit être renseigné uniquement si le motif d'admission est une séance ; il ne s'applique pas aux séquences ou épisodes de soins.",
+      "page": 26
+     },
+     {
+      "texte": "Pour les actes de dialyse, la date saisie dans le RUM est celle du début de l'acte (et non plus seulement la fin).",
+      "page": 29
+     },
+     {
+      "texte": "La production d'un RUM est possible pour plusieurs séquences ou épisodes de soins utilisant un numéro de séjour unique.",
+      "page": 47
+     },
+     {
+      "texte": "Le codage de la date de fin d'acte est obligatoire pour l'ensemble des actes, y compris certains actes de dialyse où les horaires sont également requis.",
+      "page": 80
+     },
+     {
+      "texte": "Le code Z51.02 remplace les codes Z51.00 et Z51.01 pour coder le diagnostic principal des épisodes de soins de radiothérapie à partir du 1er janvier 2027.",
+      "page": 107
+     },
+     {
+      "texte": "Le code Z51.01 s'applique aux résumés standardisés de radiothérapie réalisés en hospitalisation pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
+      "page": 107
+     },
+     {
+      "texte": "Le code Z51.00 s'applique aux résumés standardisés de préparation (ou d'hospitalisation) pour radiothérapie pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
+      "page": 107
+     },
+     {
+      "texte": "Le code Z92.3 n'est justifié en DA dans les séjours et épisodes de soins de radiothérapie que si un recoupement des faisceaux existe, une dose cumulée doit être calculée, ou si l'irradiation cible un organe déjà irradié.",
+      "page": 110
+     },
+     {
+      "texte": "Depuis le 1er janvier 2027, les activités d'épuration extrarénale et de radiothérapie sont recueillies à la séquence ou à l'épisode de soins, et non plus à la séance.",
+      "page": 150
+     },
+     {
+      "texte": "Lorsque la préparation et l'irradiation ont lieu dans la même hospitalisation, on produit un RSS unique contenant les actes de préparation et d'irradiation, au lieu de produire un RSP.",
+      "page": 154
+     },
+     {
+      "texte": "À compter du 1er janvier 2027, l'activité de dialyse chronique est décrite au moyen de RSS de séquences hebdomadaires.",
+      "page": 158
+     },
+     {
+      "texte": "Pour un patient donné, un RSS de dialyse chronique est constitué pour chaque semaine calendaire et pour chaque établissement dans lequel la prise en charge est réalisée.",
+      "page": 158
+     },
+     {
+      "texte": "Un changement d'unité médicale au cours d'une séquence de dialyse entraîne la production d'un nouveau RUM, même si les modalités de dialyse sont identiques.",
+      "page": 158
+     },
+     {
+      "texte": "Un changement de modalité autorisée au cours de la semaine entraîne la production d'un nouveau RUM au sein du même RSS.",
+      "page": 159
+     },
+     {
+      "texte": "Les unités RSS de séquence hebdomadaire de dialyse chronique sont réservées à l'insuffisance rénale chronique ; les prises en charge pour insuffisance rénale aiguë relèvent d'autres unités médicales.",
+      "page": 159
+     },
+     {
+      "texte": "Le diagnostic principal codé Z49.3 est 'Prise en charge forfaitisée de dialyse' ; l'insuffisance rénale chronique est un diagnostic relié.",
+      "page": 159
+     },
+     {
+      "texte": "La situation de transition (changement programmé de technique) se code par le diagnostic associé Z49.5, valable jusqu'à 6 semaines maximum.",
+      "page": 159
+     },
+     {
+      "texte": "La situation de repli (séquences de dialyse chronique en centre pendant hospitalisation complète) se code par le diagnostic associé Z49.4, valable jusqu'à 8 semaines maximum.",
+      "page": 159
+     },
+     {
+      "texte": "Si la dialyse à domicile nécessite l'intervention d'un infirmier, elle se code par le diagnostic associé Z76.880.",
+      "page": 159
+     },
+     {
+      "texte": "Pour les actes de dialyse chronique hors dialyse péritonéale, les horaires de début et de fin sont obligatoirement renseignés.",
+      "page": 160
+     },
+     {
+      "texte": "Aux fins de groupage et facturation, la typologie de prise en charge (entraînement ou chronique), la technique, la modalité autorisée, l'horaire et la complétude déterminent le résultat selon des règles de précédence strictes.",
+      "page": 161
+     },
+     {
+      "texte": "Le motif d'un traitement correspond à la situation clinique justifiant le traitement lors de la RCP (cancer, tumeur, symptôme ou pathologie non tumorale).",
+      "page": 162
+     },
+     {
+      "texte": "Les lésions multiples dans un même organe constituent un seul motif, sauf si elles concernent des organes paires atteints des deux côtés (deux épisodes distincts).",
+      "page": 162
+     },
+     {
+      "texte": "L'irradiation des aires ganglionnaires se rattache au motif de la tumeur traitée sauf si elle est la seule irradiation réalisée (ex: en complément de chirurgie), auquel cas c'est un épisode distinct.",
+      "page": 162
+     },
+     {
+      "texte": "L'apparition d'une nouvelle tumeur du même type ou la réapparition des symptômes après un épisode justifient un nouveau motif et un nouvel épisode de soins.",
+      "page": 162
+     },
+     {
+      "texte": "Un RSS d'épisode de radiothérapie ne peut comporter qu'un seul RUM (monoRUM) correspondant à l'unité médicale du traitement.",
+      "page": 163
+     },
+     {
+      "texte": "Les dates du RSS d'épisode de radiothérapie délimitent la période des prises en charge (qui peuvent être discontinues) et ne décrivent pas une présence continue dans l'établissement.",
+      "page": 163
+     },
+     {
+      "texte": "Pour la transition 2026-2027, seuls les traitements de radiothérapie démarrant le 1er janvier 2027 sont des épisodes de soins. Les traitements commencés en 2026 et se poursuivant en 2027 restent des RSP clôturés à la fin du traitement.",
+      "page": 165
+     },
+     {
+      "texte": "En cas de panne ou maintenance nécessitant un changement de technique, il ne faut pas considérer qu'un nouvel épisode a démarré et ne pas produire un nouveau RSS d'épisode de soins.",
+      "page": 165
+     },
+     {
+      "texte": "Lors d'un changement de technique suite à une panne, codez l'acte ZZMP827 de reprise de préparation au lieu de l'acte de préparation de la seconde technique.",
+      "page": 165
+     },
+     {
+      "texte": "Pour l'irradiation cutanée superficielle, un unique RSS est produit quel que soit le nombre de lésions, avec valorisation d'un forfait par tumeur traitée.",
+      "page": 165
+     },
+     {
+      "texte": "Les épisodes de soins correspondant à une activité libérale à l'hôpital nécessitent la production de RSS d'épisodes de soins.",
+      "page": 165
+     },
+     {
+      "texte": "Pour l'activité libérale à l'hôpital, le séjour est non facturable à l'assurance maladie (motif 'activité libérale') et les professionnels facturent directement via les codes NGAP.",
+      "page": 166
+     }
+    ]
+   }
   },
   {
    "source": "ATIH",
@@ -2240,7 +2705,72 @@
    ],
    "id": "50c2a15d19a43d9b",
    "ajoute_le": "2026-12-18",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Guide méthodologique SMR 2027 : version provisoire publiée par l'ATIH",
+    "resume": "Guide Méthodologique SMR 2027 : Version provisoire. Ce document détaille les évolutions par rapport à la version 2026, notamment concernant le calcul du RHA, la gestion des journées calendaires transannuelles et le codage des modalités collectives. Le catalogue spécifique des actes de réadaptation (CSAR) remplace désormais le CSARR pour les soins palliatifs.",
+    "points_cles": [
+     "Le nombre de jours entre la réalisation de l'acte et sa prise en compte est intégré au RHA",
+     "Une année PMSI SMR peut contenir des journées d'une autre année",
+     "Les modalités collectives et pluriprofessionnelles sont renseignées dans le codage des actes",
+     "Le CSAR remplace le CSARR pour les soins palliatifs jusqu'au 27 juin 2027"
+    ],
+    "champs": [
+     "SMR"
+    ],
+    "theme": "Codage et nomenclatures",
+    "importance": "forte",
+    "justification": "Ce guide définit les règles de codage et de production des données SMR dont la non-respect pourrait impacter la facturation et le groupage.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Entrée en vigueur du nouveau guide méthodologique"
+     },
+     {
+      "date": "2027-06-27",
+      "objet": "Fin de la facturation avec le CSARR pour les soins palliatifs"
+     }
+    ],
+    "actions": [
+     "Prendre connaissance des modifications du guide par rapport à la version 2026 (surlignées en jaune)",
+     "Adapter les processus de codage pour intégrer le nombre de jours entre la réalisation de l'acte et sa prise en compte dans le RHA",
+     "Mettre à jour les règles de codage pour inclure les modalités collectives et pluriprofessionnelles",
+     "Préparer la transition du CSARR vers le CSAR pour les activités de soins palliatifs d'ici juin 2027"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 14,
+     "retirees": 1
+    }
+   },
+   "nouveautes": {
+    "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20M%C3%A9thodologique%20SMR%202027%20provisoire%20V1.pdf",
+    "pages": 117,
+    "version": 2,
+    "points": [
+     {
+      "texte": "Le nombre de jours entre la date de réalisation de l'acte CSAR ou de l'acte CCAM est pris en compte dans le RHA.",
+      "page": 28
+     },
+     {
+      "texte": "Une année PMSI SMR peut contenir des journées calendaires d'une autre année.",
+      "page": 40
+     },
+     {
+      "texte": "Les modalités collectives et pluriprofessionnelles sont désormais renseignées dans le codage des actes.",
+      "page": 53
+     },
+     {
+      "texte": "Les règles de codage des actes CSAR sont détaillées dans le Guide de lecture et de codage du Catalogue spécifique des actes de réadaptation.",
+      "page": 53
+     },
+     {
+      "texte": "Le catalogue spécifique des actes de réadaptation (CSAR) remplace le CSARR pour les soins palliatifs et la facturation jusqu'au 27 juin 2027.",
+      "page": 54
+     }
+    ]
+   }
   },
   {
    "source": "ATIH",
@@ -2387,20 +2917,20 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Radiation de la prise en charge en sus pour les spécialités YTTRIGA",
-    "resume": "Un arrêté du 3 décembre 2026 radiationne des spécialités pharmaceutiques (YTTRIGA) de la liste des médicaments facturables en sus des prestations d'hospitalisation. Cette mesure s'applique à l'ensemble des indications de ces produits, suite à un avis de la commission de la transparence datant de 2014. L'entrée en vigueur de cette radiation est prévue au 1er janvier 2027.",
+    "titre_court": "",
+    "resume": "Un arrêté du 3 décembre 2026 radie des spécialités à base d'yttrium (YTTRIGA) de la liste des médicaments remboursables en sus des prestations d'hospitalisation. Cette mesure s'applique aux indications considérées suite à un avis de la commission de la transparence datant de 2014. L'entrée en vigueur de cette radiation est fixée au 1er janvier 2027.",
     "points_cles": [
-     "Radiation de YTTRIGA (flacon 10ml et 3ml) de la liste des spécialités prises en charge en sus",
-     "Motif : impossibilité d'évaluer le service médical rendu comparé à YTRACIS®",
-     "Entrée en vigueur au 1er janvier 2027",
-     "Impact sur la facturation hospitalière pour les indications concernées"
+     "Radiation des spécialités YTTRIGA (codes UCD 3400894062066 et 3400894062127) de la liste L. 162-22-7",
+     "Entrée en vigueur effective le 1er janvier 2027",
+     "Mesure basée sur l'avis de la commission de la transparence du 3 décembre 2014",
+     "Impact uniquement sur les séjours d'hospitalisation (prise en charge en sus)"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "La radiation modifie directement le mode de facturation des séjours concernés, passant d'une prise en charge en sus à une gestion selon les règles générales.",
+    "justification": "Cet arrêté modifie directement la facturation des médicaments radiopharmaceutiques utilisés en oncologie nucléaire, impactant les recettes hospitalières liées aux séjours d'hospitalisation.",
     "dates": [
      {
       "date": "2027-01-01",
@@ -2408,11 +2938,16 @@
      }
     ],
     "actions": [
-     "Mettre à jour les règles de facturation pour exclure le tarif en sus des spécialités YTTRIGA à partir du 1er janvier 2027",
-     "Vérifier les dossiers en cours et ceux futurs pour s'assurer que la prise en charge en sus n'est plus appliquée aux produits radiés",
-     "Informer les équipes de codage et de facturation des codes UCD concernés (3400894062066 et 3400894062127) désormais non éligibles au tarif en sus"
+     "Mettre à jour les nomenclatures et logiciels de facturation pour exclure les codes UCD 3400894062066 et 3400894062127 du champ 'prise en charge en sus'",
+     "Vérifier que le recueil des données ne génère plus de prestations facturables en sus pour ces spécialités à partir du 1er janvier 2027",
+     "Informer les services d'oncologie nucléaire et de pharmacie hospitalière de la fin du remboursement en sus de ces produits"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2429,25 +2964,30 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Publication des référentiels de coûts ENC MCO 2024 par l'ATIH",
-    "resume": "L'ATIH a publié les référentiels de coûts 2024 pour l'activité MCO, calculés à partir d'un échantillon d'établissements participant à l'étude nationale de coûts (ENC). Ces données sont redressées via le PMSI et accessibles sur le nouveau site Data Essentiel qui remplace ScanSanté. Elles permettent de consulter les coûts moyens par GHM/GHS ainsi que les postes de coût agrégés.",
+    "resume": "L'ATIH a publié les référentiels de coûts 2024 pour l'activité MCO, calculés à partir d'un échantillon d'établissements participant à l'étude nationale de coûts (ENC). Ces données sont redressées via le PMSI et accessibles sur le nouveau site Data Essentiel qui remplace ScanSanté. Le portail propose une visualisation des coûts moyens par séjour et des jeux de données détaillés par GHM/GHS.",
     "points_cles": [
      "Publication des référentiels de coûts ENC MCO 2024",
      "Données redressées grâce au PMSI",
      "Accès via le nouveau site Data Essentiel remplaçant ScanSanté",
-     "Disponibilité des coûts moyens par GHM/GHS et postes détaillés"
+     "Visualisation et jeux de données disponibles par type de prise en charge"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "moyenne",
-    "justification": "Ces données servent de base pour l'analyse des coûts et le financement mais ne modifient pas directement les règles de codage ou de facturation en cours.",
+    "justification": "Ces référentiels sont des outils d'information pour la gestion des coûts et le pilotage financier, sans impact immédiat sur les règles de codage ou de facturation.",
     "dates": [],
     "actions": [
      "Accéder aux données de visualisation sur le site Data Essentiel",
-     "Télécharger les jeux de données complets pour analyse interne"
+     "Télécharger les jeux de données détaillés par GHM/GHS"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2465,11 +3005,12 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS sur l'inscription de l'acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs,…",
-    "resume": "Le collège de la Haute Autorité de santé a rendu un avis favorable à l'inscription d'un nouvel acte médical sur la liste des prestations remboursables. Cet acte concerne le séquençage haut débit ciblé des panels de gènes en pharmacogénétique pour les traitements immunomodulateurs, immunosuppresseurs et anti-infectieux. La décision vise à encadrer le remboursement de cette prestation spécifique.",
+    "resume": "Le collège de la Haute Autorité de santé a rendu un avis concernant l'inscription sur la liste des actes et prestations d'un nouveau séquençage génétique. Cet acte porte sur le séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs et anti-infectieux. Il s'agit d'une procédure d'avis et non d'une décision d'inscription définitive.",
     "points_cles": [
-     "Avis du collège de la HAS relatif à l'inscription d'un nouvel acte",
-     "L'acte concerne le séquençage haut débit ciblé des panels de gènes",
-     "Champ d'application : pharmacogénétique des traitements immunomodulateurs, immunosuppresseurs et anti-infectieux"
+     "Avis du collège de la HAS sur un nouvel acte médical",
+     "Acte concerné : séquençage haut débit ciblé des panels de gènes",
+     "Champ d'application : pharmacogénétique des traitements immunomodulateurs, immunosuppresseurs et anti-infectieux",
+     "Procédure en cours d'examen (avis favorable à l'inscription potentielle)"
     ],
     "champs": [
      "SMR"
@@ -2480,7 +3021,12 @@
     "dates": [],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 7,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2497,20 +3043,19 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Radiation de spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation",
-    "resume": "Un arrêté du 3 décembre 2026 modifie la liste des médicaments remboursables en plus de l'hospitalisation. Des spécialités (tocilizumab ROACTEMRA et lanadelumab TAKHZYRO) sont radiées car elles ne sont pas administrées majoritairement à l'hôpital. Cette mesure prend effet au 1er janvier 2027.",
+    "resume": "Un arrêté du 3 décembre 2026 modifie la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation. Trois médicaments (tocilizumab ROACTEMRA et des présentations de lanadelumab TAKHZYRO) sont radiés car ils ne sont pas administrés majoritairement au cours d'une hospitalisation. Cette radiation prend effet à compter du 1er janvier 2027.",
     "points_cles": [
-     "Radiation de spécialités pharmaceutiques de la liste des produits facturables en sus",
-     "Critère d'exclusion : administration non majoritaire au cours d'une hospitalisation",
-     "Entrée en vigueur le 1er janvier 2027",
-     "Concernant les médicaments tocilizumab et lanadelumab",
-     "Impact sur la facturation des séjours d'hospitalisation pour ces indications"
+     "Radiation de spécialités pharmaceutiques de la liste L. 162-22-7 du CSS",
+     "Motif : administration non majoritaire au cours d'une hospitalisation",
+     "Produits concernés : tocilizumab (ROACTEMRA) et lanadelumab (TAKHZYRO)",
+     "Entrée en vigueur le 1er janvier 2027"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Cet arrêté modifie directement les recettes de l'établissement en retirant le droit à la facturation en sus pour des produits spécifiques.",
+    "justification": "Cet arrêté impacte directement la facturation des médicaments administrés en hospitalisation et les recettes associées.",
     "dates": [
      {
       "date": "2027-01-01",
@@ -2518,11 +3063,16 @@
      }
     ],
     "actions": [
-     "Mettre à jour les nomenclatures et règles de facturation pour exclure ces produits du tarif hospitalier en sus",
-     "Vérifier les prescriptions et administrations de tocilizumab et lanadelumab pour s'assurer qu'elles ne relèvent plus du remboursement en sus",
-     "Ajuster les processus de codage et de validation des séjours concernés avant le 1er janvier 2027"
+     "Mettre à jour les listes de médicaments facturables en sus des prestations d'hospitalisation dans le logiciel de facturation",
+     "Informer les services cliniques et pharmacie hospitalière de la radiation du tocilizumab ROACTEMRA et du lanadelumab TAKHZYRO",
+     "Vérifier que les prescriptions de ces spécialités ne sont plus codées avec les codes UCD concernés pour la facturation en sus"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2539,30 +3089,31 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Radiation de la liste des spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation",
-    "resume": "Un arrêté du 3 décembre 2026 modifie la liste des médicaments remboursables en plus de l'hospitalisation. Cette radiation concerne des spécialités dont la prise en charge est motivée par l'absence d'amélioration du service médical rendu ou l'existence de comparateurs déjà inscrits sur la liste. L'entrée en vigueur de ces dispositions est fixée au 1er janvier 2027.",
+    "resume": "Un arrêté du 3 décembre 2026 modifie la liste des spécialités pharmaceutiques éligibles au remboursement en sus des prestations d'hospitalisation. Cette radiation concerne des spécialités, notamment de la trabectedine et de l'inotuzumab ozogamicine, au motif de l'absence d'amélioration du service médical rendu ou de l'absence d'inscription de leurs comparateurs pertinents. L'entrée en vigueur de ces dispositions est fixée au 1er janvier 2027.",
     "points_cles": [
-     "Radiation de spécialités pharmaceutiques (trabectedine, yondelis, besponsa)",
-     "Motif : absence d'amélioration du service médical rendu ou présence de comparateurs",
-     "Entrée en vigueur au 1er janvier 2027",
-     "Impact sur la facturation des prestations d'hospitalisation"
+     "Motif : absence d'amélioration du service médical rendu ou absence de comparateurs inscrits sur la liste",
+     "Entrée en vigueur effective le 1er janvier 2027",
+     "Concerne les médicaments en perfusion (trabectedine, inotuzumab ozogamicine)",
+     "Impact direct sur la facturation des séjours d'hospitalisation"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Cet arrêté modifie directement les recettes de l'établissement en retirant le remboursement de certaines spécialités à usage hospitalier.",
-    "dates": [
-     {
-      "date": "2027-01-01",
-      "objet": "Entrée en vigueur de la radiation des treize spécialités mentionnées en annexe."
-     }
-    ],
+    "justification": "Cet arrêté modifie directement les règles de facturation en retirant l'éligibilité au remboursement spécifique pour plusieurs spécialités onco-hématologiques.",
+    "dates": [],
     "actions": [
-     "Mettre à jour les listes de médicaments facturables dans le logiciel de facturation hospitalière.",
-     "Vérifier que les prescriptions et facturations des spécialités radiées (trabectedine, yondelis, besponsa) ne sont plus générées après le 1er janvier 2027."
+     "Mettre à jour les nomenclatures et les règles de facturation pour exclure ces produits du remboursement en sus des prestations d'hospitalisation",
+     "Prévenir les services cliniques et pharmaceutiques concernés de l'arrêt de la prescription ou de la facturation en sus à partir du 1er janvier 2027",
+     "Vérifier que les logiciels de recueil et de facturation intègrent cette radiation avant le début d'année 2027"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 14,
+     "retirees": 3
+    }
    }
   },
   {
@@ -2576,22 +3127,26 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "",
-    "resume": "Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU. Ces documents sont disponibles au format CSV et XLSX pour la période M11. Il s'agit d'une information de veille concernant les nomenclatures médicamenteuses.",
+    "titre_court": "Mise à jour des référentiels AAP AAC MEDATU pour le M11",
+    "resume": "Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU. Ces documents sont disponibles au format CSV et XLSX. Ils concernent spécifiquement la période du M11.",
     "points_cles": [
-     "Mise à jour des référentiels AAP, AAC et CPC",
-     "Formats disponibles : CSV et XLSX"
+     "Mise à jour des référentiels AAP, AAC et MEDATU",
+     "Disponibilité des fichiers en formats CSV et XLSX"
     ],
     "champs": [],
     "theme": "Codage et nomenclatures",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une mise à jour technique des référentiels sans impact immédiat sur le contrôle ou la facturation des séjours en cours.",
+    "justification": "Il s'agit d'une information à connaître pour la mise à jour des outils de codage et de recueil.",
     "dates": [],
     "actions": [
-     "Télécharger les fichiers CSV et XLSX mis à jour sur le site de l'ATIH",
-     "Intégrer les nouvelles listes de médicaments dans les logiciels de codage"
+     "Télécharger les référentiels mis à jour au format CSV ou XLSX"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 2
+    }
    }
   },
   {
@@ -2611,12 +3166,12 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Mise à jour obligatoire des versions MAGIC pour les transmissions DRUIDES M11 2026",
-    "resume": "L'ATIH informe que la transmission DRUIDES M11 2026 nécessite l'utilisation de composants logiciels distribués via le dépôt sécurisé JFrog Artifactory. À partir du M1 2026, les transmissions LAMDA-HAD et HTNM doivent impérativement utiliser la version MAGIC 5.12.0, tandis que la version 5.12.1 sera obligatoire pour certains établissements de psychiatrie à compter du M3 2026. Le fichier MRC (MCO) est désormais intégré dans DRUIDES depuis juillet 2026.",
+    "resume": "L'ATIH informe que la transmission DRUIDES M11 2026 nécessite l'utilisation de composants logiciels distribués via le dépôt sécurisé JFrog Artifactory. À partir du M1 2026, les transmissions LAMDA-HAD et HTNM doivent impérativement utiliser la version MAGIC 5.12.0, tandis que les établissements psychiatriques Ex DAF devront passer à la version 5.12.1 dès le M3 2026 pour corriger un bug de chainage. Le fichier MRC (MCO) est désormais intégré dans DRUIDES et la période S1 2026 est ouverte.",
     "points_cles": [
-     "Transmission DRUIDES via JFrog Artifactory sécurisée",
-     "Version MAGIC 5.12.0 obligatoire dès M1 2026 pour LAMDA-HAD et HTNM",
-     "Version MAGIC 5.12.1 requise pour la psychiatrie Ex DAF à partir de M3 2026",
-     "Intégration du fichier MRC (MCO) dans DRUIDES depuis juillet 2026"
+     "Obligation d'utiliser la version MAGIC 5.12.0 dès le M1 2026 pour les transmissions LAMDA-HAD et HTNM",
+     "Version MAGIC 5.12.1 obligatoire pour les établissements psychiatriques Ex DAF à partir du M3 2026",
+     "Intégration du fichier MRC (MCO) dans DRUIDES effective depuis juillet 2026",
+     "Configuration requise : accès au dépôt JFrog Artifactory sur le port 443 via les pare-feu"
     ],
     "champs": [
      "MCO",
@@ -2624,16 +3179,21 @@
      "HAD",
      "Psychiatrie"
     ],
-    "theme": "Groupage et logiciels",
+    "theme": "Recueil et transmission",
     "importance": "forte",
-    "justification": "L'utilisation de versions non conformes entraînera le rejet des transmissions ou la non-prise en compte des données pour les traitements 2026.",
+    "justification": "Le non-respect des versions MAGIC spécifiées entraînera le rejet des transmissions DRUIDES, bloquant ainsi la valorisation financière et l'exploitation des données.",
     "dates": [],
     "actions": [
-     "Autoriser l'accès à l'URL https://atih.jfrog.io/ sur le port 443 via les pare-feu et proxys",
-     "Échanger avec le service informatique pour mettre à jour les composants logiciels de DRUIDES",
-     "Mettre à jour les versions des logiciels vers MAGIC 5.12.1 pour les établissements de psychiatrie concernés avant M3 2026"
+     "Autoriser l'accès au dépôt JFrog Artifactory (https://atih.jfrog.io) sur le port 443 via les dispositifs de sécurité de l'établissement",
+     "Mettre à jour les logiciels de recueil vers la version MAGIC 5.12.0 pour tous les établissements avant le M1 2026",
+     "Passer à la version MAGIC 5.12.1 pour les établissements psychiatriques Ex DAF avant le M3 2026"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2650,19 +3210,18 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Ajout des implants cardiaques à la liste des produits pris en charge en sus de l'hospitalisation",
-    "resume": "Un nouvel arrêté du 4 décembre 2026 modifie la liste des produits et prestations remboursables en sus des prestations d'hospitalisation. Il intègre spécifiquement les implants cardiaques dans cette catégorie de prise en charge. Cette modification s'applique à compter du treizième jour suivant la publication au Journal officiel.",
+    "resume": "Un arrêté du 4 décembre 2026 modifie la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation. Le code LPP 3161229 relatif aux implants cardiaques est ajouté à cette annexe. Cette mesure entre en vigueur le treizième jour suivant la publication au Journal officiel.",
     "points_cles": [
-     "Ajout du code LPP 3161229 correspondant aux implants cardiaques",
-     "Intégration des implants cardiaques dans la liste des produits pris en charge en sus de l'hospitalisation",
-     "Entrée en vigueur effective le treizième jour suivant la publication au Journal officiel",
-     "Application de l'article L. 162-22-7 du code de la sécurité sociale"
+     "Ajout du code LPP 3161229 (Implants cardiaques) dans l'annexe de l'arrêté du 2 mars 2005",
+     "Ces produits sont pris en charge en sus des prestations d'hospitalisation",
+     "Entrée en vigueur effective le treizième jour suivant la publication au Journal officiel"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte modifie directement le périmètre des produits pris en charge, impactant la facturation et les recettes de l'établissement pour les séjours concernés.",
+    "justification": "Cet arrêté modifie directement la liste des produits facturables en sus de l'hospitalisation, impactant le recouvrement.",
     "dates": [
      {
       "date": "2026-12-18",
@@ -2670,12 +3229,15 @@
      }
     ],
     "actions": [
-     "Mettre à jour les nomenclatures et listes de produits pris en charge dans le logiciel de facturation",
-     "Paramétrer les éditeurs de logiciels pour inclure le nouveau code LPP 3161229 (Implants cardiaques)",
-     "Informer les services de chirurgie cardiaque et d'implantologie des nouvelles règles de prise en charge",
-     "Vérifier la conformité des factures émises après l'entrée en vigueur avec la nouvelle liste"
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3161229",
+     "Informer les équipes cliniques et codage que les implants cardiaques sont désormais facturables en sus"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2692,12 +3254,12 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Édito FHP sur les enjeux du PLFSS 2027 et le financement hospitalier",
-    "resume": "Lamine Gharbi, président de la FHP, souligne l'importance cruciale de la copie finale du PLFSS 2027 pour définir un cap stratégique après des incertitudes sur son adoption. Il appelle à maintenir la hausse de l'Ondam hospitalier et la restitution du coefficient prudentiel tout en évitant l'alourdissement du coût du travail qui fragiliserait les établissements. Des avancées comme le forfait hospitalier pour l'ambulatoire et les dérogations pour l'assistance médicale à la procréation doivent être préservées dans le texte définitif.",
+    "titre_court": "Édito FHP sur les enjeux du PLFSS 2027 : financement, emploi et innovations",
+    "resume": "Le président de la FHP souligne l'importance cruciale de voter le PLFSS 2027 pour mettre fin aux incertitudes actuelles. Il appelle à maintenir la hausse de l'Ondam hospitalier et la restitution du coefficient prudentiel tout en évitant l'alourdissement du coût du travail qui fragiliserait les établissements. Des avancées comme le forfait hospitalier pour l'ambulatoire et l'élargissement des dérogations pour l'assistance médicale à la procréation doivent être préservées dans le texte final.",
     "points_cles": [
      "Maintien de la hausse de l'Ondam hospitalier et restitution du coefficient prudentiel",
      "Nécessité de limiter l'alourdissement du coût du travail prévu par le gouvernement",
-     "Sanctuarisation du forfait hospitalier pour le développement de l'ambulatoire",
+     "Sanctuarisation du forfait hospitalier pour la prise en charge ambulatoire",
      "Élargissement des dérogations pour l'assistance médicale à la procréation"
     ],
     "champs": [
@@ -2706,15 +3268,18 @@
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Le texte traite directement du financement (Ondam, coefficient prudentiel) et des conditions d'exercice qui impactent la pérennité économique des établissements.",
+    "justification": "Le texte impacte directement les ressources financières (Ondam, coût du travail) et le cadre réglementaire des établissements hospitaliers.",
     "dates": [],
     "actions": [
-     "S'assurer que la hausse de l'Ondam hospitalier est intégrée dans le PLFSS 2027",
-     "Veiller à ce que le coefficient prudentiel soit restitué dans la copie finale",
-     "Prévenir les équipes de la nécessité de maintenir le forfait hospitalier pour l'ambulatoire",
-     "Surveiller l'évolution des dérogations pour l'assistance médicale à la procréation"
+     "Préparer la mise en œuvre du forfait hospitalier pour l'ambulatoire si adopté dans la copie finale",
+     "Vérifier que les dérogations pour l'AMP sont bien intégrées dans le texte final"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2723,29 +3288,41 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055181990",
    "date": "2026-12-04",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR"
+   ],
    "id": "478e699ec605c218",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Arrêté fixant les crédits du FIR et transferts DAF pour l'année 2026",
-    "resume": "L'arrêté du 1er décembre 2026 modifie les annexes de l'arrêté du 8 juin 2026 concernant le fonds d'intervention régional (FIR) pour l'année 2026. Il précise les montants des dotations déléguées aux ARS, distinguant les crédits fongibles et ceux sanctuarisés (enveloppes prévention et médico-social). Le texte détaille également les crédits transférables vers la DAF au titre de l'article L. 174-1-2 du code de la sécurité sociale.",
+    "titre_court": "Arrêté fixant les crédits du FIR et transferts DAF pour l'ARS en 2026",
+    "resume": "L'arrêté du 1er décembre 2026 remplace les annexes de l'arrêté du 8 juin 2026 concernant le fonds d'intervention régional (FIR) pour l'année 2026. Il définit les dotations totales, fongibles et sanctuarisées attribuées à chaque Agence régionale de santé ainsi que les montants des crédits transférables vers la DAF au titre de l'article L. 174-1-2 du code de la sécurité sociale. Le texte détaille également les enveloppes protégées spécifiques (prévention, médico-social) et les sources de financement associées pour chaque région.",
     "points_cles": [
-     "Modification des montants des crédits FIR pour l'année 2026",
-     "Distinction entre crédits fongibles et crédits sanctuarisés par ARS",
-     "Détail des enveloppes protégées prévention et médico-social",
-     "Précision des transferts vers la DAF (article L. 174-1-2 CSS)"
+     "Remplacement des annexes I et II de l'arrêté du 8 juin 2026 par celles du présent arrêté",
+     "Définition des dotations totales FIR par ARS avec distinction entre fonds fongibles et sanctuarisés",
+     "Précision des montants des crédits transférables vers la DAF (FIR vers DAF)",
+     "Détail des enveloppes protégées : prévention, médico-social, FLCA, Ségur, etc."
     ],
-    "champs": [],
+    "champs": [
+     "MCO",
+     "SMR"
+    ],
     "theme": "Financement et tarifs",
-    "importance": "moyenne",
-    "justification": "Ce texte définit les ressources financières disponibles pour les ARS, impactant indirectement le budget des établissements via les dotations régionales.",
+    "importance": "forte",
+    "justification": "Ce texte fixe les montants de financement régionaux pour l'année 2026, impactant directement la trésorerie et la gestion des enveloppes spécifiques des établissements.",
     "dates": [],
     "actions": [
-     "Intégrer les nouveaux montants du FIR dans les prévisions budgétaires régionales",
-     "Vérifier la répartition des enveloppes sanctuarisées (prévention, médico-social) par ARS"
+     "Intégrer les nouvelles annexes I et II dans le système de gestion financière des établissements",
+     "Vérifier la répartition des crédits sanctuarisés par rapport aux besoins locaux (prévention, médico-social)",
+     "Mettre à jour les prévisions de trésorerie en fonction des nouveaux montants de transferts vers la DAF"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
    }
   },
   {
@@ -2764,12 +3341,11 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Arrêté fixant les dotations régionales de financement pour l'année 2026",
-    "resume": "L'arrêté du 2 décembre 2026 définit les montants des dotations régionales destinées au financement des activités MCO, psychiatrie et SMR pour l'année 2026. Il précise également les transferts de crédits prévus à l'article L. 174-1-2 du code de la sécurité sociale par région. Ces montants remplacent ceux fixés par l'arrêté du 8 octobre 2026.",
+    "resume": "L'arrêté du 2 décembre 2026 définit les montants des dotations régionales destinées au financement des activités MCO, USLD, psychiatrie et SMR pour l'année 2026. Il précise également les transferts de crédits vers la dotation L. 1435-8 par région. Les montants sont répartis selon les articles du code de la sécurité sociale en vigueur.",
     "points_cles": [
-     "Fixation des dotations régionales pour les champs MCO, Psychiatrie et SMR en 2026",
-     "Précision des montants des transferts de crédits par région (Annexe II)",
-     "Abrogation de l'arrêté du 8 octobre 2026",
-     "Répartition des fonds selon les objectifs de santé publique et missions spécifiques"
+     "Définition des dotations régionales MCO (OSP, MS, DAF) pour 2026",
+     "Définition des dotations régionales psychiatrie (populationnelle, activités spécifiques, etc.)",
+     "Définition des dotations régionales SMR (forfaitaires, PTS, MIGAC)"
     ],
     "champs": [
      "MCO",
@@ -2778,14 +3354,19 @@
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte détermine le montant exact des recettes publiques allouées aux établissements pour l'année 2026, impactant directement la trésorerie et la gestion budgétaire.",
+    "justification": "Cet arrêté détermine les recettes de base des établissements pour l'année 2026.",
     "dates": [],
     "actions": [
      "Intégrer les nouveaux montants des dotations régionales dans les prévisions budgétaires 2026",
-     "Mettre à jour les tableaux de bord financiers par région et par champ d'activité",
-     "Informer la direction financière et les services de contrôle de gestion de l'abrogation de l'arrêté du 8 octobre 2026"
+     "Mettre à jour les tableaux de bord financiers par champ d'activité (MCO, PSY, SMR)",
+     "Vérifier la répartition régionale des crédits pour l'allocation aux agences régionales de santé"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2801,20 +3382,20 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout des implants orthopédiques à la liste des produits pris en charge en sus",
-    "resume": "Un nouvel arrêté du 2 décembre 2026 modifie la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation. Il ajoute spécifiquement le code LPP 3207581 correspondant aux implants orthopédiques. Cette modification s'applique à compter du treizième jour suivant la publication au Journal officiel.",
+    "titre_court": "Ajout des implants orthopédiques à la liste des produits pris en charge en sus de l'hospitalisation",
+    "resume": "Un nouvel arrêté du 2 décembre 2026 modifie la liste des prestations remboursables en sus des frais d'hospitalisation. Le code LPP 3207581 relatif aux implants orthopédiques est désormais inclus dans cette annexe réglementaire. Cette mesure entre en vigueur treize jours après sa publication au Journal officiel.",
     "points_cles": [
-     "Ajout du code LPP 3207581 (Implants orthopédiques) à l'annexe de l'arrêté du 2 mars 2005",
-     "Mise en application effective le treizième jour suivant la publication au Journal officiel",
-     "Concerne les produits pris en charge en sus des prestations d'hospitalisation",
-     "Application de l'article L. 162-22-7 du code de la sécurité sociale"
+     "Ajout du code LPP 3207581 (Implants orthopédiques) à la liste des prestations remboursables",
+     "Ces produits sont pris en charge en sus des prestations d'hospitalisation",
+     "Entrée en vigueur effective treize jours après la publication au Journal officiel",
+     "Modification de l'arrêté du 2 mars 2005 fixant la liste des produits et prestations"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte modifie directement la liste des produits facturables en sus, impactant les recettes et le codage de la facturation.",
+    "justification": "L'ajout d'une nouvelle ligne de remboursement impacte directement la facturation des établissements pour les séjours incluant ces implants.",
     "dates": [
      {
       "date": "2026-12-16",
@@ -2823,10 +3404,14 @@
     ],
     "actions": [
      "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3207581",
-     "Paramétrer les éditeurs de logiciel pour valider la facturation des implants orthopédiques en sus",
-     "Informer les services de chirurgie orthopédique de la nouvelle prestation valorisable"
+     "Informer les équipes cliniques et codage des nouvelles prestations facturables en sus de l'hospitalisation"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2845,12 +3430,12 @@
    "ajoute_le": "2026-12-20",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Mise à disposition de la nomenclature CIM-10 2027 en format texte",
-    "resume": "L'ATIH met à disposition la nomenclature CIM-10 2027 au format texte. Ce document concerne les secteurs d'activité HAD, MCO, PSY et SMR. Il s'agit d'une mise à jour des outils techniques publiée le 3 décembre 2026.",
+    "titre_court": "Mise à disposition de la nomenclature CIM-10 2027 au format texte",
+    "resume": "CIM-10 2027 Nomenclature au format texte. Ce document est accessible via un lien dédié sur la plateforme d'actualités techniques.",
     "points_cles": [
-     "Publication de la nomenclature CIM-10 2027",
-     "Format de fichier : texte",
-     "Secteurs concernés : HAD, MCO, PSY, SMR"
+     "Disponible : Nomenclature CIM-10 2027 au format texte",
+     "Accessibilité : Lien direct vers les fichiers de la nomenclature",
+     "Secteurs concernés : HAD, MCO, Psychiatrie et SMR"
     ],
     "champs": [
      "MCO",
@@ -2860,12 +3445,17 @@
     ],
     "theme": "Codage et nomenclatures",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une information de mise à jour technique permettant l'accès aux fichiers nécessaires au codage.",
+    "justification": "Il s'agit d'une information de mise à disposition d'un outil technique sans instruction impérative immédiate pour les établissements.",
     "dates": [],
     "actions": [
-     "Télécharger les fichiers de la nomenclature CIM-10 2027 via le lien fourni"
+     "Télécharger la nomenclature CIM-10 2027 via le lien fourni"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 7,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2881,29 +3471,31 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Inscription de la spécialité HEMGENIX sur la liste des médicaments facturables en sus",
-    "resume": "Un arrêté du 1er décembre 2026 modifie la liste des spécialités pharmaceutiques prises en charge par l'assurance maladie en sus des prestations d'hospitalisation. La spécialité HEMGENIX, utilisée pour le traitement de l'hémophilie B sévère ou modérément sévère chez les adultes sans antécédents d'inhibiteurs, est officiellement inscrite sur cette liste. Cette inscription s'applique sous réserve que le prix revendiqué soit supérieur au seuil fixé par l'arrêté prévu à l'article L. 162-16-6 du code de la sécurité sociale.",
+    "titre_court": "Inscription de la spécialité HEMGENIX sur la liste des médicaments pris en charge à l'hôpital",
+    "resume": "Un arrêté du 1er décembre 2026 modifie la liste des spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation. La spécialité HEMGENIX, utilisée pour le traitement de l'hémophilie B sévère ou modérément sévère chez les adultes sans antécédents d'inhibiteurs, est désormais inscrite sur cette liste. Son inscription est conditionnée par son statut de médicament de thérapie innovante et un prix supérieur à un seuil réglementaire.",
     "points_cles": [
-     "Inscription de la spécialité HEMGENIX (UCD 3400890030748) sur la liste des médicaments facturables en sus",
-     "Indication thérapeutique : traitement de l'hémophilie B sévère et modérément sévère chez les patients adultes sans antécédents d'inhibiteurs",
-     "Condition d'application : prix supérieur au seuil fixé par l'arrêté prévu à l'article L. 162-16-6 du code de la sécurité sociale",
-     "Laboratoire titulaire : CSL BEHRING (ETRANACOGENE DEZAPARVOVEC)",
-     "Date d'entrée en vigueur : à compter de la publication au Journal officiel et des textes nécessaires à sa mise en œuvre"
+     "Inscription de la spécialité HEMGENIX (UCD 3400890030748) sur la liste L.162-22-7 du CSS",
+     "Indication : traitement de l'hémophilie B sévère et modérément sévère chez les adultes sans inhibiteurs",
+     "Condition d'application : prix supérieur au seuil fixé par arrêté pour les médicaments de thérapie innovante"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte impacte directement la facturation des séjours hospitaliers pour les patients éligibles à ce médicament de thérapie innovante.",
+    "justification": "Cet arrêté impacte directement la facturation des séjours hospitaliers en ajoutant une nouvelle spécialité remboursable en sus de l'hospitalisation.",
     "dates": [],
     "actions": [
-     "Mettre à jour la liste des spécialités facturables en sus dans les logiciels de facturation et de contrôle",
-     "Vérifier que le prix de HEMGENIX dépasse le seuil réglementaire avant d'appliquer la prise en charge en sus",
-     "Former les équipes codage et facturation sur la nouvelle inscription (UCD 3400890030748) et ses conditions d'éligibilité",
-     "Mettre à jour les référentiels de codage pour inclure le nouveau libellé de spécialité HEMGENIX"
+     "Mettre à jour les listes de médicaments pris en charge dans le logiciel de facturation hospitalière",
+     "Vérifier que le prix de la spécialité HEMGENIX dépasse le seuil réglementaire avant application effective",
+     "Informer les services de pharmacie et de codage de l'ajout de la nouvelle spécialité à la liste L.162-22-7"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2922,25 +3514,26 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Campagne RTC 2026 : inscription à la formation e-learning avant le 9 décembre",
-    "resume": "L'ATIH lance la campagne de recueil des données d'activité (RTC) pour l'année 2026. Une formation en ligne intitulée « Comprendre et expérimenter le RTC » est proposée par l'EHESP jusqu'au 9 décembre. Cette initiative vise à préparer les équipes hospitalières au déploiement de la campagne.",
+    "resume": "RTC 2026 - Préparer sa campagne. Cette campagne de recueil d'indicateurs est préparée dans le cadre des activités sanitaires.",
     "points_cles": [
-     "Campagne RTC 2026",
-     "Formation e-learning dispensée par l'EHESP",
-     "Délai d'inscription jusqu'au 9 décembre"
+     "Échéance du 9 décembre pour l'inscription à la formation",
+     "Formation dispensée par l'EHESP en 100 % e-learning",
+     "Campagne RTC 2026"
     ],
-    "champs": [
-     "MCO",
-     "SMR",
-     "Psychiatrie"
-    ],
+    "champs": [],
     "theme": "Recueil et transmission",
     "importance": "moyenne",
-    "justification": "Il s'agit d'une information de préparation à la campagne sans contrainte de rejet immédiate.",
+    "justification": "Il s'agit d'une information de préparation à la campagne de recueil sans impact direct sur le codage ou la facturation immédiate.",
     "dates": [],
     "actions": [
      "S'inscrire à la formation « Comprendre et expérimenter le RTC » avant le 9 décembre"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 7,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2950,33 +3543,39 @@
    "date": "2026-12-02",
    "extrait": "",
    "champs": [
-    "MCO"
+    "MCO",
+    "SMR"
    ],
    "id": "635916a58494dd06",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Modification des indications thérapeutiques pour les spécialités pharmaceutiques en hospitalisation",
-    "resume": "Un nouvel arrêté du 1er décembre 2026 modifie la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation. Les conditions d'éligibilité sont désormais restreintes aux patients présentant un déficit complet en IgA et ayant présenté des réactions d'hypersensibilité majeures ou récurrentes avec anticorps anti-IgA. Cette modification s'applique à plusieurs pathologies incluant les déficits immunitaires primitifs (DIP), secondaires (DIS), la thrombocytopénie immune primaire (PTI), le syndrome de Guillain-Barré, la maladie de Kawasaki, la PIDC et la NMM.",
+    "titre_court": "Modification de la liste des spécialités pharmaceutiques prises en charge en sus de l'hospitalisation",
+    "resume": "Un arrêté du 1er décembre 2026 modifie les indications thérapeutiques ouvrant droit à une prise en charge par l'assurance maladie en sus des prestations d'hospitalisation. Les critères d'éligibilité sont désormais restreints aux patients présentant un déficit complet en IgA et ayant présenté des réactions d'hypersensibilité majeures ou récurrentes, en présence d'anticorps anti-IgA. Cette modification concerne les déficits immunitaires primitifs (DIP) et secondaires (DIS), ainsi que diverses pathologies auto-immunes comme la thrombocytopénie immune primaire, le syndrome de Guillain-Barré, la maladie de Kawasaki, la PIDC et la NMM.",
     "points_cles": [
-     "Restriction des prises en charge aux patients avec déficit complet en IgA et anticorps anti-IgA",
-     "Application aux DIP, DIS, PTI, syndrome de Guillain-Barré, maladie de Kawasaki, PIDC et NMM",
-     "Suppression des indications sans mention du déficit en IgA ou des réactions d'hypersensibilité",
-     "Maintien des critères de risque hémorragique ou d'acte chirurgical pour la PTI"
+     "Restriction des indications pour les déficits immunitaires (DIP/DIS) aux patients avec déficit complet en IgA et anticorps anti-IgA",
+     "Ajout de la condition d'hypersensibilité majeure/récurrente pour l'ensemble des pathologies concernées",
+     "Maintien des critères cliniques spécifiques (ex: infections graves, taux d'IgG < 4 g/L) sous réserve du déficit en IgA"
     ],
     "champs": [
-     "MCO"
+     "SMR"
     ],
     "theme": "Financement et tarifs",
-    "importance": "forte",
-    "justification": "Ce texte impacte directement le remboursement de spécialités pharmaceutiques en hospitalisation, ce qui affecte les recettes et la facturation des établissements.",
+    "importance": "moyenne",
+    "justification": "Ce texte modifie les conditions d'éligibilité à une prise en charge spécifique, impactant le codage des séjours et la facturation des médicaments concernés.",
     "dates": [],
     "actions": [
-     "Mettre à jour les référentiels de codage pour intégrer le nouveau critère « déficit complet en IgA »",
-     "Vérifier les dossiers en cours pour s'assurer que les patients éligibles remplissent les nouvelles conditions d'hypersensibilité",
-     "Informer les équipes prescriptrices et pharmaceutiques des nouvelles indications thérapeutiques autorisées"
+     "Mettre à jour les référentiels de codage pour intégrer les nouvelles indications thérapeutiques restrictives",
+     "Vérifier le recueil des données sur le déficit en IgA et la présence d'anticorps anti-IgA pour chaque séjour éligible",
+     "Informer les équipes prescriptrices et pharmaciens hospitaliers de l'exclusion des patients sans déficit complet en IgA ou sans anticorps anti-IgA",
+     "Mettre à jour les outils de contrôle de gestion pour rejeter les demandes de prise en charge ne respectant pas les nouveaux critères"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 1
+    }
    }
   },
   {
@@ -2992,27 +3591,32 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout d'ustékimab à la liste des spécialités facturables en sus de l'hospitalisation",
-    "resume": "Un arrêté du 24 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en plus des prestations d'hospitalisation. La spécialité USTÉKINUMAB OTULFI est désormais inscrite à cette liste avec une indication thérapeutique spécifique pour la rectocolite hémorragique active. Cette inscription s'applique aux cas d'échec des traitements conventionnels et biologiques précédents chez l'adulte.",
+    "titre_court": "Ajout d'ustekinumab à la liste des spécialités facturables en sus de l'hospitalisation",
+    "resume": "Un arrêté du 24 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en sus des prestations d'hospitalisation. La spécialité Ustekinumab (OTULFI) est inscrite avec une indication thérapeutique spécifique pour la rectocolite hémorragique active.",
     "points_cles": [
-     "Inscription de USTÉKINUMAB OTULFI sur la liste des spécialités facturables en sus",
+     "Inscription de la spécialité Ustekinumab (OTULFI) sur la liste des produits facturables en sus",
      "Indication : traitement de 3e ligne de la rectocolite hémorragique active modérée à sévère chez l'adulte",
      "Condition d'éligibilité : échec ou intolérance aux traitements conventionnels et à au moins un biologique (anti-TNFα ou vedolizumab)",
      "Code UCD associé : 3400890043328",
-     "Titulaire de l'AMM : FRESENIUS KABI"
+     "Titulaire de l'AMM : Fresenius Kabi"
     ],
     "champs": [
      "SMR"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte modifie directement la liste des produits facturables en sus de l'hospitalisation, impactant ainsi le recouvrement financier pour les établissements.",
+    "justification": "Ce texte modifie directement la liste des produits facturables en sus de l'hospitalisation, impactant le recueil et la facturation.",
     "dates": [],
     "actions": [
-     "Mettre à jour les référentiels internes (logiciel de facturation ou nomenclature) pour inclure le code UCD 3400890043328",
-     "Vérifier que les dossiers de rectocolite hémorragique traités par ustékimab respectent les conditions d'échec thérapeutique avant la facturation en sus"
+     "Mettre à jour les référentiels internes (logiciel de facturation ou recueil) pour inclure le code UCD 3400890043328",
+     "Former les coders et les équipes soignantes sur la nouvelle indication et les critères stricts d'éligibilité du médicament OTULFI"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 2
+    }
    }
   },
   {
@@ -3029,26 +3633,32 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Modification des indications et libellés des actes IGRA en biologie médicale",
-    "resume": "La nomenclature des actes de biologie médicale est modifiée concernant les tests IGRA (codes NABM 4103 et 4104). Les libellés sont actualisés et les conditions strictes de prise en charge par l'assurance maladie sont précisées pour le dépistage de l'infection tuberculeuse latente et pulmonaire. Des rappels spécifiques concernent les populations immunodéprimées, les enfants et les situations de promiscuité.",
+    "resume": "La décision du 3 novembre 2026 modifie la nomenclature des actes de biologie médicale (codes NABM 4103 et 4104) relative aux tests IGRA. Elle précise les indications strictes pour la prise en charge par l'assurance maladie, notamment le dépistage chez les sujets à risque accru, les migrants, les enfants et les patients immunodéprimés. Les libellés sont actualisés pour refléter ces conditions spécifiques.",
     "points_cles": [
      "Modification des libellés des actes 4103 et 4104 (Tests IGRA)",
-     "Prise en charge conditionnelle aux indications listées (migrants, sujets-contact, VIH, etc.)",
-     "Non-prise en charge pour le personnel professionnellement exposé à l'embauche",
-     "Obligation de mentionner les résultats quantitatifs et leur interprétation dans les comptes rendus"
+     "Prise en charge conditionnelle aux indications listées (sujets à risque, migrants, immunodéprimés)",
+     "Non prise en charge pour le personnel professionnellement exposé",
+     "Nécessité de résultats quantitatifs et d'interprétation dans les comptes rendus"
     ],
     "champs": [
      "MCO"
     ],
-    "theme": "Financement et tarifs",
+    "theme": "Codage et nomenclatures",
     "importance": "forte",
-    "justification": "La décision définit les conditions d'indemnisation des actes, le non-respect entraînant un refus de prise en charge par l'assurance maladie.",
+    "justification": "Cette décision redéfinit les conditions de remboursement des actes IGRA, impactant directement la facturation et le contrôle de légalité des séjours.",
     "dates": [],
     "actions": [
-     "Mettre à jour les nomenclatures et règles de codage pour refléter les nouveaux libellés des actes 4103 et 4104",
-     "Vérifier que les comptes rendus incluent systématiquement les résultats quantitatifs et l'interprétation des tests IGRA",
-     "Sensibiliser les biologistes aux nouvelles indications de prise en charge, notamment pour les populations migrantes et immunodéprimées"
+     "Mettre à jour les nomenclatures locales et les logiciels de codage pour refléter les nouveaux libellés des actes 4103 et 4104",
+     "Vérifier que les comptes rendus de biologie médicale incluent systématiquement les résultats quantitatifs et l'interprétation des tests IGRA",
+     "Former les biologistes et coders aux nouvelles indications restrictives, notamment concernant les populations migrantes et immunodéprimées",
+     "Ajouter une clause d'exclusion dans les protocoles de recueil pour le personnel professionnellement exposé (non remboursable)"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
    }
   },
   {
@@ -3064,29 +3674,33 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout de l'ustekinumab (Steqeyma) à la liste des spécialités facturables en sus",
-    "resume": "Un arrêté du 23 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en plus de l'hospitalisation. La spécialité Ustekinumab (Steqeyma) est désormais inscrite avec une indication thérapeutique précise pour la rectocolite hémorragique active. Cette inscription s'applique aux cas d'échec des traitements conventionnels et biologiques anti-TNFα ou vedolizumab chez l'adulte.",
+    "titre_court": "Ajout d'une spécialité pharmaceutique à la liste des produits facturables en sus de l'hospitalisation",
+    "resume": "Un arrêté du 23 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en sus des prestations d'hospitalisation. L'inscription concerne le produit USTÉKINUMAB STEQEYMA pour le traitement de troisième ligne de la rectocolite hémorragique active chez l'adulte. La prise en charge est subordonnée à un échec des traitements conventionnels et d'au moins un médicament biologique spécifique.",
     "points_cles": [
-     "Arrêté du 23 novembre 2026 modifiant la liste des spécialités facturables en sus",
-     "Inscription de la spécialité Ustekinumab (Steqeyma) au code UCD 130MG PERF FL26ML",
-     "Indication limitée à la rectocolite hémorragique active modérée à sévère chez l'adulte",
-     "Condition d'éligibilité : échec des traitements conventionnels et d'au moins un biologique anti-TNFα ou vedolizumab",
-     "Titulaire de l'autorisation de mise sur le marché : Celltrion Healthcare"
+     "Inscription de USTÉKINUMAB STEQEYMA sur la liste des spécialités facturables en sus de l'hospitalisation",
+     "Indication thérapeutique limitée au traitement de troisième ligne de la rectocolite hémorragique active chez l'adulte",
+     "Conditions d'éligibilité : échec des traitements conventionnels et d'un biologique (anti-TNFα ou vedolizumab)",
+     "Code UCD 3400890042550 attribué à la spécialité"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte modifie directement la liste des produits facturables en sus, impactant ainsi les recettes de l'établissement pour les séjours concernés.",
+    "justification": "Ce texte modifie directement la liste des produits éligibles au remboursement en sus de l'hospitalisation, impactant le codage et la facturation.",
     "dates": [],
     "actions": [
-     "Mettre à jour les référentiels internes (logiciel de facturation ou base de données produits) pour inclure le code UCD 3400890042550 correspondant à Steqeyma.",
-     "Vérifier que les conditions d'éligibilité (échec des traitements conventionnels et biologiques spécifiques) sont bien saisies dans le dossier médical avant de facturer cette spécialité en sus.",
-     "Former les équipes prescriptrices et coders sur la nouvelle indication thérapeutique autorisée pour l'ustekinumab afin d'éviter les erreurs de codage ou de facturation.",
-     "Préparer une note d'information pour le comité d'établissement concernant l'ajout de cette spécialité à la liste des produits remboursables en hospitalisation."
+     "Mettre à jour les nomenclatures et logiciels de codage pour inclure le nouveau code UCD 3400890042550",
+     "Former les équipes au codage des conditions d'éligibilité spécifiques (échec des traitements conventionnels et biologiques)",
+     "Vérifier que les dossiers médicaux justifient l'indication de troisième ligne avant la facturation en sus",
+     "Mettre à jour les référentiels internes pour refléter l'ajout du produit USTÉKINUMAB STEQEYMA"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
    }
   },
   {
@@ -3095,25 +3709,43 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055160246",
    "date": "2026-11-29",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD",
+    "Psychiatrie"
+   ],
    "id": "8f94dd3223e65908",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Fixation du montant des dotations à l'ARH pour 2026",
-    "resume": "L'arrêté du 26 novembre 2026 fixe le montant de la dotation des régimes obligatoires de base d'assurance maladie au fonds d'intervention régional (FIR) des ARS à 5 197 923 500 € pour l'année 2026. Ce montant est déterminé en application du code de la santé publique et de la loi de financement de la sécurité sociale. La répartition finale entre les différents régimes sera notifiée par la Caisse nationale de l'assurance maladie.",
+    "titre_court": "Fixation du montant des dotations à la FIRD pour l'année 2026",
+    "resume": "L'arrêté du 26 novembre 2026 fixe le montant de la dotation des régimes obligatoires de base d'assurance maladie au fonds d'intervention régional (FIRD) à 5 197 923 500 € pour l'année 2026. Ce montant est réparti entre les différents régimes selon les modalités définies par la Caisse nationale de l'assurance maladie. La publication de cet arrêté au Journal officiel intervient le 29 novembre 2026.",
     "points_cles": [
-     "Montant global de la dotation fixé à 5 197 923 500 €",
-     "Périmètre concerné : année 2026",
-     "Répartition finale à définir par la CNAM"
+     "Montant global de la dotation FIRD fixé à 5 197 923 500 € pour 2026",
+     "Répartition du montant entre les régimes obligatoires de base assurée par la CNAM",
+     "Base légale : articles L. 1435-9 et R. 1435-24 du code de la santé publique"
     ],
-    "champs": [],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD",
+     "Psychiatrie"
+    ],
     "theme": "Financement et tarifs",
-    "importance": "moyenne",
-    "justification": "Il s'agit d'une information de contexte sur le financement global des ARS qui influence les ressources disponibles mais ne modifie pas directement les règles de codage, de facturation ou de contrôle au niveau établissement.",
+    "importance": "forte",
+    "justification": "Cet arrêté détermine le montant des recettes publiques versées aux ARS, impactant directement les ressources financières disponibles pour la gestion hospitalière.",
     "dates": [],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Vérifier que les logiciels de gestion financière intègrent le montant exact de 5 197 923 500 € pour l'exercice 2026",
+     "Surveiller la notification de répartition par la Caisse nationale de l'assurance maladie aux autres régimes"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 0
+    }
    }
   },
   {
@@ -3123,33 +3755,38 @@
    "date": "2026-11-27",
    "extrait": "",
    "champs": [
-    "MCO"
+    "MCO",
+    "SMR"
    ],
    "id": "6ac75d9fe767418f",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Extension de la prise en charge hospitalière pour le médicament Breyanzi",
-    "resume": "Un arrêté du 25 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en sus des prestations d'hospitalisation. Cette modification étend l'indication du produit Breyanzi (code UCD 3400890024518) aux lymphomes folliculaire et à cellules du manteau réfractaires ou en rechute après deux lignes de traitement systémique.",
+    "titre_court": "Modification de la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation",
+    "resume": "Un arrêté du 25 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en sus des prestations d'hospitalisation. L'extension concerne spécifiquement les indications de traitement pour le lymphome folliculaire réfractaire ou en rechute et le lymphome à cellules du manteau en rechute ou réfractaire. Les nouvelles indications s'appliquent aux produits LISOCABTAGENE, MARALEUCE et BREYANZI.",
     "points_cles": [
-     "Extension des indications remboursables pour la spécialité Breyanzi",
-     "Nouvelles pathologies : lymphome folliculaire et lymphome à cellules du manteau",
-     "Condition d'éligibilité : échec ou rechute après au moins deux lignes de traitement systémique",
-     "Produit concerné : LISOCABTAGENE (Breyanzi) du laboratoire Bristol Myers Squibb"
+     "Extension de la prise en charge en sus des prestations d'hospitalisation",
+     "Nouvelles indications pour le lymphome folliculaire réfractaire ou en rechute",
+     "Nouvelles indications pour le lymphome à cellules du manteau en rechute ou réfractaire"
     ],
     "champs": [
-     "MCO"
+     "MCO",
+     "SMR"
     ],
     "theme": "Financement et tarifs",
-    "importance": "forte",
-    "justification": "Cet arrêté impacte directement le financement des séjours hospitaliers en élargissant les conditions de remboursement d'un produit onéreux.",
+    "importance": "moyenne",
+    "justification": "Cet arrêté met à jour la nomenclature des produits remboursables en hospitalisation, impactant le recouvrement pour les spécialités concernées.",
     "dates": [],
     "actions": [
-     "Mettre à jour les bases de données de facturation pour inclure les nouvelles indications du code UCD 3400890024518",
-     "Vérifier que le logiciel de codage autorise la facturation en sus des prestations d'hospitalisation pour ces nouvelles indications",
-     "Informer les équipes soignantes et pharmaceutiques des nouvelles éligibilités pour le produit Breyanzi"
+     "Mettre à jour les bases de données internes avec les nouvelles indications pour LISOCABTAGENE, MARALEUCE et BREYANZI",
+     "Vérifier que les logiciels de facturation intègrent les codes UCD et libellés mis à jour en annexe"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 1
+    }
    }
   },
   {
@@ -3165,27 +3802,25 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": false,
-    "titre_court": "PLFSS 2027 : Financement des ESMS et fusion sections soins-dépendance reportée",
-    "resume": "Les fédérations alertent sur le PLFSS 2027 concernant la branche autonomie. Le Sénat a accordé 400 M€ supplémentaires aux départements au détriment du financement direct des établissements médico-sociaux (ESMS). De plus, la généralisation de la fusion des sections soins et dépendance dans les EHPAD et USLD est reportée au 1er janvier 2029.",
+    "titre_court": "Alerte sur le financement des ESMS et l'article 13 du PLFSS 2027",
+    "resume": "Les fédérations alertent sur les risques que fait peser l'article 13 du PLFSS 2027 sur le financement solidaire de l'autonomie, en créant un circuit parallèle qui contourne la CNSA. Bien qu'un crédit supplémentaire soit accordé aux départements, aucun financement n'est prévu pour les établissements et services médico-sociaux (ESMS), dont la progression des crédits reste limitée. Les fédérations saluent le principe de fusion des sections soins et dépendance mais regrettent son report à 2029.",
     "points_cles": [
-     "Maintien de l'article 13 transférant 300 M€ de CSG aux départements",
-     "Aucun crédit supplémentaire pour les établissements médico-sociaux en 2027",
-     "Report de la fusion sections soins/dépendance au 1er janvier 2029"
+     "Maintien de l'article 13 transférant 300 M€ de CSG aux départements au détriment de la CNSA",
+     "Absence de crédit supplémentaire pour les ESMS malgré une hausse des objectifs globaux",
+     "Report de la généralisation de la fusion des sections soins et dépendance à 2029"
     ],
-    "champs": [
-     "SMR"
-    ],
-    "theme": "Financement et tarifs",
-    "importance": "moyenne",
-    "justification": "Le texte traite des enjeux financiers majeurs pour le secteur médico-social (ESMS) mais ne concerne pas directement les processus de codage, de facturation ou d'indicateurs hospitaliers du DIM.",
-    "dates": [
-     {
-      "date": "2029-01-01",
-      "objet": "Nouvelle date retenue par le Sénat pour la généralisation de la fusion"
-     }
-    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "faible",
+    "justification": "Le texte traite d'alertes politiques et financières concernant le secteur médico-social, sans impact direct sur les processus hospitaliers (codage, facturation MCO/SMR, recueil PMSI).",
+    "dates": [],
     "actions": [],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 7,
+     "retirees": 0
+    }
    }
   },
   {
@@ -3201,28 +3836,29 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout de la spécialité Tivdak à la liste des médicaments facturables en hospitalisation",
-    "resume": "Un arrêté du 25 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en sus des prestations d'hospitalisation. La spécialité Tivdak (UCD 3400890050852) est désormais inscrite sur cette liste pour son indication thérapeutique spécifique dans le cancer du col de l'utérus. Cette mesure s'applique aux séjours hospitaliers couverts par l'article L. 162-22-7 du code de la sécurité sociale.",
+    "titre_court": "Ajout de Tivdak à la liste des spécialités facturables en sus de l'hospitalisation",
+    "resume": "Un arrêté du 25 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en plus des prestations d'hospitalisation. La spécialité Tivdak (UCD 3400890050852) est désormais inscrite à cette liste. Son remboursement est conditionné à son utilisation en monothérapie pour le traitement du cancer du col de l'utérus récidivant ou métastatique en progression.",
     "points_cles": [
-     "Ajout de la spécialité Tivdak à la liste des médicaments facturables en sus",
-     "Indication : cancer du col de l'utérus récidivant ou métastatique en progression",
-     "Code UCD 3400890050852 et laboratoire Genmab concernés",
-     "Application aux séjours d'hospitalisation visés à l'article L. 162-22-7 du CSS"
+     "Remboursement limité au cancer du col de l'utérus récidivant ou métastatique en progression"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
-    "importance": "forte",
-    "justification": "L'ajout d'une nouvelle spécialité facturée en sus impacte directement le volume de facturation hospitalière et la gestion des dossiers de prise en charge.",
+    "importance": "moyenne",
+    "justification": "Cette information met à jour les référentiels de facturation pour une nouvelle spécialité oncologique spécifique.",
     "dates": [],
     "actions": [
-     "Mettre à jour les référentiels internes et les logiciels de facturation pour inclure le code UCD 3400890050852",
-     "Vérifier que les dossiers d'hospitalisation contenant la spécialité Tivdak sont correctement codés avant validation",
-     "Former les équipes de codage sur l'indication thérapeutique spécifique ouvrant droit au remboursement en sus",
-     "Mettre à jour les tableaux de bord financiers pour anticiper l'impact de cette nouvelle ligne de facturation"
+     "Intégrer la spécialité Tivdak (UCD 3400890050852) dans le logiciel de facturation",
+     "Vérifier l'éligibilité des dossiers de séjour concernant le cancer du col de l'utérus avant codage",
+     "Mettre à jour la nomenclature des spécialités facturables en sus de l'hospitalisation"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 2
+    }
    }
   },
   {
@@ -3238,23 +3874,28 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": false,
-    "titre_court": "Conférence sur la coopération public-privé pour les soins à domicile en Somme",
-    "resume": "Le texte relate une conférence organisée par le GCS HADOS et le CHIMR à La Faloise en septembre 2026. L'événement a réuni divers acteurs (publics et privés) pour discuter des enjeux de coordination des parcours de santé centrés sur le domicile. Les échanges ont mis en avant la nécessité d'une coopération structurée entre les professionnels pour améliorer l'accompagnement des patients.",
+    "titre_court": "Conférence sur la coopération public-privé pour les soins à domicile",
+    "resume": "L'événement a mis en avant la nécessité d'une coopération structurée entre acteurs publics et privés pour coordonner les parcours de santé centrés sur le domicile. Les échanges ont souligné l'importance du lien, de la reconnaissance des rôles et de la fluidité des relais pour mieux accompagner les patients et leurs aidants.",
     "points_cles": [
-     "Conférence « Le domicile au cœur des parcours de santé » organisée à La Faloise",
-     "Présentation des structures locales : HADOS, SSIAD, HTSH, ALIIS et CRT 43",
-     "Enjeux de coordination entre acteurs publics et privés pour les soins à domicile",
-     "Valorisation des pratiques et échanges entre professionnels et aidants"
+     "Conférence « Le domicile au cœur des parcours de santé » organisée en septembre 2026",
+     "Présentation des structures HADOS, SSIAD, HTSH, ALIIS et CRT 43",
+     "Enjeux de la coopération public-privé pour coordonner les soins à domicile",
+     "Valorisation des pratiques et reconnaissance des professionnels"
     ],
     "champs": [
      "HAD"
     ],
     "theme": "Autre",
     "importance": "faible",
-    "justification": "Il s'agit d'un compte-rendu d'événement de communication et de partage d'expériences sans impact direct sur le codage, la facturation ou les règles de financement.",
+    "justification": "Il s'agit d'une information générale sur une conférence et des retours d'expérience sans impact direct sur le codage, la facturation ou les règles de financement.",
     "dates": [],
     "actions": [],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 1
+    }
    }
   },
   {
@@ -3270,28 +3911,32 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout de spécialités pour amyotrophie spinale à la liste des médicaments facturables en sus",
-    "resume": "Un arrêté du 23 novembre 2026 modifie la liste des spécialités pharmaceutiques remboursables en plus des prestations d'hospitalisation. Des présentations de Spinraza (28 mg et 50 mg) sont désormais incluses avec des indications thérapeutiques spécifiques liées à l'amyotrophie spinale 5q. Cette mesure s'applique aux nourrissons et enfants pré-symptomatiques confirmés génétiquement ainsi qu'aux patients de type I et II.",
+    "titre_court": "Ajout de spécialités pour l'amyotrophie spinale 5q à la liste des médicaments pris en charge",
+    "resume": "Un arrêté du 23 novembre 2026 modifie la liste des spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation. Deux nouvelles inscriptions sont ajoutées pour le traitement de l'amyotrophie spinale 5q (types I et II) chez les nourrissons et enfants pré-symptomatiques avec une confirmation génétique du gène SMN2.",
     "points_cles": [
-     "Mise à jour de la liste des spécialités pharmaceutiques facturables en sus (article L. 162-22-7)",
-     "Inscription de présentations de Spinraza (codes UCD 3400890054430 et 3400890054447)",
-     "Indications limitées à l'amyotrophie spinale 5q chez les nourrissons, enfants pré-symptomatiques, types I et II",
-     "Titulaire de l'autorisation : BIOGEN France SAS"
+     "Modification de la liste des spécialités facturables en sus de l'hospitalisation",
+     "Ajout de présentations de SPINRAZA (28 mg et 50 mg)",
+     "Conditions d'indication : amyotrophie spinale 5q génétiquement confirmée chez nourrissons/enfants",
+     "Laboratoire concerné : BIOGEN France SAS"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte modifie directement le périmètre des médicaments facturables en sus de l'hospitalisation, impactant la facturation et les recettes.",
+    "justification": "Cet arrêté définit les conditions de facturation et de prise en charge financière par l'assurance maladie pour ces spécialités spécifiques.",
     "dates": [],
     "actions": [
-     "Intégrer les nouvelles présentations de Spinraza (codes UCD 3400890054430 et 3400890054447) dans le logiciel de facturation",
-     "Configurer les règles de facturation pour ne valider ces produits que sur les indications thérapeutiques précisées (nourrissons, enfants pré-symptomatiques, types I et II)",
-     "Mettre à jour la nomenclature des spécialités facturables en sus dans le système d'information du DIM",
-     "Vérifier que les dossiers de séjour concernent bien les patients éligibles avant validation de la facturation en sus"
+     "Mettre à jour les référentiels de codage et de facturation pour inclure les deux nouvelles inscriptions (codes UCD 3400890054430 et 3400890054447).",
+     "Vérifier que les dossiers de séjour respectent les indications thérapeutiques strictes (types I et II, confirmation génétique SMN2) avant validation des factures.",
+     "Ajouter les nouvelles spécialités dans les listes de prix ou logiciels de gestion hospitalière si nécessaire."
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 0
+    }
    }
   },
   {
@@ -3307,20 +3952,19 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Ajout d'un nouveau produit remboursable en sus de l'hospitalisation",
-    "resume": "Un nouvel arrêté du 19 novembre 2026 ajoute le « Système de test du reflux gastro-oesophagien » à la liste des produits pris en charge en sus des prestations d'hospitalisation. Ce code (5458956) est intégré dans une nouvelle rubrique de l'annexe relative aux produits et prestations mentionnés à l'article L. 165-1 du code de la sécurité sociale. L'entrée en vigueur intervient treize jours après la publication au Journal officiel.",
+    "titre_court": "Ajout d'un nouveau produit pris en charge en sus des prestations d'hospitalisation",
+    "resume": "Un arrêté du 19 novembre 2026 ajoute à la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation le « Système de test du reflux gastro-oesophagien ». Ce produit, codé 5458956, est classé dans la LPP sous le titre V, chapitre 4, section 3.",
     "points_cles": [
      "Ajout du code 5458956 « Système de test du reflux gastro-oesophagien »",
-     "Intégration dans la liste des produits pris en charge en sus de l'hospitalisation",
-     "Création d'une nouvelle rubrique dans l'annexe de l'arrêté du 2 mars 2005",
-     "Entrée en vigueur effective treize jours après la publication"
+     "Nouvelle rubrique dans la liste des produits pris en charge en sus des prestations d'hospitalisation",
+     "Application de l'article L. 162-22-7 du code de la sécurité sociale"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "moyenne",
-    "justification": "Cette information concerne l'élargissement du panier de produits remboursables, impactant la facturation des séjours concernés.",
+    "justification": "Cette information met à jour la liste des produits remboursables en sus de l'hospitalisation, impactant le contrôle de gestion et la facturation.",
     "dates": [
      {
       "date": "2026-12-07",
@@ -3328,10 +3972,15 @@
      }
     ],
     "actions": [
-     "Mettre à jour les référentiels produits pour inclure le code 5458956",
-     "Paramétrer les logiciels de facturation pour permettre la codification de ce nouveau produit"
+     "Intégrer le nouveau code 5458956 dans les logiciels de facturation et de contrôle",
+     "Mettre à jour les référentiels produits internes pour inclure le « Système de test du reflux gastro-oesophagien »"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 10,
+     "retirees": 2
+    }
    }
   },
   {
@@ -3348,17 +3997,18 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "",
-    "resume": "Un arrêté du 18 novembre 2026 ajoute à la liste des produits et prestations pris en charge en sus de l'hospitalisation plusieurs références LPP relatives aux greffons osseux. Ces ajouts concernent les codes 3397423, 3376071, 3328630, 3377567, 3327397, 3363157, 3343717, 3349878, 3392704, 3350580, 3338113, 3343440, 3300429, 3347260, 3390958, 3324832, 3369622, 3391260, 3391567 et 3334405. L'entrée en vigueur est fixée au treizième jour suivant la publication au Journal officiel.",
+    "resume": "Un nouvel arrêté ajoute à la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation les références LPP correspondant aux greffons osseux. Ces ajouts concernent l'annexe de l'arrêté du 2 mars 2005 modifié.",
     "points_cles": [
-     "Ajout de codes LPP pour les greffons osseux",
-     "Prise en charge en sus des prestations d'hospitalisation"
+     "Ajout des codes LPP pour les greffons osseux",
+     "Prise en charge en sus des prestations d'hospitalisation",
+     "Modification de l'arrêté du 2 mars 2005"
     ],
     "champs": [
      "MCO"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Cet arrêté modifie la liste des produits facturables, impactant directement le recouvrement financier pour les établissements.",
+    "justification": "Cet arrêté modifie la liste des produits facturables, impactant directement le recouvrement pour les établissements réalisant ces actes.",
     "dates": [
      {
       "date": "2026-12-03",
@@ -3366,11 +4016,15 @@
      }
     ],
     "actions": [
-     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure les nouveaux codes LPP",
-     "Vérifier que les dossiers de séjour contenant des greffons osseux sont codés avec les nouvelles références",
-     "Informer les équipes de codage et de facturation de l'ajout de ces produits pris en charge"
+     "Mettre à jour la base de données des codes LPP dans le logiciel de facturation",
+     "Ajouter les nouvelles références (3397423, 3376071, etc.) au catalogue des produits facturables"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 2
+    }
    }
   },
   {
@@ -3388,13 +4042,13 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "PLFSS 2027 : nouvelle ponction de 100 M€ fragilise le financement des établissements",
-    "resume": "Les fédérations alertent sur une diminution supplémentaire de 100 millions d'euros du financement ONDAM Établissements de santé pour 2027, suite à l'adoption d'un amendement par le Sénat. Cette ponction s'ajoute aux restrictions de crédits déjà appliquées en 2026 (dotation, médicaments, FIR, Autonomie), accentuant la pression financière alors que les tarifs restent stables. Les fédérations demandent la restitution des crédits retenus et l'abondement de l'ONDAM à hauteur de 1,3 milliard d'euros.",
+    "titre_court": "PLFSS 2027 : nouvelle ponction de 100 M€ sur l'ONDAM établissements de santé",
+    "resume": "Les fédérations alertent sur une diminution supplémentaire de 100 millions d'euros du financement ONDAM Établissements de santé pour 2027, suite à l'adoption d'un amendement gouvernemental par le Sénat. Cette ponction s'ajoute aux restrictions de crédits déjà identifiées pour 2026 (dotation, médicaments, FIR, autonomie), accentuant la pression financière alors que les tarifs restent stables. Les fédérations demandent la restitution des crédits retenus et l'abondement de l'ONDAM 2027 à hauteur de 1,3 milliard d'euros.",
     "points_cles": [
-     "Ponction de 100 M€ sur l'ONDAM Établissements de santé pour 2027",
-     "Restitution demandée des crédits mis en réserve (coefficient prudentiel 2026 à 0,7%)",
-     "Abondement sollicité de l'ONDAM 2027 à hauteur de 1,3 milliard d'euros",
-     "Tarifs 2027 prévus stables malgré la baisse des financements globaux"
+     "Diminution de 100 M€ du financement ONDAM Établissements de santé pour 2027",
+     "Restitution des crédits non restitués en 2026 (dotation, médicaments, FIR, autonomie)",
+     "Demande d'abondement de l'ONDAM 2027 à hauteur de 1,3 milliard d'euros",
+     "Tarifs 2027 prévus stables malgré la baisse des financements"
     ],
     "champs": [
      "MCO",
@@ -3403,15 +4057,18 @@
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Ce texte impacte directement les recettes et la viabilité financière des établissements, avec un risque de non-remboursement ou de déficit structurel.",
+    "justification": "Ce texte impacte directement les recettes globales des établissements via le financement ONDAM et la restitution des crédits réservés.",
     "dates": [],
     "actions": [
-     "Surveiller l'adoption définitive du PLFSS 2027 et les amendements parlementaires",
-     "Préparer un dossier de réclamation auprès des autorités pour la restitution des crédits retenus en 2026",
-     "Mettre à jour les prévisions budgétaires annuelles en intégrant le scénario de baisse de financement",
-     "Informer la direction générale et les instances de gouvernance sur l'insécurité juridique et budgétaire"
+     "Préparer la restitution des crédits mis en réserve au titre du coefficient prudentiel 2026 (0,7 %)",
+     "Engager un dialogue avec les instances de financement concernant l'abondement de l'ONDAM 2027"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 1
+    }
    }
   },
   {
@@ -3421,23 +4078,23 @@
    "date": "2026-11-18",
    "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les…",
    "champs": [
-    "MCO"
+    "MCO",
+    "SMR"
    ],
    "id": "c0b489a3f96faa36",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS favorable à l'inscription de l'acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales",
-    "resume": "La HAS adopte un avis favorable pour l'inscription au tarif de l'acte de dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales. Cette inscription est conditionnée à des indications précises (myélome multiple symptomatique, amylose AL) excluant les formes indolentes ou sans signification clinique établie. L'avis précise également les conditions de réalisation technique et les éléments obligatoires du compte-rendu pour garantir la facturation correcte.",
+    "resume": "Le collège de la Haute Autorité de santé donne un avis favorable à l'inscription sur la liste des actes et prestations du dosage sérique des chaînes légères libres kappa et lambda. L'avis précise également les indications où l'apport n'a pas pu être établi en raison de données limitées.",
     "points_cles": [
-     "Inscription à la liste des actes (L. 162-1-7 CSS) pour le dosage sérique des chaînes légères libres kappa et lambda",
-     "Indications validées : myélome multiple symptomatique, bilan diagnostique de deuxième ligne, suivi thérapeutique et amylose AL",
-     "Indications refusées : gammapathie monoclonale indéterminée/rénale/neurologique, myélome indolent, plasmocytome solitaire",
-     "Conditions d'application : prescription stricte aux indications retenues et compte-rendu incluant éléments d'interprétation",
-     "Contrainte technique : maintien du même couple machine/réactif pour le suivi longitudinal d'un patient"
+     "Avis favorable à l'inscription du dosage sérique des chaînes légères libres kappa et lambda",
+     "Indications non retenues : gammapathie de signification indéterminée/rénale/neurologique, myélome indolent, plasmocytome solitaire",
+     "Conditions d'utilisation : prescription dans les indications retenues et compte-rendu complet"
     ],
     "champs": [
-     "MCO"
+     "MCO",
+     "SMR"
     ],
     "theme": "Financement et tarifs",
     "importance": "moyenne",
@@ -3445,7 +4102,12 @@
     "dates": [],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 7,
+     "retirees": 2
+    }
    }
   },
   {
@@ -3462,24 +4124,28 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "",
-    "resume": "L'ATIH publie une mise à jour des référentiels relatifs aux médicaments en AAP, AAC et CPC (anciennement ATU et Post-ATU). Ces documents actualisés sont disponibles au format CSV et XLSX. Les équipes doivent intégrer ces nouvelles listes dans leurs processus de codage.",
+    "titre_court": "Mise à jour des référentiels AAP AAC MEDATU pour le M10",
+    "resume": "Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU. Ces documents sont disponibles au format CSV et XLSX. Ils concernent spécifiquement la période du M10.",
     "points_cles": [
-     "Mise à jour des référentiels AAP, AAC et CPC",
-     "Concerne les médicaments en accès anticipé ou après autorisation temporaire d'utilisation"
+     "Disponibilité des fichiers CSV et XLSX pour le M10"
     ],
     "champs": [
      "MCO",
      "SMR"
     ],
     "theme": "Codage et nomenclatures",
-    "importance": "forte",
-    "justification": "L'absence de ces codes à jour dans les logiciels de codage entraînerait des erreurs de classification des séjours.",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une information de mise à jour des référentiels nécessaires au codage correct des médicaments.",
     "dates": [],
     "actions": [
-     "Télécharger les fichiers CSV et XLSX des référentiels mis à jour"
+     "Télécharger les référentiels mis à jour au format CSV ou XLSX"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 3
+    }
    }
   },
   {
@@ -3490,35 +4156,40 @@
    "extrait": "Alors que le Gouvernement a annoncé la préparation de nouvelles mesures d’efficience hospitalière...",
    "champs": [
     "MCO",
+    "SMR",
     "Psychiatrie"
    ],
    "id": "f8212bea7841c9a1",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "FHF appelle à un redressement des tarifs et une réforme structurelle pour l'ONDAM 2027",
-    "resume": "La FHF et les conférences hospitalières soulignent que le déficit des hôpitaux publics résulte d'un sous-financement structurel (1,7 Md€ RH, 900 M€ énergie) et non d'une inefficience. Elles alertent sur le risque qu'un ONDAM 2027 insuffisant ou basé sur des économies ciblées fragilise l'activité, l'investissement et l'accès aux soins.",
+    "titre_court": "Appel à des réformes structurelles et un redressement des tarifs hospitaliers pour 2027",
+    "resume": "La FHF et les conférences hospitalières soulignent que le déficit des hôpitaux publics résulte d'un sous-financement structurel lié aux chocs exogènes (Ségur de la santé, énergie) plutôt que d'une inefficience interne. Les rapports IGAS et IGF confirment cette inadéquation entre tarifs et coûts malgré une activité en hausse. L'organisation appelle à un ONDAM 2027 qui redresse les tarifs et privilégie l'efficience territoriale via les GHT.",
     "points_cles": [
-     "Déficit hospitalier principalement lié à un sous-financement structurel des tarifs (ONDAM) et non à une inefficience",
-     "Amélioration de l'activité (+4% en 2024, +5% attendus en 2025) contredit les hypothèses de baisse de productivité",
-     "L'efficience doit être recherchée au niveau territorial (GHT) et non par des économies sur le seul hôpital public",
-     "Risque majeur pour l'accès aux soins si l'ONDAM 2027 ne redresse pas les tarifs d'hospitalisation"
+     "Le déficit hospitalier est principalement dû à un sous-financement structurel (1,7 Md€ RH + 900 M€ énergie en 2023).",
+     "Les gains d'efficience doivent passer par le renforcement des filières territoriales et des GHT.",
+     "L'ONDAM 2027 doit impérativement inclure un redressement des tarifs d'hospitalisation pour éviter l'aggravation du déficit."
     ],
     "champs": [
      "MCO",
+     "SMR",
      "Psychiatrie"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Le texte impacte directement le modèle de financement (tarifs, ONDAM) et la stratégie de gestion des ressources humaines et financières du DIM.",
+    "justification": "Le texte traite directement de la crise de financement, des tarifs d'hospitalisation et de l'ONDAM 2027, impactant les recettes et le modèle économique.",
     "dates": [],
     "actions": [
-     "Analyser les conclusions des rapports IGAS et IGF pour orienter la stratégie financière du DIM",
-     "Préparer une analyse des impacts potentiels d'un ONDAM 2027 insuffisant sur les recettes et l'activité",
-     "Étudier le renforcement des filières territoriales de soins et le rôle des GHT dans l'optimisation des parcours",
-     "Surveiller la trajectoire pluriannuelle de programmation pour garantir un retour à l'équilibre"
+     "Veiller à ce que les décisions relatives à l'ONDAM 2027 intègrent un redressement des tarifs d'hospitalisation.",
+     "Privilégier les leviers d'efficience territoriaux (renforcement des GHT, optimisation des parcours) plutôt que les économies internes.",
+     "Surveiller la trajectoire pluriannuelle de programmation pour garantir l'accès aux soins et éviter les mesures simplistes."
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 1
+    }
    }
   },
   {
@@ -3527,35 +4198,35 @@
    "url": "https://www.fhf.fr/actualites/communiques-de-presse/campagne-budgetaire-2026-du-secteur-medico-social-des-orientations-qui-ne-suffiront-pas-securiser",
    "date": "2026-10-27",
    "extrait": "La Fédération Hospitalière de France (FHF) prend acte des grandes lignes de la campagne budgétaire...",
-   "champs": [],
+   "champs": [
+    "SMR"
+   ],
    "id": "eb7c0c29e407a733",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": false,
-    "titre_court": "Campagne budgétaire 2026 du secteur médico-social : insuffisance des financements",
-    "resume": "La Fédération Hospitalière de France (FHF) analyse la campagne budgétaire 2026 pour les établissements et services médico-sociaux (ESMS). Elle relève que les orientations, bien qu'entourées d'engagements gouvernementaux, ne permettent pas de couvrir l'évolution réelle des charges ni de restaurer durablement la situation financière des structures publiques. Le texte détaille les insuffisances des taux d'actualisation, les mesures d'efficience et le gel partiel des financements dépendance par certains départements.",
+    "titre_court": "Analyse de la campagne budgétaire 2026 du secteur médico-social par la FHF",
+    "resume": "La Fédération Hospitalière de France (FHF) analyse les orientations de la campagne budgétaire 2026 pour les établissements et services médico-sociaux (ESMS). Elle relève que, si certains engagements gouvernementaux sont maintenus, les financements annoncés restent insuffisants face à l'augmentation des charges. Le texte met en évidence un taux d'actualisation jugé trop faible, une mesure d'efficience de 54 M€ et une mise en réserve de 215 M€ qui fragilisent la situation financière des ESMS publics.",
     "points_cles": [
-     "Taux d'actualisation des moyens fixé à 0,92 % pour les personnes âgées et 0,95 % pour le handicap",
-     "Mesure d'efficience de 54 M€ impactant l'accompagnement et la qualité",
-     "Hausse de 3 points du taux de cotisation retraite employeur sans compensation intégrale",
-     "Taux d'évolution des tarifs hébergement (+0,9 %) et dépendance (+0,6 %) jugés insuffisants"
+     "Taux d'actualisation insuffisant (0,92 % pour les personnes âgées, 0,95 % pour le handicap)",
+     "Mesure d'efficience de 54 M€ et mise en réserve de 215 M€",
+     "Hausse des cotisations retraite employeur de 3 points sans compensation intégrale",
+     "Taux d'évolution des tarifs départementaux jugés très insuffisants"
     ],
-    "champs": [],
-    "theme": "Autre",
+    "champs": [
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
     "importance": "faible",
-    "justification": "Le texte traite de la situation financière du secteur médico-social (ESMS) qui ne relève pas des domaines spécifiques du PMSI, du codage ou de la facturation hospitalière.",
-    "dates": [
-     {
-      "date": "2026-06-16",
-      "objet": "Publication de l'instruction définissant la campagne budgétaire"
-     },
-     {
-      "date": "2026-06-18",
-      "objet": "Date de publication initiale du texte"
-     }
-    ],
+    "justification": "Il s'agit d'une analyse politique et financière concernant le secteur médico-social, sans incidence directe sur les processus techniques du PMSI, du codage ou de la facturation hospitalière.",
+    "dates": [],
     "actions": [],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 1
+    }
    }
   },
   {
@@ -3572,25 +4243,31 @@
    "synthese": {
     "pertinent": false,
     "titre_court": "PLFSS 2027 : alerte sur le financement de l'autonomie et la fusion des forfaits",
-    "resume": "Les fédérations médico-sociales alertent sur le Projet de Loi de Financement de la Sécurité Sociale (PLFSS) 2027, qui maintient un gel de crédits et réduit les objectifs de dépenses pour l'autonomie. Elles dénoncent une progression insuffisante des moyens face à l'inflation et demandent une trajectoire claire pour la généralisation de la fusion des forfaits soins et dépendance.",
+    "resume": "Les fédérations médico-sociales alertent sur le Projet de Loi de Financement de la Sécurité Sociale (PLFSS) 2027, qui maintient un gel de crédits et réduit les objectifs de dépenses pour l'autonomie. Elles dénoncent l'impossibilité de financer simultanément le développement de l'offre et l'évolution des charges face à l'inflation. Le texte souligne également la prolongation de l'expérimentation de la fusion des forfaits soins et dépendance sans calendrier de généralisation, tout en saluant deux dispositions spécifiques (mécanisme d'intéressement et financement des vaccinations).",
     "points_cles": [
-     "Gel de 215 M€ de crédits votés pour 2026 maintenu",
-     "Réduction définitive d'environ 100 M€ de l'objectif global de dépenses autonomie",
-     "Prolongation en 2027 de l'expérimentation fusion forfaits soins/dépendance sans calendrier de généralisation",
-     "Progression globale de 900 M€ jugée insuffisante pour couvrir inflation et développement"
+     "Gel de 215 M€ de crédits votés pour 2026 et réduction de l'objectif global de dépenses autonomie",
+     "Prolongation de l'expérimentation de la fusion des forfaits soins/dépendance sans trajectoire de généralisation",
+     "Mécanisme d'intéressement à l'efficience (article 39) et financement des vaccinations en sus (article 27)",
+     "Nécessité de clarifier la répartition des 900 M€ de progression pour éviter le gel des moyens ou les déficits"
     ],
     "champs": [
      "SMR"
     ],
     "theme": "Financement et tarifs",
     "importance": "moyenne",
-    "justification": "Le texte concerne les orientations budgétaires et la réforme du financement des établissements médico-sociaux (SMR), sans impact direct sur le codage, la facturation ou les indicateurs hospitaliers.",
+    "justification": "Le texte traite de l'évolution du financement médico-social (OGD) et des conditions de fonctionnement des établissements, sans impact direct sur le codage PMSI ou la facturation hospitalière.",
     "dates": [],
     "actions": [
-     "Demander au Gouvernement de préciser la répartition des 900 M€ et le taux d'évolution des moyens de fonctionnement en 2027",
-     "Engager dès le PLFSS 2027 une trajectoire progressive, organisée et sécurisée pour la généralisation de la fusion des forfaits soins et dépendance"
+     "Demander au Gouvernement de préciser la répartition des 900 M€ de progression de crédits en 2027",
+     "Exiger une trajectoire de généralisation progressive et sécurisée de la fusion des forfaits soins et dépendance",
+     "Appeler à augmenter les moyens pour financer le fonctionnement et tenir les engagements de développement de l'offre"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 0
+    }
    }
   },
   {
@@ -3602,36 +4279,44 @@
    "champs": [
     "MCO",
     "SMR",
+    "HAD",
     "Psychiatrie"
    ],
    "id": "7932daadba43eb54",
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "PLFSS 2027 : déficit de 1,3 Md€ et demande d'abondement de l'ONDAM",
-    "resume": "Les fédérations hospitalières alertent sur un manque à gagner de 1,3 milliard d'euros pour les établissements de santé en 2027 afin de couvrir les besoins croissants et compenser la hausse des charges. Elles demandent une réintégration dans l'ONDAM 2026 de 180 M€ (crédits MIGAC) et de 150 M€ (FIR), ainsi que la restitution du coefficient prudentiel de 440 M€. L'objectif global est d'atteindre une évolution de l'ONDAM Établissements de santé à +3,2 % hors CNRACL pour éviter la fragilisation financière des hôpitaux et cliniques.",
+    "titre_court": "PLFSS 2027 : déficit de 1,3 Md€ pour couvrir les besoins de soins et charges",
+    "resume": "PLFSS 2027 : en l’état, il manque 1,3 milliard d’euros aux établissements de santé pour couvrir les besoins croissants de soins des Français, faire face à la hausse des charges et répondre aux enjeux d’accès aux soins. Ce déficit résulte de gels définitifs de crédits en 2026 (dotation Établissements de santé et FIR) qui fragilisent la base de reconduction de l'ONDAM pour les années suivantes. Les fédérations demandent la réintégration de ces crédits gelés, la restitution du coefficient prudentiel et une évolution de l'ONDAM à +3,9 % total pour revaloriser des activités sous-financées comme la réanimation ou la pédiatrie.",
     "points_cles": [
-     "Déficit estimé de 1,3 milliard d'euros en 2027 pour les établissements de santé",
-     "Demande de réintégration de 180 M€ de crédits MIGAC et 150 M€ du FIR dans l'ONDAM 2026",
-     "Nécessité de restituer le coefficient prudentiel de 440 M€ pesant sur les tarifs des séjours",
-     "Objectif d'évolution de l'ONDAM Établissements de santé fixé à +3,2 % hors CNRACL"
+     "Déficit de 1,3 Md€ identifié dans le PLFSS 2027 pour couvrir les besoins et charges",
+     "Gels définitifs de 180 M€ (dotation Établissements) et 150 M€ (FIR) en 2026 impactant la base ONDAM 2027",
+     "Demande de réintégration des crédits gelés et restitution du coefficient prudentiel de 440 M€",
+     "Nécessité d'une évolution de l'ONDAM Établissements à +3,2 % hors CNRACL (+3,9 % total)",
+     "Priorité donnée au développement de l'HAD, à la vaccination et à la réforme du financement de la radiothérapie"
     ],
     "champs": [
      "MCO",
      "SMR",
+     "HAD",
      "Psychiatrie"
     ],
     "theme": "Financement et tarifs",
     "importance": "forte",
-    "justification": "Le texte concerne directement le financement des établissements (ONDAM, FIR), les dotations et les tarifs des séjours, avec un impact majeur sur la viabilité économique des structures.",
+    "justification": "Le texte concerne directement le financement global des établissements (ONDAM, FIR), les dotations spécifiques et la viabilité budgétaire face à l'évolution des charges.",
     "dates": [],
     "actions": [
-     "Vérifier la réintégration des 180 M€ de crédits MIGAC gelés dans l'objectif ONDAM Établissements de santé 2026",
-     "Vérifier la réintégration des 150 M€ de crédits FIR gelés dans l'objectif ONDAM 2026",
-     "S'assurer de la restitution du coefficient prudentiel de 440 M€ sur les tarifs des séjours",
-     "Surveiller l'évolution réelle de l'ONDAM Établissements de santé pour qu'elle atteigne +3,2 % hors CNRACL"
+     "Réintégrer dans l'ONDAM 2026 les 180 M€ de crédits mis en réserve sur la dotation Établissements de santé",
+     "Réintégrer dans l'ONDAM 2026 les 150 M€ de crédits mis en réserve sur la dotation du FIR",
+     "Restituer les 440 M€ du coefficient prudentiel pesant sur les tarifs des séjours",
+     "Négocier une évolution de l'ONDAM Établissements de santé à +3,2 % hors CNRACL et +3,9 % au total"
     ],
-    "modele": "qwen3.5:9b"
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 13,
+     "retirees": 1
+    }
    }
   },
   {
@@ -3649,15 +4334,14 @@
    "synthese": {
     "pertinent": true,
     "titre_court": "Avis HAS favorable à l'inscription d'une consultation infirmière pour les patients diabétiques de type 2 nouvellement insulino-traités",
-    "resume": "La HAS valide l'inscription à la liste des actes et prestations (LAP) d'une consultation infirmière dédiée aux patients diabétiques de type 2 nouvellement insulino-traités. Cette prestation complète la prise en charge multidisciplinaire pour ceux n'ayant pas pu bénéficier de soins en centre pluridisciplinaire. Elle s'inscrit dans le nouveau champ de compétences des infirmiers diplômés d'État défini par les textes de 2025 et 2026.",
+    "resume": "La HAS donne un avis favorable à l'inscription sur la liste des actes et prestations (LAP) d'une consultation infirmière dédiée aux patients diabétiques de type 2 nouvellement insulino-traités. Cette prestation vise à pallier ou compléter la prise en charge multidisciplinaire en centre pour les patients n'ayant pas bénéficié de soins suffisants. Le contenu de la consultation doit couvrir quatre axes : l'éducation thérapeutique, la gestion du risque d'hypoglycémie, la prévention des complications et le suivi clinique.",
     "points_cles": [
-     "Inscription à la LAP d'une consultation infirmière pour diabète de type 2 insulino-traité",
-     "Cible les patients non pris en charge ou partiellement dans un centre pluridisciplinaire",
-     "Contenu axé sur l'éducation thérapeutique, gestion du risque hypoglycémique et prévention des complications",
-     "Conditionné à la formation des infirmiers aux standards actuels de l'éducation thérapeutique"
+     "Avis favorable à l'inscription d'une consultation infirmière pour diabétiques de type 2 nouvellement insulino-traités",
+     "La prestation s'inscrit en complément des soins en centre pluridisciplinaire lorsque ceux-ci sont insuffisants",
+     "Le contenu doit inclure l'éducation thérapeutique, la gestion du risque d'hypoglycémie et le suivi clinique",
+     "Les infirmiers doivent être formés aux standards actuels de l'éducation thérapeutique"
     ],
     "champs": [
-     "MCO",
      "SMR"
     ],
     "theme": "Financement et tarifs",
@@ -3666,7 +4350,12 @@
     "dates": [],
     "actions": [],
     "modele": "qwen3.5:9b",
-    "statut": "avis"
+    "version": 2,
+    "statut": "avis",
+    "relecture": {
+     "controlees": 7,
+     "retirees": 0
+    }
    }
   }
  ]
