@@ -56,6 +56,7 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 - Un avis de la HAS sur un acte est toujours étiqueté « Avis, pas encore applicable », sans impact fort ni action.
 - Dans la synthèse de la semaine, les actions sont recopiées de celles des textes, jamais rédigées par le modèle.
 - « Le treizième jour suivant la publication » au Journal officiel est converti en date dans les échéances.
+- Une date antérieure à la publication du texte n'est pas une échéance. Quand un texte annonce une période (« du 1er février au 31 mars 2027 »), son début est ajouté à côté de sa fin.
 - Après un changement de consigne ou de contrôle, augmentez `VERSION_SYNTHESE` dans `veille/config.py` : les synthèses sont refaites la nuit, les plus récentes d'abord.
 - Pour changer de modèle, créez la variable de dépôt `LLM_MODEL` (par défaut `openai/gpt-oss-120b`). Pour changer de fournisseur, modifiez `API_URL` dans `veille/config.py`.
 

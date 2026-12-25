@@ -99,3 +99,12 @@ def test_resume_sans_liaison_orpheline_et_actions_a_l_infinitif():
     assert controles.sans_liaison("La HAS est favorable. Enfin, rien.") == "La HAS est favorable. Enfin, rien."
     ok = lambda x: bool(controles.RE_CONSIGNE.match(x))
     assert ok("Mettre à jour le LPP") and ok("Ne pas coder l'acte") and ok("S'assurer du suivi") and not ok("Radié le code 3423161")
+
+
+def test_debut_de_periode_ajoute_et_dates_passees_ecartees():
+    texte = "Le recueil s'étend du 1er février au 31 mars 2027. Formation du 3 au 5 mai 2027."
+    r = {"dates": [{"date": "2024-01-04", "objet": "Fin de l'autorisation"}, {"date": "2027-03-31", "objet": "Clôture"}]}
+    for _ in range(2):  # rejoué à chaque publication, sans doublon
+        r = controles.sans_dates_passees(controles.ajouter_debuts(r, texte), {"date": "2026-12-15"})
+    assert [(d["date"], d["objet"]) for d in r["dates"]] == [
+        ("2027-02-01", "Début de la période qui se termine le 31 mars 2027"), ("2027-03-31", "Clôture")]

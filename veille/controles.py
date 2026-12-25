@@ -71,6 +71,34 @@ def ajouter_date_relative(r, article, texte):
     return r
 
 
+def sans_dates_passees(r, article):
+    """Une date antérieure à la publication du texte est un rappel, pas une échéance."""
+    r["dates"] = [d for d in r["dates"] if d["date"] >= article["date"]]
+    return r
+
+
+def ajouter_debuts(r, texte):
+    """« Du 1er février au 31 mars 2027 » : quand la fin est une échéance, le début en est une aussi."""
+    connues = {d["date"] for d in r["dates"]}
+    for m in RE_PERIODE.finditer(" ".join(texte.split())):
+        try:
+            fin = date(int(m["an2"]), _mois(m["mois2"]), int(m["jour2"]))
+            debut = date(int(m["an1"] or fin.year), _mois(m["mois1"] or m["mois2"]), int(m["jour1"]))
+        except ValueError:  # date impossible
+            continue
+        if fin.isoformat() in connues and debut < fin and debut.isoformat() not in connues:
+            connues.add(debut.isoformat())
+            jour = "1er" if fin.day == 1 else fin.day
+            r["dates"].append({"date": debut.isoformat(),
+                               "objet": f"Début de la période qui se termine le {jour} {MOIS[fin.month - 1]} {fin.year}"})
+    r["dates"].sort(key=lambda d: d["date"])
+    return r
+
+
+def _mois(nom):
+    return MOIS.index(nom.lower()) + 1
+
+
 # --- Expressions qui doivent figurer dans le texte source ---------------------------
 # Elles changent le sens d'une consigne : on ne les accepte pas si le LLM les a ajoutées ou déformées.
 RE_SENSIBLES = re.compile(
@@ -228,6 +256,9 @@ def relire(r, source, interroger):
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
         "septembre", "octobre", "novembre", "décembre"]
+RE_PERIODE = re.compile(
+    rf"\bdu (?P<jour1>\d{{1,2}})(?: ?er)?(?: (?P<mois1>{'|'.join(MOIS)}))?(?: (?P<an1>20\d\d))? au "
+    rf"(?P<jour2>\d{{1,2}})(?: ?er)? (?P<mois2>{'|'.join(MOIS)}) (?P<an2>20\d\d)", re.I)
 RE_SANS_SUJET = re.compile(r"(?:Ils?|Elles?|Ce|Cet|Cette|Ces)\b")
 
 
@@ -266,4 +297,5 @@ def appliquer_regles(r, article, texte):
     r["actions"] = [x for x in r["actions"] if RE_CONSIGNE.match(x.replace("’", "'"))]
     r["resume"] = " ".join(p for p in phrases(r["resume"]) if not expressions_absentes(p, texte)) or NON_CONFIRME
     r["resume"] = resume_lisible(sans_liaison(r["resume"]), article)
-    return ajouter_date_relative(appliquer_avis(r, article, texte), article, texte)
+    r = ajouter_date_relative(appliquer_avis(r, article, texte), article, texte)
+    return sans_dates_passees(ajouter_debuts(r, texte), article)
