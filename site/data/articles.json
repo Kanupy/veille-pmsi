@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-25T05:58:47+00:00",
+ "maj": "2026-12-25T09:18:59+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T05:58:46+00:00"
+   "derniere_reussite": "2026-12-25T09:17:28+00:00"
   }
  },
  "semaines": [
@@ -104,59 +104,8 @@
   },
   {
    "lundi": "2026-12-14",
-   "synthese": {
-    "titre": "Fin de la pénalité qualité et nouveaux codes LPP",
-    "resume": "La semaine a été marquée par l'adoption du PLFSS 2027 avec des financements jugés insuffisants par les établissements. Parallèlement, le décret abroge la pénalité financière liée aux indicateurs de qualité tout en instaurant un nouveau dispositif de valorisation des données transmises. L'ATIH a publié les guides et nomenclatures pour la campagne PMSI 2027, incluant des mises à jour majeures pour la psychiatrie (remplacement du fichier R3A par le RPSA) et des réformes spécifiques en radiothérapie et dialyse. Enfin, de nouvelles règles encadrent la facturation des implants mammaires et l'enquête ATIH sur les achats de médicaments.",
-    "points_cles": [
-     {
-      "texte": "Suppression de la pénalité financière liée aux indicateurs de qualité et mise en place d'un nouveau mécanisme de valorisation des données transmises.",
-      "textes": [
-       "597dd402237bcca1"
-      ]
-     },
-     {
-      "texte": "L'arrêté du 15 décembre ajoute les implants mammaires (code LPP 3139879) à la liste des produits pris en charge en sus de l'hospitalisation.",
-      "textes": [
-       "686c72cdd41cdbbc"
-      ]
-     },
-     {
-      "texte": "Le Guide méthodologique Psychiatrie 2027 est publié en version provisoire avec le remplacement du fichier R3A par le fichier RPSA et l'extension du code M aux dentistes.",
-      "textes": [
-       "991df5fe83668d67"
-      ]
-     },
-     {
-      "texte": "L'enquête ATIH sur les achats et consommations de médicaments concerne les données de l'année 2026 avec une transmission prévue entre février et mars 2027.",
-      "textes": [
-       "da8804ee4ff47b95"
-      ]
-     },
-     {
-      "texte": "Les modifications du regroupement GHM pour 2027 concernent la refonte de la nomenclature CMD06K ainsi que les réformes spécifiques radiothérapie et dialyse.",
-      "textes": [
-       "10286f7052471c2f",
-       "46231e61710d5172"
-      ]
-     },
-     {
-      "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale.",
-      "textes": [
-       "f7c88083531a9400"
-      ]
-     }
-    ],
-    "actions": [
-     "Mettre à jour les procédures internes pour cesser d'appliquer la pénalité financière liée aux indicateurs de qualité.",
-     "Vérifier que le système de recueil des données d'activité est conforme aux nouvelles exigences de transmission pour bénéficier de la valorisation.",
-     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3139879",
-     "Vérifier que le logiciel de recueil est paramétré pour produire le fichier RPSA et non plus le R3A",
-     "Préparer la prochaine campagne budgétaire et tarifaire en identifiant les arbitrages nécessaires pour compenser les charges nouvelles (CNRACL, SMIC)"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2
-   },
-   "empreinte": "4c60953afedc6144",
+   "synthese": null,
+   "empreinte": null,
    "textes": [
     "d5b4fe0f4e634019",
     "0752e0b36233bebd",
@@ -195,63 +144,8 @@
   },
   {
    "lundi": "2026-12-07",
-   "synthese": {
-    "titre": "Radiations de médicaments et mises à jour MAGIC 2027",
-    "resume": "Cette semaine, plusieurs textes modifient le périmètre des spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation, avec effet au 1er janvier 2027. Parallèlement, l'ATIH impose la mise à jour obligatoire des versions MAGIC pour les transmissions DRUIDES M11 et publie les guides méthodologiques provisoires pour 2027 (SMR, HAD, MCO). Ces documents introduisent de nouvelles règles de codage, notamment pour le catalogue CSAR, la gestion des épisodes de radiothérapie et la facturation des actes de réadaptation.",
-    "points_cles": [
-     {
-      "texte": "Radiation de plusieurs spécialités (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) du remboursement en sus des prestations d'hospitalisation.",
-      "textes": [
-       "cdd5e6b706f41e32",
-       "4f06effcc935d6ac",
-       "3bab5f680a21d40f",
-       "fe6787bc74eb9a84"
-      ]
-     },
-     {
-      "texte": "Mise à jour obligatoire des logiciels de recueil et facturation vers la version MAGIC 5.12.0 (et 5.12.1 pour certains établissements psychiatriques) avant le M1 2026.",
-      "textes": [
-       "f90241c5add95c51"
-      ]
-     },
-     {
-      "texte": "Le catalogue CSAR remplace le CSARR comme nomenclature de référence obligatoire pour les actes de réadaptation dès le 1er janvier 2027.",
-      "textes": [
-       "50c2a15d19a43d9b",
-       "43a2eb029a60d9b1"
-      ]
-     },
-     {
-      "texte": "Nouvelles règles de codage pour la gestion des RUM sans admission administrative et des épisodes de soins de radiothérapie en MCO.",
-      "textes": [
-       "d69813d3103010c3",
-       "af3b80e14fd8ef25"
-      ]
-     },
-     {
-      "texte": "Modification du guide méthodologique SMR concernant le calcul du RHA et le remplacement du CSARR par le CSAR pour les soins palliatifs.",
-      "textes": [
-       "50c2a15d19a43d9b"
-      ]
-     },
-     {
-      "texte": "Nouvelles dispositions de codage en HAD pour les sédations, la douleur et l'association des modes de prise en charge.",
-      "textes": [
-       "f41b9bc09f469480"
-      ]
-     }
-    ],
-    "actions": [
-     "Autoriser l'accès au dépôt JFrog Artifactory (https://atih.jfrog.io) sur le port 443 via les dispositifs de sécurité de l'établissement",
-     "Mettre à jour les logiciels de recueil vers la version MAGIC 5.12.0 pour tous les établissements avant le M1 2026",
-     "Mettre à jour les nomenclatures et logiciels de facturation pour exclure les codes UCD 3400894062066 et 3400894062127 du champ 'prise en charge en sus'",
-     "Mettre à jour les listes de médicaments facturables en sus des prestations d'hospitalisation dans le logiciel de facturation",
-     "Mettre à jour les nomenclatures et les règles de facturation pour exclure ces produits du remboursement en sus des prestations d'hospitalisation"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2
-   },
-   "empreinte": "d21e15b97b443bad",
+   "synthese": null,
+   "empreinte": null,
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -1965,69 +1859,413 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Guide Méthodologique Psychiatrie 2027 : version provisoire et changements majeurs",
-    "resume": "Le Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie pour 2027 est publié en version provisoire le 15 décembre 2026. Il définit les règles de production applicables au 1er janvier 2027, notamment la distinction des RAA selon le statut des professionnels et l'extension du code M aux dentistes. Le fichier R3A est remplacé par le fichier RPSA, et le nombre d'activités éligibles passe à quatre.",
-    "points_cles": [
-     "Le fichier R3A est remplacé par le fichier RPSA",
-     "Les actes des professionnels libéraux ou médecins salariés sont déclarés en activité de ville",
-     "Le code M inclut désormais les chirurgiens-dentistes et le code S les sophrologues",
-     "L'acte de réunion clinique ne s'applique qu'aux établissements pénitentiaires"
-    ],
+    "titre_court": "",
+    "resume": "Le document ci-joint est la version provisoire du Guide méthodologique de production du recueil d'informations médicalisé en psychiatrie applicable au 1er janvier 2027. Pour faciliter la lecture, les modifications intervenues par rapport à la version de 2026 sont signalées par un surlignage jaune.",
+    "points_cles": [],
     "champs": [
      "Psychiatrie"
     ],
     "theme": "Recueil et transmission",
     "importance": "forte",
-    "justification": "Ce document modifie les fichiers produits (R3A vers RPSA), les codes de professions et les règles de déclaration des activités, impactant directement le recueil.",
-    "dates": [],
-    "actions": [
-     "Vérifier que le logiciel de recueil est paramétré pour produire le fichier RPSA et non plus le R3A",
-     "Mettre à jour les nomenclatures de professions pour inclure les chirurgiens-dentistes dans le code M et les sophrologues dans le code S",
-     "S'assurer que la déclaration des actes des professionnels libéraux ou médecins salariés est effectuée en activité de ville"
+    "justification": "Le guide fixe les règles de recueil et de codage de l'année.",
+    "dates": [
+     {
+      "date": "2027-01-01",
+      "objet": "Application du guide"
+     }
     ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 13,
-     "retirees": 2
-    }
+    "actions": [],
+    "modele": "aucun",
+    "version": 2
    },
    "nouveautes": {
     "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_m%C3%A9thodologique_PSY_Provisoire_v2027.pdf",
     "pages": 88,
-    "version": 2,
-    "points": [
+    "version": 3,
+    "passages": [
      {
-      "texte": "Pour les établissements anciennement financés par l'objectif quantifié national (ex-OQN), seuls les soins ambulatoires réalisés par des professionnels non médicaux salariés donnent lieu à la production de RAA ; les actes des professionnels libéraux ou médecins salariés sont déclarés au titre de l'activité de ville.",
-      "page": 13
+      "page": 2,
+      "texte": "précédente publiée au Bulletin officiel Santé-Protection sociale – Solidarités du 【04 juin 2026】 〖26 juin〗"
      },
      {
-      "texte": "Le recueil des soins ambulatoires dans les établissements visés aux articles d et e de l'article L. 162-22 du code de la sécurité sociale est en cours d'arbitrage, avec une information susceptible d'être modifiée dans une republication.",
-      "page": 13
+      "page": 8,
+      "texte": "médicalisé en psychiatrie (RIM-P) comporte deux supports 【communs à tous les établissements publics et privés】 :"
      },
      {
-      "texte": "Le fichier R3A est remplacé par le fichier RPSA dans la liste des fichiers produits par les établissements.",
-      "page": 43
+      "page": 8,
+      "texte": "• le résumé d’activité ambulatoire (RAA) pour tous les soins ambulatoires 〖réservé aux établissements anciennement financés par dotation annuelle de financement (ex-DAF).〗"
      },
      {
-      "texte": "Le nombre de formes d'activités éligibles passe de trois à quatre.",
-      "page": 77
+      "page": 9,
+      "texte": "concerne notamment la psychiatrie de liaison en établissement sanitaire ou médicosocial【. Dans les établissements visés aux a, b et c de l’article L. 162-22 du code de la sécurité sociale,】 elle"
      },
      {
-      "texte": "L'acte de réunion clinique ne s'applique qu'aux établissements pénitentiaires visés aux articles L. 162-22 a, b et c du code de la sécurité sociale.",
-      "page": 82
+      "page": 9,
+      "texte": "Sont exclues du dispositif :"
      },
      {
-      "texte": "Le code M inclut désormais les professions de médecin, sage-femme et chirurgien-dentiste selon le Code de la santé publique.",
-      "page": 84
+      "page": 9,
+      "texte": "• l’activité d’expertise (【article】 〖D. 162-6〗 D. 162-7 du C【ode de la sécurité sociale】〖SS〗) ;"
      },
      {
-      "texte": "Le code S inclut désormais les aides-soignants, socio-esthéticiens, pairs aidants, médiateurs de santé, sophrologues, animateurs et musicothérapeutes.",
-      "page": 85
+      "page": 10,
+      "texte": "Sont exclues du dispositif :"
      },
      {
-      "texte": "Le personnel administratif est exclu du recueil car il ne réalise pas de soins.",
-      "page": 85
+      "page": 10,
+      "texte": "【• les activités d’expertises « médicolégales » (articles R4127-105 à R4127-108 du Code de la santé publique)】"
+     },
+     {
+      "page": 10,
+      "texte": "【Cas particuliers : En cas de prise en charge sur plusieurs structures à temps partiel du même établissement (entité juridique), l'établissement à la possibilité soit :】"
+     },
+     {
+      "page": 10,
+      "texte": "【• d'utiliser un seul séjour avec des mouvements entre les unités médicales en fonction des venues / séances d'un même patient ;】"
+     },
+     {
+      "page": 11,
+      "texte": "(entité juridique), l'établissement à la possibilité soit :"
+     },
+     {
+      "page": 11,
+      "texte": "【• de faire co-exister plusieurs séjours. Dans tous les cas, il ne peut pas y a voir de venues/séances synchrone sur plusieurs unités médicales. En cas de prise en charge à temps partiel sur une période où existe par ailleurs une prise en charge en accueil familial thérapeutique ou en appartement thérapeutique au sein du même établissement (entité juridique), l'établissement peut déroger aux règles ci-dessus et faire co-exister plusieurs séjours : en appartement thérapeutique et temps partiel, ou en accueil familial thérapeutique et temps partiel.】"
+     },
+     {
+      "page": 13,
+      "texte": "dans le cadre de soins ambulatoires, par exemple :"
+     },
+     {
+      "page": 13,
+      "texte": "【• prises en charge en ambulatoire par d’autres dispositifs que le CMP et le CATTG.】"
+     },
+     {
+      "page": 13,
+      "texte": "sociale (établissements anciennement financés par l’objectif quantifié national, ex-OQN), 【seuls les soins ambulatoires réalisés par les professionnels non médicaux salariés de l’établissement donnent lieu à la production de RAA. Les prises en charge réalisées par des professionnels libéraux ou des médecins salariés sont déclarés au titre de l'activité de ville】〖. les soins ambulatoires sont considérés comme une activité libérale〗 et ne donnent pas lieu à la production de RAA. 【Le recueil des soins ambulatoires dans les établissements de santé visés aux d et e de l’article L. 162-22 du code de la sécurité sociale est en cours d’arbitrage. Les informations de ce guide méthodologique relatives à ce sujet sont susceptibles d’être modifiées dans une republication du guide méthodologique.】"
+     },
+     {
+      "page": 13,
+      "texte": "【L’hôpital de jour (HdJ) dispense des séquences spécifiques de soins, qui peuvent compléter des soins dispensés dans d’autres modes de prise en charge. Il s’agit d’un dispositif qui s’intègre dans le parcours de soins gradué du patient majeur ou mineur et qui peut intervenir :】"
+     },
+     {
+      "page": 13,
+      "texte": "【- Après une prise en charge en hospitalisation complète (afin de poursuivre la stabilisation du patient en dehors de l’unité d’hospitalisation temps plein) ;】"
+     },
+     {
+      "page": 13,
+      "texte": "【- En amont de l’hospitalisation complète (afin de la prévenir) ;】"
+     },
+     {
+      "page": 13,
+      "texte": "【- En alternative à l’hospitalisation complète. L’HdJ peut aussi être un mode de prise en charge permettant l’accès à des bilans, ou soins spécifiques non disponibles en ambulatoire et ne nécessitant pas une hospitalisation complète (exemple : Administration d’un traitement réservé à l’usage hospitalier nécessitant une surveillance, bilan neuropsychologique complexe…).】"
+     },
+     {
+      "page": 21,
+      "texte": "【La durée correspond à l’intervalle entre l’entrée et la sortie du patient de la structure】."
+     },
+     {
+      "page": 26,
+      "texte": "activité de psychiatrie ambulatoire【.】 〖hormis les établissements anciennement financés par l’objectif quantifié national.〗"
+     },
+     {
+      "page": 27,
+      "texte": "CATTG et les unités de soins à domicile en établissement pénitentiaire. 【Cette forme d’activité n’est attendue que pour les établissements visés aux a, b et c de l’article L. 162-22 du code de la sécurité sociale.】"
+     },
+     {
+      "page": 27,
+      "texte": "【Cette forme d’activité n’est attendue que pour les établissements visés aux a, b et c de l’article L. 162-22 du code de la sécurité sociale.】"
+     },
+     {
+      "page": 28,
+      "texte": "supra dans le point 2.1 :"
+     },
+     {
+      "page": 28,
+      "texte": "• diagnostic principal ou motif de prise en charge principal. 【En ambulatoire, ce diagnostic correspond généralement à la pathologie chronique pour laquelle le patient est pris en charge. Il doit impérativement être réévalué annuellement ;】"
+     },
+     {
+      "page": 28,
+      "texte": "【Ils doivent être actualisés en fonction des l’évolution clinique du patient et de sa prise en charge et doivent être réévalué à minima annuellement ;】"
+     },
+     {
+      "page": 28,
+      "texte": "【Pour rappel, les actes ambulatoires réalisés par les professionnels médicaux des établissements visés au d et e de l’article L. 162-22 du code de la sécurité sociale ne donnent pas lieu à la production de RAA.】"
+     },
+     {
+      "page": 28,
+      "texte": "activité de psychiatrie ambulatoire 〖hormis les établissements de santé visés aux d et e de l’article L. 162-22 du code de la sécurité sociale (établissements anciennement financés par l’objectif quantifié national, ex-OQN).〗"
+     },
+     {
+      "page": 29,
+      "texte": "【Les unités médicales de gérontopsychiatrie, de grands adolescents et jeunes adultes, de centres d’accueil et de crise spécialisé et des soins post-aigus de réhabilitation intensive ne peuvent pas être des unités de prise en charge ambulatoires.】"
+     },
+     {
+      "page": 29,
+      "texte": "Les unités 【médicales】 dont le type est EMPP ou EMPPA doivent réaliser de l’activité sous forme d’actes"
+     },
+     {
+      "page": 35,
+      "texte": "〖Voici ci-dessous quelques exemples de codage de la variable “Modalité de la prise en charge au cours de la venue ou de la séance”〗"
+     },
+     {
+      "page": 35,
+      "texte": "Par ailleurs :"
+     },
+     {
+      "page": 35,
+      "texte": "〖- Une venue/séance de 4 heures avec une intervention longue de 3 heures avec une prédominance de groupe avec un infirmier et une autre intervention plus courte à prédominance individuelle d’1 heure avec un psychologue :〗"
+     },
+     {
+      "page": 35,
+      "texte": "〖o 3 : Prise en charge à prédominance de groupe et mono intervenant〗"
+     },
+     {
+      "page": 35,
+      "texte": "〖- Une venue/séance de 4 heures avec une intervention longue de 3 heures avec une prédominance de groupe avec un infirmier et un psychologue et une autre intervention plus courte à prédominance individuelle d’1 heure avec un psychologue :〗"
+     },
+     {
+      "page": 35,
+      "texte": "〖o 4 : Prise en charge à prédominance de groupe et pluri intervenants〗"
+     },
+     {
+      "page": 35,
+      "texte": "〖- Une venue/séance de 4 heures avec une intervention de 3 heures avec une prédominance individuelle avec un infirmier et une autre intervention à prédominance individuelle d’1 heure avec un psychologue :〗"
+     },
+     {
+      "page": 35,
+      "texte": "〖o 1 : Prise en charge à prédominance individuelle et mono intervenant〗"
+     },
+     {
+      "page": 35,
+      "texte": "〖- Une venue/séance de 4 heures avec une intervention longue à prédominance individuelle de 3 heures avec un infirmier et une autre intervention plus courte à prédominance groupale d’1 heure avec un autre infirmier :〗"
+     },
+     {
+      "page": 36,
+      "texte": "〖o 1 : Prise en charge à prédominance individuelle et mono intervenant〗"
+     },
+     {
+      "page": 36,
+      "texte": "infirmier :"
+     },
+     {
+      "page": 36,
+      "texte": "〖- Une venue/séance de 5 heures avec une intervention longue à prédominance individuelle de 4 heures avec un infirmier et un psychologue une autre intervention plus courte à prédominance individuelle d’1 heure avec un médecin :〗"
+     },
+     {
+      "page": 36,
+      "texte": "〖o 2 : Prise en charge à prédominance individuelle et pluri intervenants〗"
+     },
+     {
+      "page": 40,
+      "texte": "facturation (RSF) couvrant toute leur activité 【à temps complet et à temps partiel】 (voir le point 1 ci-dessus)."
+     },
+     {
+      "page": 40,
+      "texte": "Il est produit par tous les établissements de santé publics et privés 〖à l’exception de ceux visés aux d et e de l’article L. 162-22 du code de la sécurité sociale (CSS) (établissements anciennement financés par l’objectif quantifié national, ex-OQN).〗"
+     },
+     {
+      "page": 43,
+      "texte": "par l’objectif quantifié national, ex-OQN) :"
+     },
+     {
+      "page": 43,
+      "texte": "• fichiers de RPSA【, fichier de R3A】, les fichiers complémentaires anonymes FICHCOMPA"
+     },
+     {
+      "page": 43,
+      "texte": "• fichier ANO 【et Ano-Ambu qui réunissent les informations nécessaires au chainage enregistrées dans les RSF, VID-Chainage et VID-IPP】 ;"
+     },
+     {
+      "page": 46,
+      "texte": "qui produisent des résumés standardisés de facturation (RSF) pour 〖toute〗 leur 【activité à temps complet et temps partiel】 ne produisent pas de fichier VID-HOSP, les variables identifiantes nécessaires au calcul du numéro anonyme étant présentes dans le RSF « A » Début de facture6 【ou à défaut dans le VID- Chainage. Pour leur activité ambulatoire, ils doivent produire pour chaque patient pris en charge un VID-IPP.】"
+     },
+     {
+      "page": 49,
+      "texte": "【Son emploi n’est pas réservé à une catégorie particulière de professionnels. Tous les professionnels de santé et socio-éducatifs prenant en charge le patient, et habilités à coder pour le RIM-P peuvent utiliser des codes de la CIM-10 à usage PMSI pour décrire le patient et sa prise en charge, dans le strict respect des règles de codage en vigueur dans l’établissement1. Par exemple, un patient par ailleurs diagnostiqué pour un trouble affectif bipolaire. Tout professionnel de santé et socio-éducatifs, habilité au codage et prenant en charge le patient, est autorisé à coder pour le RIM-P un code de la catégorie F31. Le diagnostic étant établi auparavant pas un médecin et le patient étant pris en charge pour cette pathologie.】"
+     },
+     {
+      "page": 49,
+      "texte": "【Dans le cadre d’un codage dans le champ d’activité de la psychiatrie, il faut dans la mesure du possible utiliser l’ordre de priorisation suivant pour le codage du diagnostic principal (par ordre décroissant de priorité) :】"
+     },
+     {
+      "page": 49,
+      "texte": "【- usage d’un code de la pathologie causale (généralement un code du chapitre V de la CIM-10】"
+     },
+     {
+      "page": 49,
+      "texte": "【- usage d’un code de symptômes, signes et résultats anormaux d'examens cliniques et de laboratoire, non classés ailleurs (chapitre XVIII de la CIM-10 R00-R99)】"
+     },
+     {
+      "page": 49,
+      "texte": "【- usage d’un code de facteurs influant sur l'état de santé et motifs de recours aux services de santé (chapitre XXI de la CIM-10 Z00-Z99)】"
+     },
+     {
+      "page": 77,
+      "texte": "au cours d’une prise en charge correspondant à l’une des 〖trois〗 【quatre formes d’】activités suivantes :"
+     },
+     {
+      "page": 77,
+      "texte": "【Tout acte recueilli doit faire l’objet d’une consignation explicite dans le dossier médical du patient, permettant d’en attester la réalisation et d’en caractériser le contenu. Cependant, toute consignation dans le dossier médical ne correspond pas nécessairement un acte au sens du RIM-P.】"
+     },
+     {
+      "page": 78,
+      "texte": "【Cela signifie qu’un entretien avec le patient suivi par un entretien avec les proches (en présence ou en l'absence du patient) ne pourra faire l'objet de 2 actes (E puis EA ou EF) que si cela correspond à 2 temps d'entretiens formalisés, distincts et faisant l'objet d'une traçabilité à part entière dans le dossier. Exemples de situations où la succession d’acte serait possible :】"
+     },
+     {
+      "page": 79,
+      "texte": "Exemples de situations où la succession d’acte serait possible :"
+     },
+     {
+      "page": 79,
+      "texte": "【• Une évaluation neuropsychologique réalisée par un psychologue avec le patient seul, puis un entretien avec un psychologue et un pédopsychiatre avec le patient et sa famille ou le projet de soins est réabordé et les traitements sont renouvelés. Dans cette situation vous pouvez coter un Entretien \"E\", puis un entretien \"EF\".】"
+     },
+     {
+      "page": 79,
+      "texte": "【• Un patient participe le matin avec le psychologue à l'une des 15 séances individuelles d'entrainement de la cognition sociale qui ont été planifiées dans le programme de soins du patient. Dans un second temps, le même psychologue, voit les parents et le patient afin d'évaluer l'autonomie du patient à son domicile et commencer à constituer un dossier MDPH qui sera transmis au pédopsychiatre. Les deux temps sont tracés dans le dossier du patient, l'un pour synthétiser les séances d'entrainement de la cognition sociale, l'autre avec une transmission des résultats de l'évaluation au pédopsychiatre. Dans cette situation vous pouvez coter un Entretien \"E\", puis un entretien \"EF\".】"
+     },
+     {
+      "page": 79,
+      "texte": "【• Le patient réalise avec son psychiatre une des séances de psychothérapie prévue dans le cadre de son projet thérapeutique individualisé. Dans un second temps, le psychiatre voit le patient en présence de ses parents afin de présenter un programme d’éducation thérapeutique auquel cette famille peut participer. Le psychiatre présente les objectifs de ce programme, ses modalités de participation et réponds aux questions du patient et de ses parents. Le psychiatre trace dans le dossier du patient le compte rendu de la séance de psychothérapie. Il réalise également un compte rendu de l’entretien du patient avec sa famille et adresse un message à l’infirmier coordonnateur du programme d’éducation thérapeutique afin de présenter rapidement l’histoire du patient et de planifier cette prise en charge. Dans cette situation vous pouvez coter un Entretien \"E\", puis un entretien \"EF\".】"
+     },
+     {
+      "page": 79,
+      "texte": "【Exemples de situations où la succession d’acte n’est pas acceptée :】"
+     },
+     {
+      "page": 79,
+      "texte": "【• Dans un premier temps un pédopsychiatre voit le patient seul. Au cours de ce temps de prise en charge, le pédopsychiatre examine le patient et constate l'évolution de la pathologie depuis la dernière consultation. Dans un second temps, le pédopsychiatre voit seul les parents de ce jeune patient afin d'évoquer notamment l'agressivité du patient envers ses parents au domicile. Dans un troisième temps, le pédopsychiatre voit le patient avec ses parents. Il renouvelle les traitements du patient, explique les prochaines échéances. Ce troisième temps est l'occasion de réévoquer en présence du patient les problématiques d'agressivité. Ici, même si la prise en charge se déroule en plusieurs temps, il n'y a pas de \"temps distinct\" au sens où il existe une continuité dans la prise en charge, c'est une prise en charge de suivi de la pathologie. Il est recommandé ici de ne coter qu'un acte d'entretien de type EF.】"
+     },
+     {
+      "page": 79,
+      "texte": "【• Le psychologue réalise dans un premier temps avec le patient seul une évaluation de la dépression à l'aide de plusieurs tests. Le même psychologue réalise immédiatement une restitution des résultats de ces tests avec le patient et ses parents et définit une stratégie de suivi du patient. Ici, même si la prise en charge se déroule en plusieurs temps, il n'y a pas de \"temps distinct\" au sens où il existe une continuité dans la prise en charge. Il est recommandé ici de ne coter qu'un acte d'entretien de type EF.】"
+     },
+     {
+      "page": 79,
+      "texte": "【Situation d’entretien téléphonique L’échange doit faire l’objet d’une traçabilité dans le dossier du patient. Les appels à objectif organisationnel, tels qu’une confirmation de rendez-vous ou l’explication d’un motif d’annulation de rendez-vous ne constituent pas des actes à recueillir. Par ailleurs concernant les entretiens téléphoniques et particulièrement lorsque la prise en charge débute par cette modalité, le recueil mis en place doit respecter les règles formalisées par l’établissement autour de l’information du patient, de la création du dossier médical et du respect de l’identitovigilance.】"
+     },
+     {
+      "page": 80,
+      "texte": "【Les démarches incluent les demandes suivantes (liste non exhaustive) :】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Dossier de demande d'Allocation Personnalisée d'Autonomie (APA)】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Dossier pour attribution d'aide à domicile, de dispositif médical】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Dossier de reconnaissance d'incapacité ou d'invalidité】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Dossier de demande d'allocation liée au handicap (AAH, AEEH)】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Démarches en lien avec l'assurance maladie et l'assurance maladie complémentaire, indemnités journalières】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Indemnisation du préjudice】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Démarche après des services fiscaux】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Démarche en lien avec la validation d'un permis de conduire】"
+     },
+     {
+      "page": 80,
+      "texte": "【- Réalisation des démarches et dossiers, du ou des lieux de vie (ex : Avancement de dossier pour relogement ou placement en établissement ou en substitut de logement)】"
+     },
+     {
+      "page": 81,
+      "texte": "〖Une réunion clinique rassemble plusieurs professionnels autour du cas d’un patient particulier, à l’occasion d’un problème qui induit une réflexion spécifique sur le projet de soin du patient. Une réunion de ce type réunit des soignants en l'absence du patient, autour d'un travail d'échanges et d'élaboration de son projet de soins. Elle peut inclure un ou plusieurs tiers extérieurs à l'institution, qui ne sont pas enregistrés dans le nombre des intervenants.〗"
+     },
+     {
+      "page": 81,
+      "texte": "〖Cette réunion diffère de la réunion de synthèse au cours de laquelle les cas de différents patients sont étudiés.〗"
+     },
+     {
+      "page": 81,
+      "texte": "【Une réunion clinique rassemble plusieurs professionnels autour du cas d’un patient particulier, à l’occasion d’un problème qui induit une réflexion spécifique sur le projet de soin du patient. Une réunion de ce type réunit des professionnels en l'absence du patient (dont au moins un de l’équipe soignante en charge du patient), autour d'un travail d'échanges et d'élaboration de son projet de soins. Elle comprend :】"
+     },
+     {
+      "page": 81,
+      "texte": "【- Une synthèse des évaluations réalisées par les professionnels en charge du patient】"
+     },
+     {
+      "page": 81,
+      "texte": "【- La définition du projet de soins en cohérence avec les évaluations réalisées, et réévaluation si nécessaire】"
+     },
+     {
+      "page": 81,
+      "texte": "【- La définition du projet de vie】"
+     },
+     {
+      "page": 81,
+      "texte": "【- La fixation d'échéances et d'objectifs intermédiaires】"
+     },
+     {
+      "page": 81,
+      "texte": "【- Elle peut inclure un ou plusieurs tiers extérieurs à l'institution, qui ne sont pas enregistrés dans le nombre des intervenants.】"
+     },
+     {
+      "page": 81,
+      "texte": "【Suivant cette définition, une réunion doit préalablement être planifiée, réalisée ponctuellement et doit faire l’objet d’une consignation dans le dossier du patient.】"
+     },
+     {
+      "page": 82,
+      "texte": "【Cet acte diffère d’une revue régulière des patients dans le cadre du fonctionnement régulier d’une unité.】"
+     },
+     {
+      "page": 82,
+      "texte": "【Seul le professionnel ou l’équipe requise recueille cette activité.】"
+     },
+     {
+      "page": 82,
+      "texte": "【N’est attendu que pour les établissements】 Établissement pénitentiaire L06 【visés aux a, b et c de l’article L. 162-22 du code de la sécurité sociale.】"
+     },
+     {
+      "page": 84,
+      "texte": "l’intervenant 【membre de l’équipe soignante】 en utilisant les codes suivants :"
+     },
+     {
+      "page": 84,
+      "texte": "• membre du corps médical 【(selon le Code de la santé publique, cela comprend les professions de médecin, sage-femme et chirurgien-dentistes) ou pharmaceutique】 : code M ;"
+     },
+     {
+      "page": 84,
+      "texte": "• assistant 【de service】 social 【(cela inclut les conseillers en économie sociale et familiale)】 : code A ;"
+     },
+     {
+      "page": 85,
+      "texte": "l’intervenant membre de l’équipe soignante en utilisant les codes suivants :"
+     },
+     {
+      "page": 85,
+      "texte": "• autres intervenants 【membres de l’équipe de soin】 (exemples : aides-soignants【, socio- esthéticiens, pairs aidants, médiateurs de santé, sophrologues, animateurs, musicothérapeutes etc.)】 : code S ;"
+     },
+     {
+      "page": 85,
+      "texte": "• plusieurs catégories professionnelles dont membre du corps médical 【ou pharmaceutique】 : code"
+     },
+     {
+      "page": 85,
+      "texte": "• plusieurs catégories professionnelles sans membre du corps médical 【ou pharmaceutique】: code"
+     },
+     {
+      "page": 85,
+      "texte": "【Le personnel administratif (exemple : assistant médico-administratif) ne réalise pas de soins et est exclu du recueil.】"
+     },
+     {
+      "page": 85,
+      "texte": "【Règle 4 : Tout acte recueilli doit faire l’objet d’une consignation explicite dans le dossier médical du patient, permettant d’en attester la réalisation et d’en caractériser le contenu. Cependant, toute consignation dans le dossier médical ne correspond pas nécessairement un acte au sens du RIM-P.】"
      }
     ]
    }
@@ -2332,75 +2570,309 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Guide méthodologique HAD 2027 : nouvelles règles de codage et de recueil",
-    "resume": "L'ATIH publie la version provisoire du Guide méthodologique applicable au 1er janvier 2027 pour les recueils d'information standardisés en hospitalisation à domicile. Ce document introduit des modifications spécifiques concernant le codage des sédations, les actes de traitement de la douleur et l'association des modes de prise en charge (MP). Des conditions strictes sont également définies pour la surveillance médicale et la fin de vie.",
-    "points_cles": [
-     "Codage en DA requis pour les actes de traitement de la douleur figurant dans la CCAM",
-     "Nouveau code applicable à partir du 1er janvier 2027 pour les situations à risque de détérioration clinique",
-     "Conditions d'association des MP30, MP14 et MP09 liées ou non au MPP",
-     "Possibilité de réaliser une partie de la surveillance médicale à distance via la télémédecine"
-    ],
+    "titre_court": "",
+    "resume": "Le document ci-joint est la version provisoire du Guide méthodologique de production des recueils d'information standardisés de l'hospitalisation à domicile applicable le 1er janvier 2027. Il est l’annexe de l’arrêté du 23 décembre 2016 modifié relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité d'hospitalisation à domicile et à la transmission d'informations issues de ce traitement. Pour faciliter la lecture, les modifications intervenues par rapport à la version de 2026 sont signalées par un surlignage jaune.",
+    "points_cles": [],
     "champs": [
      "HAD"
     ],
-    "theme": "Codage et nomenclatures",
+    "theme": "Recueil et transmission",
     "importance": "forte",
-    "justification": "Ce guide modifie directement les règles de codage (DA, MP) et les conditions de recueil applicables dès le 1er janvier 2027.",
+    "justification": "Le guide fixe les règles de recueil et de codage de l'année.",
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Entrée en vigueur des nouvelles règles de codage et de recueil"
+      "objet": "Application du guide"
      }
     ],
-    "actions": [
-     "Mettre à jour les nomenclatures locales pour intégrer le nouveau code de prise en charge de situations à risque de détérioration clinique",
-     "Vérifier la configuration des logiciels de recueil pour permettre l'association conditionnelle des MP30, MP14 et MP09",
-     "Former les équipes aux nouvelles règles de codage des sédations profondes et palliatives en DA",
-     "Adapter les protocoles de surveillance médicale pour inclure les modalités de télémédecine autorisées"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 13,
-     "retirees": 0
-    }
+    "actions": [],
+    "modele": "aucun",
+    "version": 2
    },
    "nouveautes": {
     "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide_HAD_2027_provisoire_V2.pdf",
     "pages": 151,
-    "version": 2,
-    "points": [
+    "version": 3,
+    "passages": [
      {
-      "texte": "Si le patient nécessite une sédation profonde maintenue jusqu'au décès ou une sédation palliative, ces modalités sont codées en DA dans la séquence correspondante.",
-      "page": 98
+      "page": 19,
+      "texte": "dans l’annexe IV de 【l'Instruction interministérielle N° DGOS/R4/DGS/DGCS/2023/76 du 21 juin 2023 qui précise les spécificités des soins palliatifs en HAD.】"
      },
      {
-      "texte": "Le codage en DA (Acte) est requis pour les actes de traitement de la douleur figurant dans la CCAM, quel que soit le lieu de réalisation.",
-      "page": 98
+      "page": 77,
+      "texte": "qui est évaluée et non la pose d’une sonde à demeure qui constitue un acte infirmier :"
      },
      {
-      "texte": "En cas de fin de vie (5 derniers jours), la prise en charge implique un ajustement quotidien des médicaments et l'intervention d'au moins 2 personnels dont un professionnel de santé.",
-      "page": 99
+      "page": 77,
+      "texte": "【• Si un soignant apporte une aide physique partielle au patient pour gérer la poche à urine, coter 3】"
      },
      {
-      "texte": "L'association du MP30 avec le MP14 (Soins de nursing lourds) est possible uniquement si les soins ne sont pas liés au MPP.",
-      "page": 126
+      "page": 87,
+      "texte": "【30 – Prise en charge de situations à risque de détérioration médicale 1,7686】"
      },
      {
-      "texte": "Le MP30 nécessite une prise en charge minimum incluant un passage infirmier quotidien et une coordination des soins 24h/24.",
-      "page": 126
+      "page": 88,
+      "texte": "【30 – Prise en charge de situations à risque de détérioration médicale 1,2642】"
      },
      {
-      "texte": "L'association du MP30 avec le MP09 (Pansements complexes) n'est possible que si le problème de santé n'est pas lié au MPP.",
-      "page": 126
+      "page": 97,
+      "texte": "【enfants, et de leurs proches, notamment confrontés aux conséquences d’une maladie potentiellement mortelle. Ils visent à prévenir et à soulager les souffrances, ainsi qu’à traiter la douleur et les autres dimensions (physiques, psychologiques, sociales, etc.)】"
      },
      {
-      "texte": "La surveillance médicale peut être réalisée en partie à distance dans le cadre de la télémédecine.",
-      "page": 127
+      "page": 97,
+      "texte": "【raccourcir ou d’éviter une hospitalisation avec hébergement. Les critères d’admission correspondent à des situations d’une complexité spécifique du fait de l’intensité de la prise en charge, de l’instabilité clinique, du besoin d’accès aux médicaments de la réserve hospitalière, du caractère multiple des intervenants ou de l’importance de la dimension psychosociale, conformément à la graduation des soins palliatifs.】"
      },
      {
-      "texte": "Le code Prise en charge de situations à risque de détérioration clinique est applicable à partir du 1er janvier 2027.",
-      "page": 137
+      "page": 97,
+      "texte": "【L’association avec le MP 15 Éducation du patient et/ou de son entourage est erronée.】"
+     },
+     {
+      "page": 97,
+      "texte": "【L’association avec le MP 25 Prise en charge psychologique et/ou】"
+     },
+     {
+      "page": 97,
+      "texte": "【code de la CIM– 10 de la maladie qui justifie les soins palliatifs. Le code CIM–10 Z51.5Soins Palliatifs est redondant avec le MP 04 Soins】"
+     },
+     {
+      "page": 97,
+      "texte": "【sociale est erronée.】"
+     },
+     {
+      "page": 97,
+      "texte": "【L’association avec le MP 07 Prise en charge de la douleur n’est autorisée que si le traitement de la】"
+     },
+     {
+      "page": 97,
+      "texte": "【Ils requièrent une identification précoce et une évaluation précise des besoins dans le cadre d’une approche globale, pour apporter une prise en charge personnalisée】"
+     },
+     {
+      "page": 97,
+      "texte": "【éléments doivent impérativement être attestés dans le dossier du patient.】"
+     },
+     {
+      "page": 97,
+      "texte": "【Le projet de soins individualisé est multidimensionnel et interdisciplinaire, non seulement en raison des soins, mais aussi de la composante psychosociale, de l’importance du temps passé auprès du malade et de son entourage, du temps de concertation pluridisciplinaire nécessaire, voire】"
+     },
+     {
+      "page": 97,
+      "texte": "【douleur utilise un injecteur programmable, par exemple, une «】"
+     },
+     {
+      "page": 97,
+      "texte": "【la nature de la pathologie initiale : tumeur cancéreuse, affection neurologique dégénérative, etc...】"
+     },
+     {
+      "page": 98,
+      "texte": "【et graduée, quel que soit le lieu où la personne requérante reçoit les soins.】"
+     },
+     {
+      "page": 98,
+      "texte": "【Ils nécessitent une concertation pluriprofessionnelle ainsi qu’une coordination entre tous les acteurs de soins et d’accompagnement intervenant auprès du patient et de ses proches, qu’ils exercentà l’hôpitalouenville.】"
+     },
+     {
+      "page": 98,
+      "texte": "【L’HADpeutêtrerequisesurles situations de complexité médico-psycho-sociale intermédiaire, forte ou instable, correspondant principalement aux niveaux 2 et 3 de la graduation des soins palliatifs à domicile. L’HAD peut recourir à l’expertise et à l’appui des équipes mobiles de soins palliatifs et des équipes ressources régionales de soins palliatifs pédiatriques.】"
+     },
+     {
+      "page": 98,
+      "texte": "【On pourra se référer à】"
+     },
+     {
+      "page": 98,
+      "texte": "【des besoins de soutien des soignants du domicile/de l’EMS/de l’ES (formation, adaptation des modalités de prise en charge propres au patient, soutien psychologique, …). Le caractère pluridisciplinaire de la prise en charge implique du personnel médical et soignant mais aussi un ou plusieurs autres intervenants (psychologue, diététicien, assistant social, kinésithérapeute, ergothérapeute, …). La pathologie et sa gravité, la mise en œuvre d’une démarche interdisciplinaire et coordonnée, tous les soins effectués par l’ensemble des intervenants doivent impérativement être tracés dans le dossier du patient.】"
+     },
+     {
+      "page": 98,
+      "texte": "【Le codage en MP04 est admis y compris lorsque la prise en charge a été organisée selon ces modalités mais n’a pas été mise en place effectivement du fait de l’aggravation rapide du patient et du transfert et/ou décès. La réflexion devra être tracée. Les soins palliatifs comprennent au moins deux soins parmi les suivants :】"
+     },
+     {
+      "page": 98,
+      "texte": "【- Une prise en charge de la douleur (évaluation systématique et répétée avec des outils validés ; mise en œuvre et suivi des traitements appropriés, conformes aux recommandations professionnelles);】"
+     },
+     {
+      "page": 98,
+      "texte": "【- Une prise en charge psychologique du patient et/ou de la famille et des proches;】"
+     },
+     {
+      "page": 98,
+      "texte": "【- Unepriseenchargesocialedupatientet/oudelafamille et des proches;】"
+     },
+     {
+      "page": 98,
+      "texte": "【- Des soins de nursing (hygiène, soins de bouche, prévention et soins d’escarres, …);】"
+     },
+     {
+      "page": 98,
+      "texte": "【- Un traitement des divers symptômes vecteurs d’inconfort (par ex. toux, dyspnée, prurit, dysphagie,】"
+     },
+     {
+      "page": 98,
+      "texte": "【pompeACP81».L’acteen rapport est codé dans le RPSS lorsqu’il figure dans laCCAM.Lesautresactes de traitement de la douleur peuvent également être codés dans le RPSS quel que soit le lieu de leur réalisation (cf. guide méthodologique HAD cf.】"
+     },
+     {
+      "page": 98,
+      "texte": "【Lorsque plus de 2 modes de prise en charge coexistentetdécriventla situation, les autres modes de prise en charge doivent être codés en mode de prise en charge documentaire, ainsi que les éventuels actes CCAM descriptifs (cf. P19 du guide méthodologique à propos des modes de prise en charge documentaires).】"
+     },
+     {
+      "page": 98,
+      "texte": "【Le mode de prise en charge 04 (MPP ou MPA)】"
+     },
+     {
+      "page": 98,
+      "texte": "【Au cours d’un séjour HAD, si le patient pris en charge nécessite une sédation profonde maintenue jusqu’au décès ou une sédation palliative, ces deux modalités de sédation seront codées respectivement】"
+     },
+     {
+      "page": 98,
+      "texte": "【en DA, quels que soient les MPP/A et DCMPP/A, dans la séquence au cours de laquelle aura eu lieu cette sédation.】"
+     },
+     {
+      "page": 99,
+      "texte": "【l’annexe IV de l’ INSTRUCTION INTERMINISTÉRIELLE N° DGOS/R4/DGS/DGCS/2023/76 du 21 juin 2023 relative à la poursuite de la structuration des filières territoriales de】"
+     },
+     {
+      "page": 99,
+      "texte": "【nausées, vomissements, déshydratation, troubles du transit, anxiété, dépression, troubles du sommeil …); Un accompagnement du patient, de la famille et des proches, auquel peuvent participer tous les intervenants et en particulier les bénévoles.】"
+     },
+     {
+      "page": 99,
+      "texte": "【est autorisé en EHPAD si les soins palliatifs nécessitent une mobilisation importante de moyens relationnels ainsi que techniques ou】"
+     },
+     {
+      "page": 99,
+      "texte": "【soins palliatifs en HAD.】"
+     },
+     {
+      "page": 99,
+      "texte": "【et/ou ne relevant plus de la définition du MP04, le codage pourra évoluer vers le MP 30. Les éléments de délibération relatifs à la décision de maintien en HAD devront impérativement être tracés dans le dossier du patient.】"
+     },
+     {
+      "page": 99,
+      "texte": "NB :"
+     },
+     {
+      "page": 99,
+      "texte": "【- En cas de fin de vie, la prise en charge comporte un ajustement quotidien de médicaments par voie orale ou parentérale du fait de la permanence et de l’instabilité de symptômes pénibles requérant un contrôle technique et une surveillance rapprochée ainsi que l’intervention d’au moins 2 personnels dont l’un au moins est un professionnel de santé. Il est entendu par fin de vie, les 5 derniers jours avant le décès du patient.】"
+     },
+     {
+      "page": 99,
+      "texte": "【de l’instabilité de symptômes pénibles requérant un contrôle technique et une surveillance rapprochée.】"
+     },
+     {
+      "page": 99,
+      "texte": "【la prise en charge de la douleur.】"
+     },
+     {
+      "page": 126,
+      "texte": "【Mode de prise en N° Définition charge】"
+     },
+     {
+      "page": 126,
+      "texte": "【Prise en 30 Type de patients charge de situations à】"
+     },
+     {
+      "page": 126,
+      "texte": "【Le MP 30 inclut les patients hospitalo-requérants risque nécessitant une surveillance médicale rapprochée et/ou présentant un risque de】"
+     },
+     {
+      "page": 126,
+      "texte": "【détérioratio】"
+     },
+     {
+      "page": 126,
+      "texte": "【décompensation élevé. Le dossier du patient】"
+     },
+     {
+      "page": 126,
+      "texte": "【n médicale】"
+     },
+     {
+      "page": 126,
+      "texte": "【devra témoigner de l’ensemble des éléments ci- dessous.】"
+     },
+     {
+      "page": 126,
+      "texte": "【Type de prise en charge minimum attendue】"
+     },
+     {
+      "page": 126,
+      "texte": "【Ces patients présentent une fragilité et/ou une instabilité clinique dont le dossier médical devra témoigner, nécessitant l’intervention d’une équipe médico-soignante.】"
+     },
+     {
+      "page": 126,
+      "texte": "【La prise en charge nécessite au moins un passage infirmier quotidien de l’équipe soignante à domicile, associée à une continuité et coordination des soins 24h/24.】"
+     },
+     {
+      "page": 126,
+      "texte": "【La prise en charge repose sur le repérage précoce de tout signe d’alerte, d’aggravation ou de décompensation, elle se traduit par la mise en œuvre d’au moins une des composantes suivantes, pouvant être associées :】"
+     },
+     {
+      "page": 126,
+      "texte": "【Contenu】"
+     },
+     {
+      "page": 126,
+      "texte": "【Dans tous les cas, l’utilisation de ce MP doit être clairement justifiée et tracée dans le dossier du patient102.】"
+     },
+     {
+      "page": 126,
+      "texte": "【Recommandations Modalités de codage et possibilités d’associations L’association avec le MP 14 Soins de nursing lourds est possible sous réserve qu’il soit utilisé pour des soins de non liés au MPP.】"
+     },
+     {
+      "page": 126,
+      "texte": "【L’association avec le MP 09 Pansements complexes et soins spécifiques (stomies compliquées) n’est possible quesousréservequ’ilsoitutilisé pourunproblèmedesanténon lié à la prise en charge codée entantqueMPP.】"
+     },
+     {
+      "page": 126,
+      "texte": "【L’association avec le MP03 Traitement intraveineux MP04 Soins palliatifs, MP05 Chimiothérapie anticancéreuse, MP08 Autres traitements, MP13 Surveillance postchimiothérapie anticancéreuse, MP17 Surveillance de radiothérapie est erronée.】"
+     },
+     {
+      "page": 126,
+      "texte": "【Codage des diagnostics avec la CIM–10 La diversité des circonstances de codage du MP 30 rend indispensable la saisie dans le RPSS du ou des codes des maladies motivant le séjour.】"
+     },
+     {
+      "page": 126,
+      "texte": "【C’est l’affection ou les affections motivant les soins en HAD qui doivent être codées comme diagnostic principal.】"
+     },
+     {
+      "page": 127,
+      "texte": "suivantes, pouvant être associées :"
+     },
+     {
+      "page": 127,
+      "texte": "【- une surveillance médicale* protocolisée de paramètres cliniques et/ou biologiques adaptés à la pathologie, définie par le projet thérapeutique à l’entrée (la surveillance médicale peut être réalisée en partie à distance dans le cadre de la télémédecine).】"
+     },
+     {
+      "page": 127,
+      "texte": "【- une prise en charge thérapeutique (mise en œuvre ou adaptation de traitements avec évaluation de l’efficacité et de la tolérance)】"
+     },
+     {
+      "page": 127,
+      "texte": "【Cette prise en charge s’organise en coopération avec les autres acteurs du parcours, hospitalier ou de ville.】"
+     },
+     {
+      "page": 127,
+      "texte": "【La prise en charge a pour objectif : d’éviter ou de raccourcir une hospitalisation avec hébergement, afin d’éviter une décompensation et de stabiliser le patient, notamment au décours d’un séjour en MCO ou d’un passage aux urgences.】"
+     },
+     {
+      "page": 127,
+      "texte": "【La prise en charge nécessite un encadrement HAD à la suite de la demande du médecin de ville ou hospitalier afin d’éviter une hospitalisation avec hébergement ou répondre au souhait du patient de ne pas être hospitalisé.】"
+     },
+     {
+      "page": 127,
+      "texte": "【*Un médecin doit être destinataire des paramètres cliniques et/ou biologiques.】"
+     },
+     {
+      "page": 127,
+      "texte": "【L’association avec le MP 25 Prise en charge psychologique et/ou sociale est possible à condition qu’il soit utilisé dans un contexte spécifique et pour une durée adaptée, sous réserve d’une traçabilité des motifs et du suivi réalisé dans le dossier du patient.】"
+     },
+     {
+      "page": 137,
+      "texte": "【Prise en charge de situations à risque de détérioration X X X】"
+     },
+     {
+      "page": 137,
+      "texte": "【clinique****】 * Jusqu’en 2009** Jusqu’en 2011***à partir du 1er mars 2016 【****à partir du 1er janvier 2027】"
      }
     ]
    }
@@ -2418,181 +2890,1229 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Guide méthodologique MCO 2027 : nouvelles règles de codage et de recueil",
-    "resume": "Le guide provisoire publié le 10 décembre 2026 définit les modalités de production des informations pour l'activité médicale applicable au 1er janvier 2027. Il introduit des changements majeurs concernant la génération des RUM sans admission administrative, la gestion des épisodes de soins de radiothérapie et de dialyse chronique, ainsi que le remplacement de certains codes CIM-10 (Z51.02).",
-    "points_cles": [
-     "Production d'un RUM sans admission administrative pour chimiothérapie, transfusion, oxygénothérapie hyperbare, aphérèses, séquences de dialyse et radiothérapie.",
-     "Remplacement des codes Z51.00 et Z51.01 par le code Z51.02 pour les diagnostics principaux des épisodes de soins de radiothérapie à partir du 1er janvier 2027.",
-     "Recueil de l'activité de dialyse chronique par séquences hebdomadaires (RSS) et gestion spécifique des transitions techniques ou changements d'unité médicale."
-    ],
+    "titre_court": "",
+    "resume": "Le document ci-joint est la version provisoire du Guide méthodologique de production des informations relatives à l'activité médicale et à sa facturation en médecine, chirurgie, obstétrique et odontologie applicable le 1er janvier 2027. Il est l’annexe de l’arrêté du 23 décembre 2016 modifié relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en médecine, chirurgie, obstétrique et odontologie et à la transmission d'informations issues de ce traitement. Pour faciliter la lecture, les modifications intervenues par rapport à la version de 2026 sont signalées par un surlignage jaune.",
+    "points_cles": [],
     "champs": [
      "MCO"
     ],
-    "theme": "Codage et nomenclatures",
+    "theme": "Recueil et transmission",
     "importance": "forte",
-    "justification": "Ce texte modifie directement les règles de codage (nouveaux codes, nouvelles unités médicales) et le processus de recueil des données, impactant la facturation et le groupage.",
+    "justification": "Le guide fixe les règles de recueil et de codage de l'année.",
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Entrée en vigueur des nouvelles règles de codage (Z51.02, RSS pour dialyse chronique, RUM sans admission)."
+      "objet": "Application du guide"
      }
     ],
-    "actions": [
-     "Mettre à jour les nomenclatures et les logiciels de recueil pour intégrer le code Z51.02 et la gestion des séquences hebdomadaires de dialyse.",
-     "Former les équipes aux nouvelles règles de codage des épisodes de radiothérapie (monoRUM, gestion des transitions techniques avec code ZZMP827) et à la distinction entre activité libérale et hospitalisation.",
-     "Vérifier que les logiciels de groupage appliquent correctement les règles de précédence pour la typologie de prise en charge (entraînement ou chronique) et les modalités autorisées."
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 12,
-     "retirees": 2
-    }
+    "actions": [],
+    "modele": "aucun",
+    "version": 2
    },
    "nouveautes": {
     "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20m%C3%A9thodologique%20MCO%202027%20VersionProvisoire.pdf",
     "pages": 173,
-    "version": 2,
-    "points": [
+    "version": 3,
+    "passages": [
      {
-      "texte": "Les séances de chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sanguines produisent un RUM même sans admission administrative.",
-      "page": 14
+      "page": 3,
+      "texte": "【chapitre VIII décrit les séquences et épisodes de soins】."
      },
      {
-      "texte": "Les séquences de dialyse et épisodes de soins de radiothérapie produisent un ou plusieurs RUM même sans admission administrative.",
-      "page": 14
+      "page": 4,
+      "texte": "【1.3.4 Les séances de chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses】"
      },
      {
-      "texte": "Le nombre de séances doit être renseigné uniquement si le motif d'admission est une séance ; il ne s'applique pas aux séquences ou épisodes de soins.",
-      "page": 26
+      "page": 4,
+      "texte": "3.3.2. Cas des 〖séances de〗 【prises en charge de】 dialyse rénale, de radiothérapie et de chimiothérapie"
      },
      {
-      "texte": "Pour les actes de dialyse, la date saisie dans le RUM est celle du début de l'acte (et non plus seulement la fin).",
-      "page": 29
+      "page": 5,
+      "texte": "【2.2.3 Pour caractériser les patients pris en charge en séquence de dialyse et en épisode de soins de】"
      },
      {
-      "texte": "La production d'un RUM est possible pour plusieurs séquences ou épisodes de soins utilisant un numéro de séjour unique.",
-      "page": 47
+      "page": 7,
+      "texte": "【1.5. RÈGLES APPLICABLES AUX SÉQUENCES : ÉLÉMENTS DE DÉTERMINATION ET】"
      },
      {
-      "texte": "Le codage de la date de fin d'acte est obligatoire pour l'ensemble des actes, y compris certains actes de dialyse où les horaires sont également requis.",
-      "page": 80
+      "page": 12,
+      "texte": "et la chirurgie ambulatoire, les séances 【ou séquences ou épisodes de soins】 —, ou"
      },
      {
-      "texte": "Le code Z51.02 remplace les codes Z51.00 et Z51.01 pour coder le diagnostic principal des épisodes de soins de radiothérapie à partir du 1er janvier 2027.",
-      "page": 107
+      "page": 12,
+      "texte": "production d'un RUM en MCO inclut les formes d’activité (FA) suivantes :"
      },
      {
-      "texte": "Le code Z51.01 s'applique aux résumés standardisés de radiothérapie réalisés en hospitalisation pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
-      "page": 107
+      "page": 12,
+      "texte": "• séances (traitements et cures ambulatoires), 【séquences et épisodes】: (FA 19)."
      },
      {
-      "texte": "Le code Z51.00 s'applique aux résumés standardisés de préparation (ou d'hospitalisation) pour radiothérapie pour les traitements démarrés jusqu'au 31 décembre 2026 inclus.",
-      "page": 107
+      "page": 12,
+      "texte": "【À l’exception de celles citées ci-dessous, lesactivités n’ayant pasfait l’objet de l'enregistrement administratif d’une admission dans une unité médicale d’hospitalisation en MCO ne donnent】"
      },
      {
-      "texte": "Le code Z92.3 n'est justifié en DA dans les séjours et épisodes de soins de radiothérapie que si un recoupement des faisceaux existe, une dose cumulée doit être calculée, ou si l'irradiation cible un organe déjà irradié.",
-      "page": 110
+      "page": 13,
+      "texte": "【pas lieu à la production d'un RUM. C’est le cas des consultations externes et des actes médicaux et paramédicaux réalisés à titre externe (voir le point 1.5 ci-dessous).】"
      },
      {
-      "texte": "Depuis le 1er janvier 2027, les activités d'épuration extrarénale et de radiothérapie sont recueillies à la séquence ou à l'épisode de soins, et non plus à la séance.",
-      "page": 150
+      "page": 14,
+      "texte": "〖1.3.4. Séances de radiothérapie et de dialyse rénale〗"
      },
      {
-      "texte": "Lorsque la préparation et l'irradiation ont lieu dans la même hospitalisation, on produit un RSS unique contenant les actes de préparation et d'irradiation, au lieu de produire un RSP.",
-      "page": 154
+      "page": 14,
+      "texte": "〖Les séances de radiothérapie et de dialyse rénale effectuées dans un établissement de santé soumis au recueil d’informations du PMSI en MCO donnent lieu à la production d'un RUM y compris s'il n'y a pas eu admission administrative dans une unité médicale d’hospitalisation.〗"
      },
      {
-      "texte": "À compter du 1er janvier 2027, l'activité de dialyse chronique est décrite au moyen de RSS de séquences hebdomadaires.",
-      "page": 158
+      "page": 14,
+      "texte": "〖Sont exclus de cette obligation les établissements ayant pour activité le traitement de l'insuffisance rénale chronique par épuration extrarénale à domicile ou en autodialyse. À titre dérogatoire, ces établissements sont autorisés à ne transmettre que leurs informations de facturation, à l'exclusion des informations d'activité. Les informations de facturation sont transmises sous forme de résumés standardisés de facturation anonymes (voir le chapitre II).〗"
      },
      {
-      "texte": "Pour un patient donné, un RSS de dialyse chronique est constitué pour chaque semaine calendaire et pour chaque établissement dans lequel la prise en charge est réalisée.",
-      "page": 158
+      "page": 14,
+      "texte": "〖À l’exception de celles citées au point 1.3 ci-dessus, les activités n’ayant pas fait l’objet de l'enregistrement administratif d’une admission dans une unité médicale d’hospitalisation en MCO ne donnent pas lieu à la production d'un RUM. C’est le cas des consultations externes et des actes médicaux et paramédicaux réalisés à titre externe (voir le point 1.5 ci-dessous).〗"
      },
      {
-      "texte": "Un changement d'unité médicale au cours d'une séquence de dialyse entraîne la production d'un nouveau RUM, même si les modalités de dialyse sont identiques.",
-      "page": 158
+      "page": 14,
+      "texte": "【1.3.4 Les séances de chimiothérapie, transfusion, oxygénothérapie hyperbare et aphérèses sanguines】"
      },
      {
-      "texte": "Un changement de modalité autorisée au cours de la semaine entraîne la production d'un nouveau RUM au sein du même RSS.",
-      "page": 159
+      "page": 14,
+      "texte": "【Les activités recueillies à la séance, telle que définie au chapitre VII, effectuées dans un établissement de santé soumis au recueil d’informations du PMSI en MCO donnent lieu à la production d'un RUM y compris s'il n'y a pas eu admission administrative dans une unité médicale d’hospitalisation13.】"
      },
      {
-      "texte": "Les unités RSS de séquence hebdomadaire de dialyse chronique sont réservées à l'insuffisance rénale chronique ; les prises en charge pour insuffisance rénale aiguë relèvent d'autres unités médicales.",
-      "page": 159
+      "page": 14,
+      "texte": "【1.3.5 Les séquences de dialyse rénale et épisodes de soins de radiothérapie】"
      },
      {
-      "texte": "Le diagnostic principal codé Z49.3 est 'Prise en charge forfaitisée de dialyse' ; l'insuffisance rénale chronique est un diagnostic relié.",
-      "page": 159
+      "page": 14,
+      "texte": "【Les prises en charge à la séquence ou à l’épisode de soins, telles que définies au chapitre VIII, effectuées dans un établissement de santé soumis au recueil d’informations du PMSI en MCO donnent lieu à la production d’un ou plusieurs RUM, y compris s’il n’y a pas eu admission administrative dans une unité médicale d’hospitalisation14.】"
      },
      {
-      "texte": "La situation de transition (changement programmé de technique) se code par le diagnostic associé Z49.5, valable jusqu'à 6 semaines maximum.",
-      "page": 159
+      "page": 14,
+      "texte": "〖1.4. CAS PARTICULIER : LA PRÉPARATION À L’IRRADIATION〗"
      },
      {
-      "texte": "La situation de repli (séquences de dialyse chronique en centre pendant hospitalisation complète) se code par le diagnostic associé Z49.4, valable jusqu'à 8 semaines maximum.",
-      "page": 159
+      "page": 14,
+      "texte": "〖Le résumé standardisé de préparation à l'irradiation (RSP) n'est pas un RUM à proprement parler ; il suit des règles conventionnelles exposées dans le point 4.1 du chapitre VIII.〗"
      },
      {
-      "texte": "Si la dialyse à domicile nécessite l'intervention d'un infirmier, elle se code par le diagnostic associé Z76.880.",
-      "page": 159
+      "page": 14,
+      "texte": "【14 Les séquences et épisodes de soins sont traités dans le chapitre VIII】"
      },
      {
-      "texte": "Pour les actes de dialyse chronique hors dialyse péritonéale, les horaires de début et de fin sont obligatoirement renseignés.",
-      "page": 160
+      "page": 18,
+      "texte": "notamment les séances【, les séquences et épisodes de soins】 〖de dialyse rénale et de radiothérapie citées supra dans le point 1.3.4〗."
      },
      {
-      "texte": "Aux fins de groupage et facturation, la typologie de prise en charge (entraînement ou chronique), la technique, la modalité autorisée, l'horaire et la complétude déterminent le résultat selon des règles de précédence strictes.",
-      "page": 161
+      "page": 20,
+      "texte": "homogène de malades (GHM) ou groupage. Le RSS peut devoir être confirmé dans 〖quatre〗 【cinq】 circonstances :"
      },
      {
-      "texte": "Le motif d'un traitement correspond à la situation clinique justifiant le traitement lors de la RCP (cancer, tumeur, symptôme ou pathologie non tumorale).",
-      "page": 162
+      "page": 20,
+      "texte": "【• lorsqu’un séjour est classé en séance de radiothérapie selon le modèle précédant la réforme du 1er janvier 2027 (cas d’un traitement démarré en 2026 avec des actes de radiothérapie en 2027) : groupage en CMD28 avec un diagnostic principal Z51.01 (cf. chapitre VIII).】"
      },
      {
-      "texte": "Les lésions multiples dans un même organe constituent un seul motif, sauf si elles concernent des organes paires atteints des deux côtés (deux épisodes distincts).",
-      "page": 162
+      "page": 26,
+      "texte": "❑ Nombre de séances : 【doit être renseigné quand le motif d’admission est une séance】"
      },
      {
-      "texte": "L'irradiation des aires ganglionnaires se rattache au motif de la tumeur traitée sauf si elle est la seule irradiation réalisée (ex: en complément de chirurgie), auquel cas c'est un épisode distinct.",
-      "page": 162
+      "page": 26,
+      "texte": "【Il ne doit pas être renseigné quand le motif d’admission est une séquence ou un épisode de soins (chapitre VIII)】."
      },
      {
-      "texte": "L'apparition d'une nouvelle tumeur du même type ou la réapparition des symptômes après un épisode justifient un nouveau motif et un nouvel épisode de soins.",
-      "page": 162
+      "page": 27,
+      "texte": "suivantes :"
      },
      {
-      "texte": "Un RSS d'épisode de radiothérapie ne peut comporter qu'un seul RUM (monoRUM) correspondant à l'unité médicale du traitement.",
-      "page": 163
+      "page": 27,
+      "texte": "【▪】 1 = oui (contexte particulier et/ou surveillance particulière)【, hors dispositif Handibloc】"
      },
      {
-      "texte": "Les dates du RSS d'épisode de radiothérapie délimitent la période des prises en charge (qui peuvent être discontinues) et ne décrivent pas une présence continue dans l'établissement.",
-      "page": 163
+      "page": 27,
+      "texte": "【▪ 3 = oui, dispositif Handibloc】"
      },
      {
-      "texte": "Pour la transition 2026-2027, seuls les traitements de radiothérapie démarrant le 1er janvier 2027 sont des épisodes de soins. Les traitements commencés en 2026 et se poursuivant en 2027 restent des RSP clôturés à la fin du traitement.",
-      "page": 165
+      "page": 29,
+      "texte": "Le codage d’un acte avec la CCAM associe les informations suivantes :"
      },
      {
-      "texte": "En cas de panne ou maintenance nécessitant un changement de technique, il ne faut pas considérer qu'un nouvel épisode a démarré et ne pas produire un nouveau RSS d'épisode de soins.",
-      "page": 165
+      "page": 29,
+      "texte": "• la date de 【fin de】 réalisation de l’acte 【(soit quand celui-ci est terminé)】 ;"
      },
      {
-      "texte": "Lors d'un changement de technique suite à une panne, codez l'acte ZZMP827 de reprise de préparation au lieu de l'acte de préparation de la seconde technique.",
-      "page": 165
+      "page": 29,
+      "texte": "• 【pour tous les actes de dialyse, la date de début de l’acte】 ;"
      },
      {
-      "texte": "Pour l'irradiation cutanée superficielle, un unique RSS est produit quel que soit le nombre de lésions, avec valorisation d'un forfait par tumeur traitée.",
-      "page": 165
+      "page": 29,
+      "texte": "• 【pour certains actes de dialyse49, les horaires de début et de fin de réalisation】 ;"
      },
      {
-      "texte": "Les épisodes de soins correspondant à une activité libérale à l'hôpital nécessitent la production de RSS d'épisodes de soins.",
-      "page": 165
+      "page": 29,
+      "texte": "49 【Voir les conditions indiquées dans les formats des fichiers PMSI.】"
      },
      {
-      "texte": "Pour l'activité libérale à l'hôpital, le séjour est non facturable à l'assurance maladie (motif 'activité libérale') et les professionnels facturent directement via les codes NGAP.",
-      "page": 166
+      "page": 32,
+      "texte": "Il est saisi dans le RUM de l’enfant à la date de la naissance :"
+     },
+     {
+      "page": 32,
+      "texte": "【❑ Traitement radiosensibilisant concomitant à une radiothérapie Cette variable est à recueillir pour les épisodes de soins de radiothérapie (DP = Z51.02).】"
+     },
+     {
+      "page": 32,
+      "texte": "【Elle précise que le traitement de radiothérapie est concomitant à un autre type de traitement lui- même radiosensibilisant, ce qui contraint les modalités du traitement de radiothérapie.】"
+     },
+     {
+      "page": 32,
+      "texte": "【La variable est à recueillir avec les modalités suivantes :】"
+     },
+     {
+      "page": 32,
+      "texte": "【▪ 1 = oui】"
+     },
+     {
+      "page": 32,
+      "texte": "【▪ 2 = non】"
+     },
+     {
+      "page": 32,
+      "texte": "【▪ Non renseigné】"
+     },
+     {
+      "page": 32,
+      "texte": "【❑ Radiothérapie en contexte post-opératoire】"
+     },
+     {
+      "page": 32,
+      "texte": "【Cette variable est à recueillir pour les épisodes de soins de radiothérapie (DP = Z51.02).】"
+     },
+     {
+      "page": 32,
+      "texte": "【Elle précise que le traitement de radiothérapie est réalisé dans les suites et en complément d’un traitement chirurgical de la tumeur, tel que décidé en réunion de concertation pluridisciplinaire (RCP).】"
+     },
+     {
+      "page": 32,
+      "texte": "【La variable est à recueillir avec les modalités suivantes :】"
+     },
+     {
+      "page": 32,
+      "texte": "【▪ 1 = oui】"
+     },
+     {
+      "page": 32,
+      "texte": "【▪ 2 = non】"
+     },
+     {
+      "page": 32,
+      "texte": "【▪ Non renseigné】"
+     },
+     {
+      "page": 32,
+      "texte": "【❑ Nombre de tumeurs traitées】"
+     },
+     {
+      "page": 32,
+      "texte": "【Cette variable est à recueillir pour les épisodes de soins de radiothérapie (DP = Z51.02).】"
+     },
+     {
+      "page": 32,
+      "texte": "【Elle précise le nombre de tumeurs (primitives ou secondaires) irradiées par la même technique au cours de l’épisode de soins (cf. chapitre VIII).】"
+     },
+     {
+      "page": 33,
+      "texte": "【La variable peut-être un nombre entier entre 00 et 99.】"
+     },
+     {
+      "page": 33,
+      "texte": "La variable est à recueillir avec les modalités suivantes :"
+     },
+     {
+      "page": 33,
+      "texte": "【❑ Radiothérapie adaptative】"
+     },
+     {
+      "page": 33,
+      "texte": "【Cette variable est à recueillir pour les épisodes de soins de radiothérapie (DP = Z51.02).】"
+     },
+     {
+      "page": 33,
+      "texte": "【Elle précise si le traitement est réalisé dans des modalités techniques particulières dites « adaptatives ».】"
+     },
+     {
+      "page": 33,
+      "texte": "【On entend par « radiothérapie adaptative » et « adaptation » la réalisation d’un nouveau contourage en dehors de tout acte de préparation ou de reprise de préparation. Ce nouveau contourage peut s’accompagner ou non d’une nouvelle dosimétrie.】"
+     },
+     {
+      "page": 33,
+      "texte": "【La variable est à recueillir avec les modalités suivantes :】"
+     },
+     {
+      "page": 33,
+      "texte": "【▪ 0 = non】"
+     },
+     {
+      "page": 33,
+      "texte": "【▪ 1 = oui, radiothérapie adaptative « online »】"
+     },
+     {
+      "page": 33,
+      "texte": "【▪ 2 = oui, radiothérapie adaptative « offline »】"
+     },
+     {
+      "page": 33,
+      "texte": "【▪ non renseigné】"
+     },
+     {
+      "page": 33,
+      "texte": "【L’adaptation est dite « online », quand elle est réalisée au cours d’une séance d’irradiation, en présence du patient ; l’adaptation est dite « offline », quand elle est réalisée entre deux séances d’irradiation (adaptation en différé), en absence du patient (par exemple, via une bibliothèque de plans).】"
+     },
+     {
+      "page": 35,
+      "texte": "En revanche, le RSA comporte des informations supplémentaires, en particulier :"
+     },
+     {
+      "page": 35,
+      "texte": "• le nombre éventuel de suppléments pour 〖hémodialyse, entrainement à la dialyse et〗"
+     },
+     {
+      "page": 35,
+      "texte": "【• le nombre de séances de dialyse chronique calculé70 ;】"
+     },
+     {
+      "page": 35,
+      "texte": "【• l’éventuelle comptabilisation du supplément transition ou du supplément repli en dialyse chronique70 ;】"
+     },
+     {
+      "page": 35,
+      "texte": "【• le temps de séances d’hémodialyse en minutes70 ;】"
+     },
+     {
+      "page": 35,
+      "texte": "【• le nombre éventuel de suppléments70 pour radiothérapie : pédiatrie, accompagnement spécifique, anesthésie générale, réirradiation ;】"
+     },
+     {
+      "page": 35,
+      "texte": "【70 Éléments calculés par la fonction groupage officielle.】"
+     },
+     {
+      "page": 41,
+      "texte": "3.3.2. Cas des 〖séances de〗 【prises en charge de】 dialyse rénale, de radiothérapie et de"
+     },
+     {
+      "page": 41,
+      "texte": "1°) L'établissement de santé prestataire B produit toujours un RSS〖-séance(s)〗 conformément aux consignes données dans le【s】 chapitre【s】 VII 【(séances) et VIII (séquences et épisodes de soin)】 de ce guide〖, à l’exception d’une prise en charge pour dialyse en UDM〗. 〖Dans le cas des séances hors dialyse en UDM〗【,】 Les modes d’entrée et de sortie de ce RSS"
+     },
+     {
+      "page": 41,
+      "texte": "Toutefois, lorsque la prestation de B est une 〖séance〗 【prise en charge】 de dialyse rénale, de radiothérapie ou de 【séance(s) de】 chimiothérapie pour tumeur ou pour maladie non tumorale, la facturation 〖de la séance〗 s’effectue comme si le patient n’était pas hospitalisé en"
+     },
+     {
+      "page": 41,
+      "texte": "22 du code de la sécurité sociale (CSS), les 〖séances〗 【prises en charge】 effectuées dans"
+     },
+     {
+      "page": 41,
+      "texte": "〖Dans le cas de séances de dialyse en unité de dialyse médicalisée, le prestataire facture un forfait D11 d’hémodialyse en unité de dialyse médicalisée, quel que soit le champ d’hospitalisation du patient en A.〗"
+     },
+     {
+      "page": 42,
+      "texte": "pharmaceutiques consommées au cours des 〖séances〗 【prises en charge】 effectuées en"
+     },
+     {
+      "page": 45,
+      "texte": "nécessitant une hospitalisation, 〖y compris les prestations relatives à l’activité d’alternative à la dialyse en centre〗 ;"
+     },
+     {
+      "page": 46,
+      "texte": "CSS, la production d’un RSF ne concerne actuellement que :"
+     },
+     {
+      "page": 46,
+      "texte": "〖• les prestations relatives à l’activité d’alternative à la dialyse en centre〗 ;"
+     },
+     {
+      "page": 47,
+      "texte": "correspond ainsi à un RSS à l’exception de 〖deux〗 【trois】 circonstances :"
+     },
+     {
+      "page": 47,
+      "texte": "【• les séquences de dialyse et les épisodes de soins de radiothérapie (tels que décrits au chapitre VIII), l‘utilisation d’un numéro de séjour unique restant possible pour plusieurs RSS de séquence ou plusieurs RSS d’épisode.】"
+     },
+     {
+      "page": 48,
+      "texte": "suivantes :"
+     },
+     {
+      "page": 48,
+      "texte": "• 〖la dialyse péritonéale réalisée en cours d’hospitalisation〗 ;"
+     },
+     {
+      "page": 48,
+      "texte": "〖8 Dans le respect des conditions de leur facturation prescrites par l’arrêté « prestations ».〗"
+     },
+     {
+      "page": 52,
+      "texte": "Les RSF-ACE « B », « P », « C », « H », « M » et « L » enregistrent notamment :"
+     },
+     {
+      "page": 52,
+      "texte": "〖• les forfaits relatifs aux alternatives à la dialyse en centre (forfaits « D »).〗"
+     },
+     {
+      "page": 52,
+      "texte": "acte externe et d’autre part à une prestation d’hospitalisation.〖, sauf cas particuliers » : − Le montant du forfait D12 (à titre d’illustration) ayant été calculé de manière à intégrer la réalisation d’une consultation en relation avec la séance de dialyse hors centre, le cumul n’est pas autorisé14. − Toutefois, dans le cas particulier, et très circonscrit, où la consultation externe a été réalisée à la suite, ou en amont, d’une séance de dialyse hors centre, et n’a aucun lien avec cette prestation d’hospitalisation, (les motifs de prise en charge sont distincts) alors il est possible de produire deux RSF ACE le même jour, pour le même patient.〗"
+     },
+     {
+      "page": 52,
+      "texte": "〖14 (cette disposition ne vaut que pour les établissements relevant de l’échelle tarifaire publique, dans laquelle〗"
+     },
+     {
+      "page": 52,
+      "texte": "〖les charges médicales sont prises en compte dans les constructions tarifaires. S’agissant des établissements relevant de l’échelle tarifaire privé, il convient de se référer à une circulaire de la CNAMTS du 22 juin 2012 portant sur la facturation des actes des médecins salariés en établissements de santé visés au d de l'article L162-22 du code de la sécurité sociale).〗"
+     },
+     {
+      "page": 53,
+      "texte": "〖En règle générale, le cumul d’un RSF-ACE et d’un RSS, le même jour, pour un même patient, n’est pas autorisé sauf cas particuliers :〗"
+     },
+     {
+      "page": 53,
+      "texte": "〖Le cumul d’un RSF-ACE pour forfait D11 d’hémodialyse en unité de dialyse médicalisée, et d’un RSS pour prise en charge en hospitalisation est autorisé sous certaines conditions, décrites dans l’arrêté du 19 février 2015 pré cité.〗"
+     },
+     {
+      "page": 53,
+      "texte": "〖Le cumul d’un RSF-ACE correspondant à un forfait de dialyse hors centre (D12 ou D13), avec un RSS produit le même jour, n’est autorisé qu’à la double condition suivante :〗"
+     },
+     {
+      "page": 53,
+      "texte": "〖• La séance dialyse a eu lieu le jour d’admission ou de sortie d’un service d’hospitalisation ;〗"
+     },
+     {
+      "page": 53,
+      "texte": "〖• L’hospitalisation ne doit avoir aucun lien avec la pathologie rénale justifiant la séance de dialyse.〗"
+     },
+     {
+      "page": 53,
+      "texte": "〖• Si l’une de ces deux conditions n’est pas respectée, seule la production du RSS est autorisée.〗"
+     },
+     {
+      "page": 56,
+      "texte": "et nécessitant une hospitalisation〖, y compris les prestations relatives à l’activité d’alternative à la dialyse en centre〗 ;"
+     },
+     {
+      "page": 71,
+      "texte": "À l’exception d’une hémopathie maligne 【ou pour une prise en charge dite « symptomatique » de radiothérapie2】, le DR ne peut pas être une affection aigüe. En"
+     },
+     {
+      "page": 71,
+      "texte": "【2 Se référer au chapitre VIII ainsi qu’au manuel des groupes homogènes de malades MCO (CMD29)】"
+     },
+     {
+      "page": 76,
+      "texte": "【2.2.3 Pour caractériser les patients pris en charge en séquence de dialyse et en épisode de soins de radiothérapie】"
+     },
+     {
+      "page": 76,
+      "texte": "【• Les DA peuvent être utilisés pour décrire certaines caractéristiques des patients susceptibles d’impacter les modalités de traitement de ceux-ci. Par exemple : obésité, handicaps, comorbidités, etc. Cette exception est uniquement valable pour les séquences et épisodes de soins, pas pour les hospitalisations.】"
+     },
+     {
+      "page": 80,
+      "texte": "【L’enregistrement d’une date de fin d’acte postérieure à la date de fin du RUM n’est autorisé que pour les actes de prélèvements d’organe et d’autopsie fœtale】."
+     },
+     {
+      "page": 80,
+      "texte": "Le codage d’un acte avec la CCAM associe les informations suivantes10 :"
+     },
+     {
+      "page": 80,
+      "texte": "• la date 【de fin】 de réalisation de l’acte【, ainsi que la date de début de l’acte et ses horaires pour certains actes de dialyse】 ;"
+     },
+     {
+      "page": 80,
+      "texte": "L’enregistrement de la date 【de fin】 de réalisation est obligatoire pour l’ensemble des actes. La variable « date 【de fin】 de réalisation » étant renseignée :"
+     },
+     {
+      "page": 99,
+      "texte": "〖ENFANTS NÉS SANS VIE〗 【DÉCÈS EN PÉRIODE PÉRINATALE】"
+     },
+     {
+      "page": 99,
+      "texte": "【décédés en période périnatale】 et leur mère, la référence est le d o c u m e n t à l a p a g e"
+     },
+     {
+      "page": 100,
+      "texte": "〖L’enregistrement du diagnostic principal doit employer le code P95 de la CIM–10, à l’exclusion de tout autre, y compris, par convention, si la cause du décès est connue. Le RUM-RSS enregistre l’âge gestationnel (se reporter au chapitre I), la cause de la mort. Les codes des actes éventuels, en particulier celui d’autopsie, sont saisis dans le RUM.〗"
+     },
+     {
+      "page": 100,
+      "texte": "【Des fiches de codage PMSI en périnatalité ont été réalisées en collaboration avec la fédération française des réseaux en périnatalité. Elles sont disponibles sur le site FFRSP23.】"
+     },
+     {
+      "page": 100,
+      "texte": "【23 https://ffrsp.fr/actions/indicateurs-de-sante-perinatale/fiches-de-codage-pmsi-en-perinatalite-2/】"
+     },
+     {
+      "page": 107,
+      "texte": "【Les séquences de dialyse rénale sont codées avec Z49.3 en DP. Les notions de repli et transition sont codées respectivement avec Z49.4 et Z49.5 en DA (voir le chapitre VIII).】"
+     },
+     {
+      "page": 107,
+      "texte": "【Lorsqu’un code Z51.0– est en position de DP, la maladie ou le symptôme traité est enregistré comme diagnostic relié chaque fois qu’il respecte sa définition, ce qui est le plus souvent le cas (se reporter au point 1.2 du chapitre IV).】"
+     },
+     {
+      "page": 107,
+      "texte": "【Z51.00 code le DP des résumés standardisés de préparation (pour les traitements de radiothérapie démarrés jusqu’au 31 décembre 2026 inclus) ou d’hospitalisation pour radiothérapie. Z51.01 code le DP des résumés standardisés de radiothérapie réalisée en séances pour les traitements démarrés jusqu’au 31 décembre 2026 inclus, ou d’hospitalisation pour radiothérapie. Z51.02 code le DP des séjours pour épisode de soins de radiothérapie à partir du 1er janvier 2027 (voir le chapitre VIII).】"
+     },
+     {
+      "page": 110,
+      "texte": "【Z92.3 n’est justifié en DA dans les séjours et épisodes de soins de radiothérapie que si la situation correspond à au moins l’un des critères suivants :】"
+     },
+     {
+      "page": 110,
+      "texte": "【- Existence d’un recoupement des faisceaux d’irradiation avec une irradiation antérieure ;】"
+     },
+     {
+      "page": 110,
+      "texte": "【- Nécessité de calculer la dose cumulée reçue par un ou plusieurs organes à risque, calcul tracé dans le dossier du patient ;】"
+     },
+     {
+      "page": 110,
+      "texte": "【- Irradiation d’un volume cible situé dans un organe ayant fait l’objet d’une irradiation.】"
+     },
+     {
+      "page": 125,
+      "texte": "【aiguë】 doivent aussi être codés à chaque fois qu’ils sont réalisés."
+     },
+     {
+      "page": 134,
+      "texte": "classification des GHM — 〖dialyse rénale,〗 chimiothérapie, 〖radiothérapie,〗 transfusion"
+     },
+     {
+      "page": 134,
+      "texte": "commune des actes médicaux (actes « en séances » ), 【ainsi que par les séquences de dialyse et épisodes de soins de radiothérapie】."
+     },
+     {
+      "page": 134,
+      "texte": "Exemples :"
+     },
+     {
+      "page": 134,
+      "texte": "– 〖hospitalisations pour〗 【séquence hebdomadaire d ’】 hémodialyse d’un insuffisant"
+     },
+     {
+      "page": 135,
+      "texte": "s’agisse de séances 【, de séquences, d’épisodes de soins 12】 ou d’hospitalisation"
+     },
+     {
+      "page": 135,
+      "texte": "Exemples :"
+     },
+     {
+      "page": 135,
+      "texte": "【– traitement de radiothérapie stéréotaxique en dose unique (1 seule séance) ; le DP est Z51.02 si réalisé en ambulatoire (sous forme d’épisode de soins), à noter qu’il est Z51.01 si réalisé en hospitalisation (cf. 1.2.2.3 ci-dessous).】"
+     },
+     {
+      "page": 135,
+      "texte": "concerne en général des maladies chroniques ou de longue durée. 【Pour la radiothérapie, il est possible de coder un symptôme, syndrome ou une autre situation clinique, si c’est ce qui justifie le traitement et non la tumeur ou le cancer en tant que tel (dans ce cas la tumeur ou le cancer est codé en diagnostic associé).】"
+     },
+     {
+      "page": 140,
+      "texte": "comme dans les autres cas d’irradiation externe et interne 【nécessitant l’hospitalisation du patient】 ; [Règle T10]"
+     },
+     {
+      "page": 150,
+      "texte": "l’exclusion de tout autre : 〖épuration extrarénale,〗 chimiothérapie (pour tumeur ou pour affection non tumorale), 〖radiothérapie (préparation et irradiation),〗 transfusion sanguine,"
+     },
+     {
+      "page": 150,
+      "texte": "1 【Jusqu’au 1er janvier 2027, les activités d’épuration extrarénale et de radiothérapie étaient également】"
+     },
+     {
+      "page": 150,
+      "texte": "【recueillies à la séance ; depuis le 1er janvier 2027, ces activités sont recueillies à la séquence ou à l’épisode de soins (cf chapitre VIII).】"
+     },
+     {
+      "page": 150,
+      "texte": "【4 A l’exclusion de la préparation à la radiothérapie dans le cas de traitements à cheval sur 2026 et 2027 qui suivent les règles données dans la guide méthodologique 2026.】"
+     },
+     {
+      "page": 151,
+      "texte": "〖2. L’HÉMODIALYSE ET L’ENTRAINEMENT À LA DIALYSE PÉRITONÉALE EN SÉANCES〗"
+     },
+     {
+      "page": 151,
+      "texte": "〖La réalisation d’une séance d’hémodialyse ou d’entraînement à la dialyse péritonéale effectuée dans un établissement de santé soumis au recueil d’informations du PMSI en MCO donne lieu à la production d’un RSS-séance, qu’une admission ait été prononcée ou non, c’est-à-dire y compris en l’absence d’ouverture d’un dossier administratif d’hospitalisation〗"
+     },
+     {
+      "page": 151,
+      "texte": "〖dans une unité de MCO .〗"
+     },
+     {
+      "page": 151,
+      "texte": "〖8 Les consignes relatives aux séances ne concernent pas l’alternative à la dialyse en centre (se reporter au〗"
+     },
+     {
+      "page": 151,
+      "texte": "〖point 1.2.2 du chapitre I et au chapitre II).〗"
+     },
+     {
+      "page": 152,
+      "texte": "〖Le codage du diagnostic principal des séances d’hémodialyse utilise le code Z49.1 de la Classification internationale des maladies (CIM–10). Celui du diagnostic principal des〗"
+     },
+     {
+      "page": 152,
+      "texte": "〖séances d’entraînement à la dialyse péritonéale emploie les extensions Z49.20 et Z49.21 .〗"
+     },
+     {
+      "page": 152,
+      "texte": "〖3. L’ACTIVITÉ DE RADIOTHÉRAPIE〗"
+     },
+     {
+      "page": 152,
+      "texte": "〖Les consignes qui suivent concernent l’activité de radiothérapie dispensée sur un mode ambulatoire dans un établissement de santé, et sont valables pour les traitements démarrés〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖jusqu’au 31 décembre 2026 inclus. Pour toutes les irradiations nécessitant une hospitalisation les règles de production du résumé d’unité médicale sont identiques à celles des autres séjours hospitaliers.〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖Les consignes développées ici concernent les traitements de radiothérapie au sens large, incluant l’irradiation externe (pour la part la plus importante) mais aussi la curiethérapie, lorsque celle-ci est réalisée en ambulatoire dans un établissement de santé.〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖3.1. LE RÉSUMÉ STANDARDISÉ DE PRÉPARATION〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖Le résumé standardisé de préparation (RSP) à l’irradiation est d’une nature différente de celle des autres résumés du PMSI. Il doit être conçu non comme un résumé de séjour mais comme un support de description de la préparation à l’irradiation dans son intégralité. Il présente les propriétés suivantes :〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖• par convention il doit être élaboré à la fin du traitement de radiothérapie, c’est-à-dire après que la dernière séance d’irradiation a eu lieu ;〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖• il est unique pour chaque patient subissant un traitement de radiothérapie ; à ce titre, il doit résumer au mieux la totalité de la prise en charge pour préparation d'irradiation. Pour son élaboration, outre le dossier médical du patient, il s’appuie donc particulièrement sur le document de suivi propre au service de radiothérapie ;〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖• pour un même patient, son numéro (numéro de RSP) est différent de celui du résumé d’irradiation.〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖Cas particuliers :〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖• les reprises de préparation sont à traiter de façon identique : le RSP doit résumer l’ensemble des actes de préparation réalisés pour un patient donné ; dans les cas de reprise il comporte donc les actes de première préparation ainsi que ceux de la〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖seconde (voire troisième) préparation , dans le respect des règles d’emploi de la Classification commune des actes médicaux (CCAM) ;〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖• lorsqu’un ou des actes de préparation à l’irradiation sont effectués au cours d’une hospitalisation en MCO pour un autre motif : − l’hospitalisation donne lieu à la production d’un RSS selon les règles habituelles, − auquel s’ajoute un RSP qui enregistre les actes de préparation ; s’ils sont les premiers du plan de traitement, le RSP est ouvert à la date d’entrée de l’hospitalisation ; si un RSP avait été antérieurement ouvert, ce dernier est poursuivi ; − dans le cas très particulier (et relativement rare) où, à la fois, la totalité de la préparationetl’irradiationont lieuaucoursde lamêmehospitalisation,on neréalise pas de résumé standardisé de préparation. En revanche, il importe alors que les〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖actes de préparation soient reportés dans le RSS d’hospitalisation .〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖Ainsi, lorsque la préparation à l’irradiation se déroule au cours d’une hospitalisation, les actes réalisés pendant celle-ci alimentent le RSP — et non le RSS — de la même manière que s’ils avaient été réalisés en ambulatoire. Cette consigne est valable quel que soit le moment de survenue de l’hospitalisation :〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖12 À propos de la prise en compte de ces reprises de préparation il est à noter que, lors du groupage, c’est la préparation la plus lourde qui détermine le groupe homogène de malades (GHM) d’affectation. Par ailleurs, par construction du modèle de l’étude nationale des couts par activité médicale, la valorisation des GHM de préparation tient compte du fait que, dans un pourcentage de cas défini, les préparations à l’irradiation comportent un temps de reprise. 13 La mention de ces actes dans le RSS d’hospitalisation peut permettre d’observer si le GHM d’accueil de〗"
+     },
+     {
+      "page": 153,
+      "texte": "〖ces séjours a lieu d’être scindé pour isoler, par exemple, les irradiations en hospitalisation avec ou sans préparation.〗"
+     },
+     {
+      "page": 154,
+      "texte": "quel que soit le moment de survenue de l’hospitalisation :"
+     },
+     {
+      "page": 154,
+      "texte": "〖• hospitalisation initiale au cours de laquelle est ouvert un RSP qui se poursuivra au- delà d’elle (parce que une ou des séances d’irradiation, éventuellement d’autres actes de préparation, auront lieu après cette hospitalisation) ;〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖• hospitalisation survenant alors qu’un RSP a été ouvert antérieurement à elle ;〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖En revanche, lorsque la totalité de la préparation et de l’irradiation ont lieu au cours d’une même hospitalisation, on ne produit pas de RSP mais un RSS dans lequel sont enregistrés les actes de préparation et d’irradiation.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖En conclusion, la réalisation d’actes de préparation alimente toujours un RSP. Sauf lorsque la totalité de la préparation et de l’irradiation ont lieu au cours d’une même hospitalisation.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖Production du résumé standardisé de préparation : 1) La date d’entrée est la date de première venue pour préparation. 2) La date de sortie est la date de la dernière séance d’irradiation. On rappelle que le RSP est unique pour le traitement d’un patient donné. En conséquence, s’agissant de résumés de préparation, il n’y a pas lieu de s’attacher au problème de périodicité calendaire. À titre d’exemple, une préparation commencée le 30 juin et achevée en juillet, avec une dernière séance d’irradiation réalisée le 15 aout ne donne lieu à l’élaboration que d’un seul RSP, dont la date d’entrée est le 30 juin et la date de sortie le 15 aout. 3) Le diagnostic principal (DP) est codé Z51.00 Séance de préparation à une irradiation.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖4) On reporte le code de la tumeur irradiée en position de diagnostic relié. 5) Par convention on renseigne l’item « nombre de séances » du RSS en y portant un chiffre égal (ou supérieur) à 1. L’effet de cette consigne est de rattacher les résumés standardisés de préparation à la catégorie majeure n° 28 des séances de la classification des GHM. 6) Les actes portés dans le RSP sont les actes de préparation à une irradiation, codés au moyen de la CCAM.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖3.2. LE RSS-SÉANCE(S) D’IRRADIATION〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖Pour un même patient, le numéro du RSS-séance(s) d’irradiation est différent de celui du RSP.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖Il est admis :〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖• soit d’élaborer un RSS à chaque séance d’irradiation ;〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖• soit de produire un RSS réunissant des séances identiques ; il convient de considérer comme identiques des séances dont les actes d’irradiation sont identiques ; cette consigne implique donc de produire un nouveau RSS-séance(s) chaque fois que l’acte d’irradiation change.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖Mais la première option est fortement recommandée aux établissements de santé afin de préparer la facturation individuelle des établissements de santé (FIDES) à l’assurance maladie.〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖Production d’un RSS-séance(s) d’irradiation〗"
+     },
+     {
+      "page": 154,
+      "texte": "〖1) Cas recommandé — Un RSS est produit pour chaque séance :〗"
+     },
+     {
+      "page": 155,
+      "texte": "1) Cas recommandé — Un RSS est produit pour chaque séance :"
+     },
+     {
+      "page": 155,
+      "texte": "〖• la date d’entrée est égale à la date de sortie et à la date de réalisation de la séance ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• l’item « nombre de séances » est renseigné et égal à 1 ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• le DP est codé Z51.01 Séance d’irradiation ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• la tumeur traitée est enregistrée comme diagnostic relié (DR) ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• on enregistre le type de dosimétrie (se reporter au point 1 du chapitre I) ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• l’acte codé est l’acte d’irradiation réalisé au cours de la séance. 2) Cas transitoire éventuel — Un RSS-séances réunit plusieurs séances:〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• la date d’entrée est la date de la première séance ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• la date de sortie est la date de la dernière séance comportant le même acte d’irradiation ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• l’item « nombre de séances » est renseigné et supérieur à 1 ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• le DP est codé Z51.01 ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• la tumeur irradiée est enregistrée comme DR ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• on enregistre le type de dosimétrie, identique lors de chacune des séances correspondant à ce RSS-séances ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• l’acte codé est l’acte d’irradiation réalisé, identique lors de chacune des séances correspondant à ce RSS-séances.〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖Un cas particulier est rencontré lorsque deux actes d'irradiation, voire davantage, sont〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖réalisés dans la même journée 12. Deux circonstances doivent être envisagées :〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖1) Les actes ont été réalisés au cours de la même venue dans l’unité de radiothérapie.〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖Cette circonstance se rencontre notamment dans les cas suivants :〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• pour des raisons techniques les différentes irradiations nécessaires à la bonne conduite du traitement ont été réalisées sur des machines distinctes, successivement ;〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖• pour des raisons médicales, plusieurs volumes cibles ont été traités lors de la venue (par exemple, prise en charge de plusieurs métastases).〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖Dans ces cas on enregistre chacun des actes d'irradiation dans le RSS-séance(s).〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖2) Les actes ont été réalisés dans le cadre d’un traitement fractionné dispensé au cours de la même journée.〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖La notion detraitement fractionné(généralement bifractionné) est sansambiguïté pour les spécialistes (et sans confusion possible avec une irradiation comportant, par exemple, deux passages-machine). Il n'appartient donc pas au médecin responsable de l’information médicale de décider de la qualification d'un traitement multiple danslajournée. Danstous les cas, la déclaration du médecin radiothérapeute, prescripteur du traitement, doit être suivie. Quoi qu'il en soit, le cas le plus fréquent est alors celui d’un traitement bifractionné partagé entre le matin et l’après-midi du même jour.〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖Dans cette circonstance on enregistre deux actes d'irradiation dans le RSS- séance(s) pour un traitement bifractionné (trois pour un traitement trifractionné).〗"
+     },
+     {
+      "page": 155,
+      "texte": "〖Il est souhaitable que les établissements de santé enregistrent, d’une part tous les types d’irradiation réalisés au cours d’une hospitalisation, d’autre part les préparations à l’irradiation〗"
+     },
+     {
+      "page": 156,
+      "texte": "〖entièrement réalisées au cours d’une hospitalisation. Pour être en mesure de faire évoluer la classification des GHM il importe de caractériser au mieux les hospitalisations.〗"
+     },
+     {
+      "page": 157,
+      "texte": "【CHAPITRE VIII】"
+     },
+     {
+      "page": 157,
+      "texte": "【Séquences et épisodes de soins】"
+     },
+     {
+      "page": 158,
+      "texte": "【VIII. LES SEQUENCES ET EPISODES DE SOINS】"
+     },
+     {
+      "page": 158,
+      "texte": "【1. LES SÉQUENCES HEBDOMADAIRES DE DIALYSE CHRONIQUE】"
+     },
+     {
+      "page": 158,
+      "texte": "【À compter du 1er janvier 2027, l’activité de dialyse chronique est décrite au moyen de RSS de séquences hebdomadaires, RSS constitués selon les principes généraux applicables aux séjours d’hospitalisation, mais avec des règles particulières de constitution décrites ici. Des documents additionnels accompagnant la mise en œuvre de la réforme sont publiés sur le site de l'ATIH afin de préciser les éléments décrits ici.】"
+     },
+     {
+      "page": 158,
+      "texte": "【1.1. CONSTITUTION DU RSS】"
+     },
+     {
+      "page": 158,
+      "texte": "【Pour un patient donné, un RSS de dialyse chronique est constitué pour chaque semaine calendaire et pour chaque établissement dans lequel la prise en charge est réalisée. Il décrit l’ensemble des prises en charge de dialyse chronique réalisées au cours de cette période.】"
+     },
+     {
+      "page": 158,
+      "texte": "【À la différence du RSS d’hospitalisation, les dates du RSS de dialyse ne décrivent pas une période continue de présence dans l’établissement. Elles délimitent une séquence hebdomadaire regroupant des prises en charge qui peuvent être discontinues. Les dates de fin des RUM doivent rester comprises dans les limites de la semaine calendaire à laquelle appartient la séquence, tandis que les dates des actes doivent rester comprises dans les limites du RUM qui les porte. L’appartenance d’un acte à une semaine est déterminée par sa date de fin de réalisation. La date de fin du dernier acte de la séquence doit être située dans la même semaine calendaire que les dates de fin du RUM et du RSS. Dans le cas d'un acte commencé le dernier jour d'une semaine calendaire et achevé le premier jour de la semaine suivante, rattaché à celle-ci au titre de sa date de fin, la date de début du RSS et du premier RUM peut être située dans la semaine précédente.】"
+     },
+     {
+      "page": 158,
+      "texte": "【Le RSS comporte un ou plusieurs RUM, constitués conformément aux règles générales, pour chaque unité médicale dans laquelle le patient a été pris en charge au cours de la semaine. Un changement d’UM au cours de la séquence entraîne la production d’un nouveau RUM, y compris lorsque les deux UM correspondent à une même modalité autorisée de dialyse chronique. Il est donc monoRUM lorsque toutes les prises en charge sont réalisées dans la même unité médicale et multi-RUM lorsqu’un changement d’unité médicale intervient au cours de la semaine dans le même établissement. Un même RUM peut comporter plusieurs actes de dialyse.】"
+     },
+     {
+      "page": 158,
+      "texte": "【Les mouvements entre unités médicales de l’établissement au sein d'une même séquence sont enregistrés conformément aux règles générales applicables aux séjours : la sortie de l'unité médicale et l'entrée dans la suivante sont codées comme des mutations, avec les codes de provenance et de destination correspondants. Ces informations attestent de la continuité de la prise en charge au sein du RSS de séquence. Elles sont renseignées ainsi, même lorsque les périodes couvertes par deux RUM successifs ne sont pas contiguës, les dates de sortie et d'entrée pouvant alors être différentes.】"
+     },
+     {
+      "page": 158,
+      "texte": "【Les unités médicales dans lesquelles sont réalisés les actes de dialyse chronique doivent porter une autorisation correspondant à la modalité de traitement mise en œuvre comme indiqué au 2.4 du présent guide : centre pour adulte ou pour enfant, unité de dialyse médicalisée, unité d’autodialyse, domicile ou dialyse péritonéale à domicile. Un numéro d’unité médicale ne peut être associé qu’à une seule de ces autorisations. En conséquence, un】"
+     },
+     {
+      "page": 159,
+      "texte": "【changement de modalité autorisée au cours de la semaine entraîne la production d’un nouveau RUM au sein du même RSS.】"
+     },
+     {
+      "page": 159,
+      "texte": "【Ces unités sont réservées à la prise en charge de l’insuffisance rénale chronique. Les prises en charge pour insuffisance rénale aigüe sont décrites dans d’autres unités médicales et ne relèvent pas du RSS de séquence hebdomadaire de dialyse chronique.】"
+     },
+     {
+      "page": 159,
+      "texte": "【1.2. DIAGNOSTICS】"
+     },
+     {
+      "page": 159,
+      "texte": "【Dans chaque RUM de la séquence hebdomadaire, le diagnostic principal est codé Z49.3 Prise en charge forfaitisée de dialyse. L’insuffisance rénale chronique prise en charge est enregistrée en diagnostic relié.】"
+     },
+     {
+      "page": 159,
+      "texte": "【Les diagnostics associés sont renseignés conformément aux règles générales. Les diagnostics entrant dans la caractérisation de la complexité correspondent à des affections ou états de santé identifiés, lors de la construction du score de complexité, comme majorant la charge relative à la prise en charge des patients dialysés. Lorsqu’ils sont présents et tracés dans la documentation de suivi du patient, ils peuvent à ce titre être enregistrés comme diagnostics associés de la séquence. Ils doivent être actualisés en fonction de l’évolution de la situation clinique et peuvent être reconduits d’une séquence à l’autre tant que cette situation demeure inchangée.】"
+     },
+     {
+      "page": 159,
+      "texte": "【Lorsqu’elles sont présentes, les situations suivantes sont, en outre, à identifier par des diagnostics associés :】"
+     },
+     {
+      "page": 159,
+      "texte": "【• la situation de transition correspond à une période d’évaluation et de choix lors d’un changement programmé de technique, en centre ou en unité de dialyse médicalisée, hors situation aigüe, et nécessitant une surveillance médicale et soignante renforcée. Elle comprend notamment l’initiation d’un traitement par dialyse, le passage de l’hémodialyse à la dialyse péritonéale ou inversement, le retour après greffe ainsi que l’adaptation raisonnée des modalités de traitement. Elle est signalée par le diagnostic associé Z49.5 Dialyse en situation detransition. Le code Z49.5 est renseigné à compter de la première séquence au cours de laquelle l'accompagnement renforcé est effectivement mis en œuvre ; il est maintenu pendant les séquences où cet accompagnement se poursuit et pour une durée maximale de 6 semaines non renouvelable (ou bien avant si le nouveau mode de prise en charge est stabilisé avant).】"
+     },
+     {
+      "page": 159,
+      "texte": "【• la situation de repli correspond à la réalisation de séquence(s) de dialyse chronique en centre (hors entraînement) pendant une hospitalisation complète concomitante d’au moins deux nuitées. Deux RSS distincts sont alors produits : un RSS d’hospitalisation constitué selon les règles habituelles et un RSS de séquence hebdomadaire de dialyse chronique. La situation de repli est signalée dans le RSS de séquence par le diagnostic associé Z49.4 Dialyse en situation de repli. Le code Z49.4 est renseigné pendant la période où les conditions d'attribution du supplément de repli sont réunies et pour un maximum de 8 semaines consécutives ; lorsque l'hospitalisation complète et la dialyse sont réalisées dans des établissements différents, ce code est renseigné par l'établissement qui réalise les séances.】"
+     },
+     {
+      "page": 159,
+      "texte": "【Le codage de ces diagnostics associés permet l'attribution des suppléments de transition et de repli correspondants. Ces deux suppléments ne sont pas cumulables pour une même séquence. Le dossier patient doit permettre d'établir ces conditions, notamment la concomitance des séances et de l'hospitalisation, la modalité autorisée dans laquelle la dialyse est réalisée et, s'agissant de la transition, le caractère programmé du changement et la période pendant laquelle l'accompagnement renforcé est mis en œuvre.】"
+     },
+     {
+      "page": 159,
+      "texte": "【Lorsque la réalisation de la dialyse à domicile nécessite l’intervention d’un infirmier auprès du patient, cette situation est identifiée par le diagnostic associé Z76.880 Sujet ayant recours aux services de santé dans d’autres circonstances précisées, non classées ailleurs.】"
+     },
+     {
+      "page": 160,
+      "texte": "【1.3. ACTES DE DIALYSE CHRONIQUE】"
+     },
+     {
+      "page": 160,
+      "texte": "【Un seul acte constitutif de dialyse chronique est enregistré par patient et par jour.】"
+     },
+     {
+      "page": 160,
+      "texte": "【Chaque prise en charge constitutive de la séquence est décrite par un acte de la CCAM descriptive. Les actes concernés sont les suivants :】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVJF004 Séance d’épuration extrarénale par hémodialyse pour insuffisance rénale chronique ;】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVJF008 Séance d’épuration extrarénale par hémodiafiltration, hémofiltration ou biofiltration sans acétate pour insuffisance rénale chronique ;】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVRP004 Séance d’entraînement à l’hémodialyse ;】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVRP007 Séance d’entraînement à la dialyse péritonéale automatisée ;】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVRP008 Séance d’entraînement à la dialyse péritonéale continue ambulatoire ;】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVJB866-01 Séance d’épuration extrarénale par dialyse péritonéale automatisée pour insuffisance rénale chronique ;】"
+     },
+     {
+      "page": 160,
+      "texte": "【• JVJB835-01 Séance d’épuration extrarénale par dialyse péritonéale continue ambulatoire pour insuffisance rénale chronique.】"
+     },
+     {
+      "page": 160,
+      "texte": "【Chaque acte est enregistré avec ses attributs. Dans le cas particulier de la dialyse chronique, les dates de début et de fin de réalisation sont obligatoirement renseignées. Pour les actes de dialyse chronique hors dialyse péritonéale, les horaires de début et de fin sont également obligatoirement renseignés.】"
+     },
+     {
+      "page": 160,
+      "texte": "【Les dates et horaires correspondent au début et à la fin effectifs de l'épuration, à l'exclusion des temps d'accueil, d'installation, de branchement et de débranchement. En cas d'interruption puis de reprise au cours d'une même séance, ou de changement de générateur, seule la durée effective cumulée d'épuration est prise en compte. Si l'épuration a débuté puis a été interrompue, l'acte est recueilli avec les dates et horaires correspondant à la période réellement effectuée.】"
+     },
+     {
+      "page": 160,
+      "texte": "【Les actes doivent être compatibles avec la modalité autorisée portée par l'UM du RUM. Les associations incompatibles conduisent à une erreur de groupage, et notamment dans le cas d’actes de dialyse péritonéale portés par une unité médicale d'unité de dialyse médicalisée ou d'autodialyse, et d’actes d'entraînement portés par une unité médicale d'autodialyse ou de dialyse à domicile. Lorsque plusieurs activités partagent un même lieu physique, l'acte est rattaché à l'unité médicale associée à la modalité autorisée sous la responsabilité de laquelle la prise en charge est réalisée.】"
+     },
+     {
+      "page": 160,
+      "texte": "【Les actes réalisés au domicile du patient sont portés par l'unité médicale identifiant la modalité autorisée de dialyse à domicile correspondant à la technique, même si l'acte est réalisé hors des locaux de l'établissement.】"
+     },
+     {
+      "page": 160,
+      "texte": "【1.4. ARTICULATION AVEC UNE HOSPITALISATION CONCOMITANTE】"
+     },
+     {
+      "page": 160,
+      "texte": "【Lorsque, concomitamment à sa prise en charge pour dialyse chronique, le patient fait l'objet d'une hospitalisation, les actes constitutifs de dialyse chronique sont portés par le RSS de séquence hebdomadaire de dialyse ; les autres actes et diagnostics sont rattachés au résumé auquel ils se rapportent. Les unités décrites dans le RSS de séquence hebdomadaire de dialyse sont associées à la modalité autorisée dont dispose l’établissement décrivant la prise en charge en dialyse du patient. Ainsi, conformément à la définition des UM, une UM de RSS de séquence hebdomadaire de dialyse peut correspondre à l’unité de dialyse chronique ou à une autre unité d’hospitalisation, en fonction de l’origine de l’ensemble individualisé de moyens matériels et humains mobilisés pour la prise en charge du patient en dialyse.】"
+     },
+     {
+      "page": 161,
+      "texte": "【1.5. RÈGLES APPLICABLES AUX SÉQUENCES : ÉLÉMENTS DE DÉTERMINATION ET PRIORITÉS】"
+     },
+     {
+      "page": 161,
+      "texte": "【Aux fins de classement et de facturation de la séquence hebdomadaire de dialyse chronique, la fonction de groupage détermine le résultat à partir des seuls éléments suivants, recueillis dans le RSS conformément aux éléments précédemment décris :】"
+     },
+     {
+      "page": 161,
+      "texte": "【• la typologie de prise en charge (entraînement ou dialyse chronique) ;】"
+     },
+     {
+      "page": 161,
+      "texte": "【• la technique de dialyse réalisée ;】"
+     },
+     {
+      "page": 161,
+      "texte": "【• la modalité autorisée portée par l'unité médicale de réalisation ;】"
+     },
+     {
+      "page": 161,
+      "texte": "【• la plage horaire de réalisation des actes (jour, soirée, nuit) ;】"
+     },
+     {
+      "page": 161,
+      "texte": "【• la complétude de la séquence, appréciée selon le nombre d'actes qu'elle comporte.】"
+     },
+     {
+      "page": 161,
+      "texte": "【Une seule détermination est retenue par patient, par entité géographique et par semaine calendaire.】"
+     },
+     {
+      "page": 161,
+      "texte": "【Plusieurs prises en charge, techniques, unités médicales ou horaires de réalisation peuvent être présents au sein d'une même séquence. La typologie de prise en charge, la technique, la modalité autorisée de l'unité médicale, la plage horaire de réalisation et la complétude de la séquence retenus aux fins de classification sont déterminés en appliquant successivement les règles de précédence suivantes :】"
+     },
+     {
+      "page": 161,
+      "texte": "【1. Selon la typologie de prise en charge : l'entraînement prévaut sur la dialyse chronique ; 2. Selon la technique : l'hémodialyse prévaut sur la dialyse péritonéale automatisée, qui prévaut sur la dialyse péritonéale continue ambulatoire ; 3. Selon l'unité médicale : la modalité de centre pour enfant prévaut sur la modalité de centre pour adulte, qui prévaut sur la modalité d’unité de dialyse médicalisée, puis sur la modalité d’unité d'autodialyse, puis sur la modalité de domicile ; 4. Selon l'horaire de réalisation : la plage de nuit prévaut sur la plage de soirée, qui prévaut sur la plage de jour.】"
+     },
+     {
+      "page": 161,
+      "texte": "【Ces règles ne dispensent pas de recueillir l'ensemble des actes, des unités médicales et des horaires effectivement présents dans la séquence.】"
+     },
+     {
+      "page": 161,
+      "texte": "【Les détails des règles applicables aux séquences sont détaillés dans le manuel des GHM et les documents accompagnant la mise en œuvre de la réforme publiés sur le site de l'ATIH.】"
+     },
+     {
+      "page": 161,
+      "texte": "【1.6. PASSAGE D’UNE ANNEE A UNE AUTRE】"
+     },
+     {
+      "page": 161,
+      "texte": "【La transition d’une année à une autre respecte les mêmes règles que pour tous les RSS : c’est la date de fin qui détermine l’appartenance à une période ou une autre.】"
+     },
+     {
+      "page": 161,
+      "texte": "【Pour le cas spécifique de la bascule du 1er janvier 2027, seuls les actes de dialyse dont la fin de réalisation est supérieure ou égale à la date du 01/01/2027 sont à inclure dans la 1ere sequence. Les modalités transitoires propres à cette bascule (bornes de la première séquence, actes à cheval sur le changement d'année, actes réalisés en 2026 au cours de séjours non clôturés au 1er janvier 2027 et transmission déclarative associée) font l'objet d'une rubrique dédiée dans les documents accompagnant la mise en œuvre de la réforme publiés sur le site de l'ATIH.】"
+     },
+     {
+      "page": 161,
+      "texte": "【2. LES ÉPISODES DE SOINS DE RADIOTHÉRAPIE】"
+     },
+     {
+      "page": 161,
+      "texte": "【À compter du 1er janvier 2027, l’activité de radiothérapie en ambulatoire est décrite au moyen de RSS d’épisodes de soins, RSS constitués selon les principes généraux applicables aux séjours d’hospitalisation, mais avec des règles particulières de constitution décrites ci- dessous.】"
+     },
+     {
+      "page": 162,
+      "texte": "【Des documents additionnels accompagnant la mise en œuvre de la réforme sont publiés sur le site de l'ATIH afin de préciser les éléments décrits ici.】"
+     },
+     {
+      "page": 162,
+      "texte": "【2.1 CONSTITUTION DU RSS】"
+     },
+     {
+      "page": 162,
+      "texte": "【Pour un patient donné, un RSS de radiothérapie est constitué pour chaque établissement et pour chaque traitement dans lequel la prise en charge est réalisée. Il décrit l’ensemble des actes (préparation, reprise de préparation, séances d’irradiation, anesthésie générale, gestes complémentaires, etc.) réalisés au cours de ce traitement.】"
+     },
+     {
+      "page": 162,
+      "texte": "【Par convention pour le PMSI, untraitement deradiothérapie correspond à un épisode de soins, et est défini par l’association du motif du traitement et de la technique d’irradiation utilisée pour ce traitement :】"
+     },
+     {
+      "page": 162,
+      "texte": "【• Le motif d’un traitement est la situation clinique qui justifie le traitement lors de la réunion de concertation pluriprofessionnelle. Ce motif peut-être le plus souvent un cancer ou un type de tumeur, mais il peut également être un symptôme ou une pathologie non tumorale. Toujours par convention pour le PMSI : o les lésions ou tumeurs multiples au sein d’un même organe ne constituent qu’une seul et même motif, quel que soit le nombre de volumes cibles ; à l’exception de lésions ou tumeurs dans des organes paires, qui peuvent être considérés comme deux épisodes de soins distincts si les deux côtés sont atteints. o l’irradiation des aires ganglionnaires est à rattacher au même motif que la tumeur ou le cancer traité. Ce n’est pas un second motif à distinguer dans un second épisode de soins à part entière. A l’inverse, si l’irradiation des aires ganglionnaires est la seule irradiation réalisée (par exemple en complément d’une chirurgie), il s’agit bien du motif du traitement et d’un épisode de soins à lui tout seul ; o la maladie oligométastatique n’est pas considérée comme un motif unique de traitement, et chaque type de cancer ou type de métastase irradiés doit être traité comme un motif distinct dans un épisode de soins distinct ; o l’apparition d’une nouvelle tumeur du même type ou la réapparition des symptômes après la fin d’un épisode de soins peuvent être considérées comme un nouveau motif et justifier un nouvel épisode de soins.】"
+     },
+     {
+      "page": 162,
+      "texte": "【• La technique d’irradiation utilisée est déterminée par la réunion de concertation pluriprofessionnelle et la prescription médicale du radiothérapeute.】"
+     },
+     {
+      "page": 162,
+      "texte": "【Ainsi, pour un même patient, si plusieurs motifs sont traités dans le même temps ou si plusieurs techniques d’irradiation sont utilisées (à l’exception des cas de pannes ou maintenance de machine, cf. 2.4.2 ci-dessous), il convient de produire autant de RSS d’épisodes de soins que de traitements en parallèle. Ces différents RSS ont chacun un numéro de séjour qui leur est propre ; en cas d’impossibilité technique, les établissements sont néanmoins autorisés à transmettre ces RSS avec un numéro de séjour unique.】"
+     },
+     {
+      "page": 162,
+      "texte": "【Temporellement, un épisode de soins de radiothérapie :】"
+     },
+     {
+      "page": 162,
+      "texte": "【• débute avec l’acte de préparation, dite « initiale » en opposition avec les actes de reprises de préparation en cours de traitement ;】"
+     },
+     {
+      "page": 162,
+      "texte": "【• se termine par la consultation de fin de traitement, ou avec la dernière séance d’irradiation réalisée si la consultation a été anticipée ou en cas de décès du patient. Ces dates définissent les dates de début et fin de l’épisode, et donc du RSS. Une préparation non suivie d’irradiation (traitement annulé, décès du patient, etc.) donne bien lieu à la production d’un RSS d’épisode de soins. Dans ce cas la date de fin du RSS correspond à la date de décision d’arrêt du traitement.】"
+     },
+     {
+      "page": 163,
+      "texte": "【À la différence d’un RSS d’hospitalisation, les dates du RSS d’épisode de radiothérapie ne décrivent pas une période continue de présence dans l’établissement. Elles délimitent la période regroupant des prises en charge qui peuvent être discontinues : retour du patient à son domicile entre les séances, pause dans le traitement, etc. Quand plusieurs traitements sont réalisés en parallèle, les dates de début et fin des différents RSS peuvent être différentes (en fonction de la temporalité des actes de chaque traitement).】"
+     },
+     {
+      "page": 163,
+      "texte": "【Le RSS d’épisode de radiothérapie ne peut comporter qu’un seul RUM (RSS monoRUM), constitué conformément aux règles générales, pour l’unité médicale dans laquelle le patient a été pris en charge pour ce traitement.】"
+     },
+     {
+      "page": 163,
+      "texte": "【En cas d’hospitalisation concomitante du patient, trois cas sont possibles :】"
+     },
+     {
+      "page": 163,
+      "texte": "【- l’hospitalisation est nécessaire à la réalisation du traitement de radiothérapie (actes non réalisables en ambulatoire. Concerne certains traitements de curiethérapie et certains traitements en stéréotaxie dose unique). Dans ce cas, un seul RSS est produit pour l’hospitalisation, il contient l’ensemble des actes réalisés pour ce traitement (y compris la préparation, même si certaines de ses étapes ont été réalisées en amont de l’hospitalisation), il est constitué et codé selon les règles habituelles des séjours en hospitalisation ; si d’autres actes de radiothérapie sont réalisés au cours de l’hospitalisation pour un autre traitement réalisé en parallèle, ces actes sont à coder dans le RSS de l’épisode de soins concerné ;】"
+     },
+     {
+      "page": 163,
+      "texte": "【- le motif de l’hospitalisation est un hébergement du patient en cours de traitement de radiothérapie, en raison de son état de santé ou pour des raisons géographiques : dans ce cas un RSS d’hospitalisation est produit contenant les actes réalisés pour cette prise en charge (mais aucun acte de radiothérapie), et en parallèle un RSS d’épisode de soin est produit, contenant l’ensemble des actes de radiothérapie réalisés pour ce traitement ;】"
+     },
+     {
+      "page": 163,
+      "texte": "【- le motif de l’hospitalisation est pour autre chose que de la radiothérapie : un RSS d’hospitalisation est produit contenant les actes réalisés pour cette prise en charge (mais aucun acte de radiothérapie), et en parallèle un RSS d’épisode de soin est produit contenant l’ensemble des actes de radiothérapie réalisés pour ce traitement.】"
+     },
+     {
+      "page": 163,
+      "texte": "【En cas de prises en charge correspondant aux modalités de recueil de l’activité à la séance (cf. chapitre VII) concomitantes à un épisode de soin, les RSS-séances restent à produire dans les modalités habituelles en parallèle du RSS d’épisode de soin. Par exemple, en cas de séances de chimiothérapie réalisées dans la même période qu’un traitement de radiothérapie : l’activité de radiothérapie est recueillie via un RSS d’épisode et l’activité de chimiothérapie est recueillie via des RSS-séances.】"
+     },
+     {
+      "page": 163,
+      "texte": "【2.2 DIAGNOSTICS】"
+     },
+     {
+      "page": 163,
+      "texte": "【Pour les RSS monoRUM d’épisode de soins de radiothérapie, le diagnostic principal est codé Z51.02 Prise en charge forfaitisée de radiothérapie. Si le patient est hospitalisé pour réaliser le traitement de radiothérapie ou en cours de traitement pour hébergement, alors le diagnostic principal est Z51.01 Séance d’irradiation ou Z51.00 Préparation à une radiothérapie. Dans les deux cas, le motif du traitement (cancer, tumeur, symptôme, syndrome ou situation clinique appropriée) est enregistré en diagnostic relié ; et lorsqu’un motif non tumoral ou cancéreux est renseigné en diagnostic relié, le type de tumeur ou de cancer irradié est quant à lui renseigné en diagnostic associé.】"
+     },
+     {
+      "page": 163,
+      "texte": "【Les diagnostics associés sont renseignés conformément aux règles générales, mais également pour décrire certaines caractéristiques des patients susceptibles d’impacter les modalités de traitement (obésité, handicaps, comorbidités, etc.), ceci même en absence de prise en charge diagnostique ou thérapeutique spécifique au cours de l’épisode de soins (cf. chapitre IV, paragraphe 2.2.3). Ils doivent correspondre à la situation clinique au cours du traitement, et doivent être tracés dans le dossier du patient.】"
+     },
+     {
+      "page": 164,
+      "texte": "【Le contexte de réirradiation est enregistré avec le code Z92.3 Antécédents personnels d’irradiation. Dans les séjours pour radiothérapie et dans les épisodes de soins de radiothérapie, son codage n’est justifié que si la situation correspond à au moins l’un des critères suivants :】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Existence d’un recoupement des faisceaux d’irradiation avec une irradiation antérieure ;】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Nécessité de calculer la dose cumulée reçue par un ou plusieurs organes à risque et la tracer dans le dossier du patient ;】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Irradiation d’un volume cible situé dans un organe ayant déjà fait l’objet d’une irradiation.】"
+     },
+     {
+      "page": 164,
+      "texte": "【2.3 ACTES DE RADIOTHÉRAPIE】"
+     },
+     {
+      "page": 164,
+      "texte": "【Les actes de radiothérapie se divisent en quatre grandes catégories au sein de la CCAM :】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Les actes de préparation, dont l’acte ZZMP827 de reprise de préparation en cours de traitement ;】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Les actes d’irradiation, sous forme de séance au sens de la CCAM ;】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Les actes de curiethérapie ;】"
+     },
+     {
+      "page": 164,
+      "texte": "【• Les gestes complémentaires.】"
+     },
+     {
+      "page": 164,
+      "texte": "【Une nouvelle description de ces actes, élaborée avec le comité clinique du Haut Conseil des Nomenclatures, a été introduite en CCAM descriptive en juillet 2026. Cette nouvelle nomenclature d’actes est applicable à partir du 1er janvier 2027. Ces actes doivent être progressivement inscrits à la CCAM Assurance Maladie, les codes peuvent ainsi être amenés à évoluer. A noter que l’acte ZZMP018 Préparation à une radiothérapie intracavitaire reste toujours valide, ainsi que les actes de gestes complémentaires. Les préparations et les séances d’irradiation des traitements démarrés jusqu’au 31 décembre 2026 inclus (cf. paragraphe 2.4.1 ci-dessous), continuent d’être enregistrées avec la nomenclature d’actes précédente y compris les séances réalisées au cours d’hospitalisations à cheval sur 2026 et 2027. En cas d’hospitalisation du patient, dont le motif est la réalisation du traitement de radiothérapie (cf. paragraphe 2.1 ci-dessus), les actes de préparation et les séances d’irradiation continuent d’être enregistrés avec la nomenclature d’actes précédente16.】"
+     },
+     {
+      "page": 164,
+      "texte": "【Les RSS de radiothérapie peuvent également contenir d’autres actes CCAM, particulièrement l’acte ZZLP025 à utiliser pour enregistrer les anesthésies générales complémentaires réalisées lors des préparations ou des séances d’irradiation, lorsque cela s’avère médicalement justifié.】"
+     },
+     {
+      "page": 164,
+      "texte": "【Chaque séance d’irradiation doit être enregistrée avec le code acte correspondant à la technique utilisée et sa date de réalisation. Un acte ne peut être enregistré que lorsqu’il est terminé, ainsi la préparation est enregistrée lorsque l’ensemble des étapes constitutives de l’acte ont été réalisées.】"
+     },
+     {
+      "page": 164,
+      "texte": "【2.4 CAS PARTICULIERS EN RADIOTHÉRAPIE】"
+     },
+     {
+      "page": 164,
+      "texte": "【2.4.1 Passage d’une année à une autre】"
+     },
+     {
+      "page": 164,
+      "texte": "【16 Se référer au manuel des groupes homogènes des malades pour retrouver les actes classants en】"
+     },
+     {
+      "page": 164,
+      "texte": "【CMD17K】"
+     },
+     {
+      "page": 165,
+      "texte": "【La transition d’une année à une autre respecte les mêmes règles que pour tous les RSS : c’est la date de fin de l’épisode qui détermine l’appartenance à une période ou une autre.】"
+     },
+     {
+      "page": 165,
+      "texte": "【Toutefois, concernant spécifiquement la transition de l’année 2026 à l’année 2027 : tous les traitements de radiothérapie démarrant à partir du 1er janvier 2027 sont à recueillir selon les modalités de RSS à l’épisode de soins. Mais les traitements démarrés en 2026 avec des séances se poursuivant en 2027 (date de préparation initiale antérieure au 31 décembre 2026 inclus), ne sont pas à considérer comme des épisodes de soins pour le recueil PMSI17 :】"
+     },
+     {
+      "page": 165,
+      "texte": "【• Les Résumés Standardisés de Préparation (RSP) de ces traitements seront clôturés à la fin de ces traitements en 2027, dans les mêmes conditions qu’en 2026.】"
+     },
+     {
+      "page": 165,
+      "texte": "【• Les dernières séances de ces traitements seront à recueillir selon les modalités RSS- séance, comme le reste de l’année 2026. Ces RSS auront une confirmation de codage à renseigner dans la variable appropriée du RSS18. Ces RSS « résiduels » des traitements de 2026 doivent être aux formats de données du RSS 2027 (formats 024 et 124). Le DP des RSP reste Z51.00 et Z51.01 pour les RSS-séances. Les actes renseignés dans ces RSS doivent toujours utiliser la nomenclature d’actes précédente utilisée en 2026. De la même manière, les séances de radiothérapie réalisées au cours de séjours d’hospitalisation à cheval sur 2026 et 2027 sont toujours à enregistrer au sein des RSS de ces séjours, avec la nomenclature d’actes précédente utilisée en 2026.】"
+     },
+     {
+      "page": 165,
+      "texte": "【2.4.2 Pannes et maintenance de machine En cas de panne ou maintenance de la machine de radiothérapie en cours de traitement, nécessitant un changement provisoire de technique d’irradiation sur la machine de substitution, il ne faut pas considérer qu’un nouvel épisode de soin a démarré. Les actes réalisés pendant cette période sont à considérer dans le même épisode de soins, et il ne faut pas produire un nouveau RSS d’épisode de soins.】"
+     },
+     {
+      "page": 165,
+      "texte": "【Dans ce cas, les consignes de codages suivantes doivent être appliquées :】"
+     },
+     {
+      "page": 165,
+      "texte": "【• Ne pas coder l’acte de préparation de la seconde technique utilisée, mais coder l’acte ZZMP827 de reprise de préparation à la place.】"
+     },
+     {
+      "page": 165,
+      "texte": "【• Coder les actes de séances d’irradiation correspondant à la seconde technique utilisée pour les séances concernées.】"
+     },
+     {
+      "page": 165,
+      "texte": "【2.4.3 Irradiation cutanée superficielle Comme pour les autres techniques d’irradiation, les épisodes de soins correspondant à de l’irradiation cutanée superficielle, codée via les actes QZMP868 et QZNL847, nécessite la production d’un unique RSS, quel que soit le nombre de lésions ou tumeurs traitées.】"
+     },
+     {
+      "page": 165,
+      "texte": "【En revanche, cet unique RSS amènera la valorisation d’un nombre de forfaits d’irradiation cutanée superficielle égal au nombre de tumeurs traitées, selon ce qui est précisé dans la variable « Nombre de tumeurs traitées en radiothérapie » correspondante, du RSS.】"
+     },
+     {
+      "page": 165,
+      "texte": "【2.4.4 Activité libérale à l’hôpital Les épisodes de soins correspondant à de l’activité libérale à l’hôpital nécessitent la production de RSS d’épisodes de soins.】"
+     },
+     {
+      "page": 165,
+      "texte": "【17 Se référer au guide méthodologique MCO 2026 pour les consignes de codage】"
+     },
+     {
+      "page": 165,
+      "texte": "【18 Cf paragraphe 2.2.2.1 du chapitre I ou formats du RUM-RSS 2027】"
+     },
+     {
+      "page": 166,
+      "texte": "【Dans ce cas, le séjour est non facturable à l’assurance maladie (à cocher dans le fichier VIDHOSP), avec pour motif de non-facturation l’item “activité libérale”. Par ailleurs, les professionnels facturent directement à l’assurance maladie les prestations et suppléments via le(s) code(s) NGAP correspondants.】"
      }
     ]
    }
@@ -2707,67 +4227,153 @@
    "ajoute_le": "2026-12-18",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Guide méthodologique SMR 2027 : version provisoire publiée par l'ATIH",
-    "resume": "Guide Méthodologique SMR 2027 : Version provisoire. Ce document détaille les évolutions par rapport à la version 2026, notamment concernant le calcul du RHA, la gestion des journées calendaires transannuelles et le codage des modalités collectives. Le catalogue spécifique des actes de réadaptation (CSAR) remplace désormais le CSARR pour les soins palliatifs.",
-    "points_cles": [
-     "Le nombre de jours entre la réalisation de l'acte et sa prise en compte est intégré au RHA",
-     "Une année PMSI SMR peut contenir des journées d'une autre année",
-     "Les modalités collectives et pluriprofessionnelles sont renseignées dans le codage des actes",
-     "Le CSAR remplace le CSARR pour les soins palliatifs jusqu'au 27 juin 2027"
-    ],
+    "titre_court": "",
+    "resume": "Le document ci-joint est la version provisoire du Guide méthodologique de production des informations relatives à l’activité médicale à sa facturation en soins médicaux et de réadaptation applicable à partir du 1er janvier 2027. Pour faciliter la lecture, les modifications intervenues par rapport à la version de 2026 sont signalées par un surlignage jaune.",
+    "points_cles": [],
     "champs": [
      "SMR"
     ],
-    "theme": "Codage et nomenclatures",
+    "theme": "Recueil et transmission",
     "importance": "forte",
-    "justification": "Ce guide définit les règles de codage et de production des données SMR dont la non-respect pourrait impacter la facturation et le groupage.",
+    "justification": "Le guide fixe les règles de recueil et de codage de l'année.",
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Entrée en vigueur du nouveau guide méthodologique"
-     },
-     {
-      "date": "2027-06-27",
-      "objet": "Fin de la facturation avec le CSARR pour les soins palliatifs"
+      "objet": "Application du guide"
      }
     ],
-    "actions": [
-     "Prendre connaissance des modifications du guide par rapport à la version 2026 (surlignées en jaune)",
-     "Adapter les processus de codage pour intégrer le nombre de jours entre la réalisation de l'acte et sa prise en compte dans le RHA",
-     "Mettre à jour les règles de codage pour inclure les modalités collectives et pluriprofessionnelles",
-     "Préparer la transition du CSARR vers le CSAR pour les activités de soins palliatifs d'ici juin 2027"
-    ],
-    "modele": "qwen3.5:9b",
-    "version": 2,
-    "relecture": {
-     "controlees": 14,
-     "retirees": 1
-    }
+    "actions": [],
+    "modele": "aucun",
+    "version": 2
    },
    "nouveautes": {
     "document": "https://www.atih.sante.fr/sites/default/files/content/documents/Guide%20M%C3%A9thodologique%20SMR%202027%20provisoire%20V1.pdf",
     "pages": 117,
-    "version": 2,
-    "points": [
+    "version": 3,
+    "passages": [
      {
-      "texte": "Le nombre de jours entre la date de réalisation de l'acte CSAR ou de l'acte CCAM est pris en compte dans le RHA.",
-      "page": 28
+      "page": 2,
+      "texte": "Des informations complémentaires sont disponibles :"
      },
      {
-      "texte": "Une année PMSI SMR peut contenir des journées calendaires d'une autre année.",
-      "page": 40
+      "page": 2,
+      "texte": "〖• dans le Guide de lecture et de codage du Catalogue spécifique des actes de rééducation et réadaptation (CSARR)〗"
      },
      {
-      "texte": "Les modalités collectives et pluriprofessionnelles sont désormais renseignées dans le codage des actes.",
-      "page": 53
+      "page": 23,
+      "texte": "sévères liés à une conduite addictive 〖dans des lits dédiés〗."
      },
      {
-      "texte": "Les règles de codage des actes CSAR sont détaillées dans le Guide de lecture et de codage du Catalogue spécifique des actes de réadaptation.",
-      "page": 53
+      "page": 23,
+      "texte": "Pour les soins palliatifs, cette activité est développée dans des lits identifiés 【(places dédiées)】"
      },
      {
-      "texte": "Le catalogue spécifique des actes de réadaptation (CSAR) remplace le CSARR pour les soins palliatifs et la facturation jusqu'au 27 juin 2027.",
-      "page": 54
+      "page": 27,
+      "texte": "nomenclature et aux règles d’utilisation figurant dans 〖le Catalogue spécifique des actes de rééducation et réadaptation (CSARR) ou〗 【le Catalogue spécifique des actes de réadaptation (CSAR),】 publié〖s〗 au Bulletin officiel. 〖Les modalités de codage d’un acte avec le CSARR sont exposées dans le Guide de lecture et de codage CSARR.〗 【Les modalités de codage d’un acte avec le CSAR sont exposées dans le Guide de lecture et de codage CSAR.】"
+     },
+     {
+      "page": 27,
+      "texte": "moyen de cette nomenclature, mais ne pas l’être avec le 〖CSARR/〗【CSAR.】 Les actes 〖CSARR/〗【CSAR】 peuvent être codés par les médecins lorsqu’ils effectuent des actes qui sont"
+     },
+     {
+      "page": 27,
+      "texte": "Les règles de codage des actes de 〖rééducation et〗 réadaptation sont détaillées dans le"
+     },
+     {
+      "page": 28,
+      "texte": "Le RHA comporte des informations supplémentaires, en particulier :"
+     },
+     {
+      "page": 28,
+      "texte": "• Le nombre de jours entre la date de réalisation de l’acte 〖CSARR/〗【CSAR】 ou de l’acte"
+     },
+     {
+      "page": 30,
+      "texte": "commune des actes médicaux (CCAM), 〖ou dans le Catalogue spécifique des actes de rééducation et de réadaptation (CSARR)〗 【ou dans le Catalogue spécifique des actes de réadaptation (CSAR) ;】"
+     },
+     {
+      "page": 40,
+      "texte": "une année PMSI SMR peut contenir des 〖semaines〗 【journées】 calendaires d’une autre année."
+     },
+     {
+      "page": 48,
+      "texte": "Exemples :"
+     },
+     {
+      "page": 48,
+      "texte": "• MMP : fracture engrenée du col du fémur, AE : 〖fracture engrenée du col du fémur〗 ;"
+     },
+     {
+      "page": 53,
+      "texte": "et aux règles d’utilisation figurant, dans le 〖Catalogue spécifique des actes de rééducation et réadaptation (CSARR), publié au Bulletin officiel〗 【Catalogue spécifique des actes de réadaptation (CSAR).】"
+     },
+     {
+      "page": 53,
+      "texte": "Les modalités de codage d’un acte avec le 〖CSARR〗 【CSAR】 sont exposées dans le 〖Guide de lecture et de codage du Catalogue spécifique des actes de rééducation et réadaptation〗 【Guide de lecture et de codage du Catalogue spécifique des actes de réadaptation】."
+     },
+     {
+      "page": 53,
+      "texte": "Le codage d’un acte avec le 〖CSARR〗【CSAR】 associe les informations suivantes :"
+     },
+     {
+      "page": 53,
+      "texte": "• le code principal (〖sept〗 【cinq】 caractères) ;"
+     },
+     {
+      "page": 53,
+      "texte": "〖• le nombre de patients pris en charge : o pour les actes réalisés de manière « individuelle non dédiée », le nombre de patients à renseigner est celui correspondant au maximum de patients présents de façon concomitante ; o pour les actes réalisé en « collectif » le nombre de patients à renseigner correspond au nombre de patients pris en charge simultanément ;〗"
+     },
+     {
+      "page": 53,
+      "texte": "• les éventuels modulateurs : 〖modulateur caractéristique du patient ; modulateurs caractéristiques du lieu ; modulateurs caractéristiques du plateau technique spécialisé, à savoir le modulateur de technicité et le module/niveau de technicité.〗 【code modulateur de lieu, code modulateur de temps, code modulateur de technicité.】 Ce〖s〗 dernier〖s sont〗 【est】"
+     },
+     {
+      "page": 53,
+      "texte": "en 〖CSARR〗 【CSAR】."
+     },
+     {
+      "page": 53,
+      "texte": "【• l’éventuel module/Niveau de technicité associé aux modulateurs de technicités éligibles à cette précision ;】"
+     },
+     {
+      "page": 53,
+      "texte": "【• les éventuelles modalités : modalité collective, modalité pluriprofessionnelle ;】"
+     },
+     {
+      "page": 53,
+      "texte": "〖• les étapes de réalisation de l’appareillage (codes A, B, C) pour les actes d’appareillage réalisés par les professionnels de l’établissement ;〗"
+     },
+     {
+      "page": 53,
+      "texte": "d’un acte 〖CSARR〗【CSAR】, l’utilisation d’équipements non conformes à un cahier des"
+     },
+     {
+      "page": 53,
+      "texte": "lecture et de codage en 〖CSARR〗【CSAR】 ;"
+     },
+     {
+      "page": 53,
+      "texte": "responsabilité de la réalisation de l’acte 〖et le nombre d’intervenants doit être renseigné ;〗"
+     },
+     {
+      "page": 54,
+      "texte": "〖Depuis 2025, les établissements ont également la possibilité de recueillir les actes de réadaptation conformément à la nomenclature et aux règles figurant dans le Catalogue spécifique des actes de réadaptation (CSAR). Les modalités de codage d’un acte avec le CSAR sont exposées dans le Guide de codage du Catalogue spécifique des actes de réadaptation (CSAR).〗"
+     },
+     {
+      "page": 54,
+      "texte": "cette nomenclature, mais ne pas l’être avec le 〖CSARR/〗【CSAR】. Les actes 〖CSARR/〗【CSAR】"
+     },
+     {
+      "page": 54,
+      "texte": "【À titre dérogatoire et ce jusqu’au 27 juin 2027, les actes peuvent être codés conformément à la nomenclature et aux règles d’utilisation figurant dans le Catalogue spécifique des actes de rééducation et réadaptation (CSARR). Les modalités de codage d’un acte avec le CSARR sont exposées dans le Guide de codage du Catalogue spécifique des actes de rééducation et réadaptation.】"
+     },
+     {
+      "page": 59,
+      "texte": "changements de poche, changements de canule de trachéostomie). 〖Elle s’oppose à la catégorie Z43 : se reporter supra à la présentation de celle-ci.〗"
+     },
+     {
+      "page": 110,
+      "texte": "AGRAF- 〖SSR〗 SMR............................27, 28, 36"
      }
     ]
    }
