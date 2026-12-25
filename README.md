@@ -48,7 +48,7 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 - Les chiffres (années, montants, codes) absents du texte source sont retirés des synthèses, comme les dates.
 - Seuls des textes déjà publics sont transmis au LLM.
 - L'offre gratuite de Groq permet environ 30 synthèses par jour (200 000 jetons). Un arriéré se résorbe donc en quelques jours.
-- Guides méthodologiques de l'ATIH : le programme extrait du PDF les passages surlignés en jaune (nouveautés) et barrés (supprimés), et le modèle en tire une liste de changements avec le numéro de page (`veille/guides.py`). Les corrections de coquilles, les fichiers Excel et les autres documents joints ne sont pas analysés.
+- Guides méthodologiques de l'ATIH : le site reproduit mot pour mot les passages surlignés en jaune (ajoutés) et barrés (supprimés) du PDF, page par page (`veille/guides.py`). Le modèle n'intervient pas : ses reformulations contenaient trop de contresens. Les corrections de coquilles, les fichiers Excel et les autres documents joints ne sont pas analysés.
 - Les textes longs sont tronqués à 15 000 caractères avant la synthèse.
 - Les dates absentes du texte source sont supprimées des synthèses.
 - Chaque synthèse est relue par le même modèle avec une autre consigne : pour chaque phrase, il doit citer le passage du texte source qui la prouve. Le programme vérifie que ce passage existe et retire ce qui n'est pas confirmé (`veille/controles.py`). Cela réduit les erreurs sans les exclure : le texte source fait foi.

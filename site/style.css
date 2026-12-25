@@ -130,8 +130,10 @@ aside h2 { font-size: 1.25rem; font-weight: 560; }
 .contenu { display: grid; gap: 10px; }
 .contenu h4 { margin: 6px 0 -4px; font-size: .9375rem; font-weight: 650; }
 .contenu ul { padding-left: 20px; }
-.changements ul { padding-left: 20px; display: grid; gap: 6px; }
-.changements .infos { margin-top: 10px; }
+.changements section { margin-top: 14px; }
+.changements section p { margin: 4px 0; }
+.changements mark { color: inherit; background: light-dark(#fff1a8, #5a4a00); }
+.changements del { color: var(--discret); }
 .infos .attente { font-style: italic; }
 
 /* Lu / nouveau : un texte lu s'efface un peu, un nouveau porte une pastille. */

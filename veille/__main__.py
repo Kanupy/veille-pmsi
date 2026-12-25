@@ -71,32 +71,34 @@ def fournisseur():
 
 def a_refaire(a):
     s = a["synthese"]
-    return bool(s) and a.get("echecs", 0) < 3 and (
-        guides.a_lire(a) or s.get("modele") in config.MODELES_A_REFAIRE or s.get("version", 1) < config.VERSION_SYNTHESE)
+    return bool(s) and not guides.concerne(a) and a.get("echecs", 0) < 3 and (
+        s.get("modele") in config.MODELES_A_REFAIRE or s.get("version", 1) < config.VERSION_SYNTHESE)
 
 
 def priorite_refaite(a):
-    """Les guides à lire d'abord, les avis de la HAS en dernier : les règles fixes les ont déjà corrigés."""
-    return guides.a_lire(a), a["synthese"].get("statut") != "avis", a["date"]
+    """Les avis de la HAS en dernier : les règles fixes les ont déjà corrigés."""
+    return a["synthese"].get("statut") != "avis", a["date"]
 
 
-def lire_guide(a, cle, modele):
-    """Relève les changements du guide joint. En cas d'échec, la synthèse se fait sur la page seule."""
-    try:
-        a["nouveautes"] = guides.lire(a, lambda consigne, demande: synthese.appeler(consigne, demande, cle, modele))
-        a.pop("echecs_guide", None)
-    except (synthese.CleRefusee, synthese.QuotaEpuise):
-        raise
-    except Exception as e:
-        a["echecs_guide"] = a.get("echecs_guide", 0) + 1
-        print(f"::warning::Guide illisible ({type(e).__name__} : {str(e)[:200]}) : {a['url']}")
+def lire_guides(base):
+    """Reproduit les passages modifiés des guides. Les synthèses de semaine rédigées avec l'ancienne lecture sont retirées."""
+    modifies = guides.mettre_a_jour(base["articles"], texte_conserve)
+    lundis = {hebdo.lundi(a["date"]) for a in modifies}
+    for s in base.get("semaines", []):
+        if s["lundi"] in lundis:
+            s.update(synthese=None, empreinte=None)
+
+
+def texte_conserve(a):
+    fichier = ATTENTE / f"{a['id']}.txt"
+    return fichier.read_text("utf-8") if fichier.exists() else a.get("extrait", "")
 
 
 def completer_syntheses(articles, minutes=None):
     """Sans durée : un nombre fixe de synthèses. Avec une durée (collecte de nuit) : autant que possible."""
     cle, modele, local = fournisseur()
     recent = lambda a: a["date"]
-    attente = sorted((a for a in articles if not a["synthese"] and a.get("echecs", 0) < 5), key=recent, reverse=True)
+    attente = sorted((a for a in articles if not a["synthese"] and not guides.concerne(a) and a.get("echecs", 0) < 5), key=recent, reverse=True)
     if not modele:
         print(f"Aucun LLM pour cette exécution : {len(attente)} article(s) sans synthèse.")
         return
@@ -115,9 +117,7 @@ def completer_syntheses(articles, minutes=None):
         try:
             texte = fichier.read_text("utf-8") if fichier.exists() else lire_texte(a)
             debut = time.monotonic()
-            if guides.a_lire(a):
-                lire_guide(a, cle, modele)
-            a["synthese"] = synthese.synthetiser(a, guides.completer(a, texte), cle, modele)
+            a["synthese"] = synthese.synthetiser(a, texte, cle, modele)
             a["champs"] = [c for c in config.CHAMPS if c in a["champs"] + a["synthese"]["champs"]]
             a.pop("echecs", None)
             if not fichier.exists():
@@ -158,6 +158,7 @@ def collecter():
             print(f"::warning::{nom} : {type(e).__name__} {e}")
             avant = suivi.get(nom, {})
             suivi[nom] = {**avant, "ok": False, "echec_depuis": avant.get("echec_depuis") or maintenant()}
+    lire_guides(base)
     completer_syntheses(articles)
     publier(base, articles, suivi)
     ecrire(ETAT, etat)
@@ -170,10 +171,9 @@ def publier(base, articles, suivi, maximum_semaines=config.HEBDO_MAX, fin=None):
     articles = [a for a in articles if a["source"] == "ATIH" or not config.RE_EXCLUS.search(a["titre"])]
     articles.sort(key=lambda a: (a["date"], a["id"]), reverse=True)
     for a in articles:
-        guides.retirer_ancienne_lecture(a)
         fichier = ATTENTE / f"{a['id']}.txt"
-        if a["synthese"] and fichier.exists():
-            controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, guides.completer(a, fichier.read_text("utf-8"))))
+        if a["synthese"] and fichier.exists() and not guides.concerne(a):
+            controles.appliquer_regles(a["synthese"], a, controles.source_complete(a, fichier.read_text("utf-8")))
     cle, modele, _ = fournisseur()
     semaines = hebdo.semaines(articles, base.get("semaines", []), cle, modele, maximum_semaines, fin, a_refaire)
     ecrire(ARTICLES, {"maj": maintenant(), "sources": suivi, "semaines": semaines, "articles": articles})
@@ -184,6 +184,7 @@ def synthetiser():
     """Collecte de nuit : synthèses des textes pendant SYNTHESE_MINUTES, puis celles des semaines."""
     base, minutes = lire(ARTICLES, {"articles": []}), int(os.environ.get("SYNTHESE_MINUTES") or 240)
     fin = time.monotonic() + (minutes + 30) * 60  # puis 30 min pour commencer les synthèses des semaines
+    lire_guides(base)
     completer_syntheses(base["articles"], minutes)
     publier(base, base["articles"], base.get("sources", {}), maximum_semaines=8, fin=fin)
 
