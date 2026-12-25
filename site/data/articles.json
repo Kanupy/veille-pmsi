@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-25T13:05:56+00:00",
+ "maj": "2026-12-25T23:01:04+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-25T13:05:56+00:00"
+   "derniere_reussite": "2026-12-25T23:01:04+00:00"
   }
  },
  "semaines": [
@@ -1827,6 +1827,10 @@
     "importance": "forte",
     "justification": "La participation est essentielle pour la représentativité des données nationales, le financement et l'orientation des politiques publiques de médicaments.",
     "dates": [
+     {
+      "date": "2027-02-01",
+      "objet": "Début de la période qui se termine le 31 mars 2027"
+     },
      {
       "date": "2027-03-31",
       "objet": "Fin du calendrier prévisionnel de recueil des données"
@@ -4195,12 +4199,7 @@
     "theme": "Qualité et indicateurs",
     "importance": "moyenne",
     "justification": "Il s'agit d'un nouveau dispositif de suivi qualité qui apporte des signaux d'alerte pour l'amélioration des pratiques sans impact immédiat sur la facturation ou le codage.",
-    "dates": [
-     {
-      "date": "2026-12-07",
-      "objet": "Accès des établissements aux résultats des 2 premiers IVC sur la plateforme sécurisée de l'ATIH"
-     }
-    ],
+    "dates": [],
     "actions": [
      "Se connecter à la plateforme sécurisée de l'ATIH pour consulter les résultats des indicateurs dès le 7 décembre 2026",
      "Analyser les résultats des IVC disponibles pour identifier les situations méritant d'être interrogées dans chaque spécialité chirurgicale",
@@ -4448,10 +4447,6 @@
     "importance": "moyenne",
     "justification": "Cet arrêté modifie la liste des produits facturables en sus de l'hospitalisation, impactant le codage et la facturation des séjours concernés.",
     "dates": [
-     {
-      "date": "2024-01-04",
-      "objet": "Fin de validité de l'autorisation de mise sur le marché du produit ZEVALIN."
-     },
      {
       "date": "2027-01-01",
       "objet": "Date d'entrée en vigueur de la radiation de la spécialité ZEVALIN."
