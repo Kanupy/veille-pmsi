@@ -4,6 +4,8 @@ import unicodedata
 from datetime import date, timedelta
 from difflib import SequenceMatcher
 
+from . import config
+
 MENTION_AVIS = ("Avis consultatif : rien ne change pour le codage ni la facturation tant qu'une décision "
                 "n'est pas publiée au Journal officiel.")
 
@@ -116,6 +118,24 @@ def norme(t):
 def expressions_absentes(phrase, source):
     phrase, propre = phrase.replace("’", "'"), norme(source)
     return [e for e in RE_SENSIBLES.findall(phrase) if norme(e) not in propre]
+
+
+# --- Champs d'activité --------------------------------------------------------------
+# « Le recueil en HAD et SMR » pour un texte qui vise aussi le MCO : la liste incomplète change la portée du texte.
+RE_CHAMPS = {"MCO": re.compile(r"\bMCO\b|médecine,? chirurgie", re.I), "SMR": re.compile(r"\bSMR\b|réadaptation", re.I),
+             "HAD": re.compile(r"\bHAD\b|hospitalisation à domicile", re.I), "Psychiatrie": re.compile(r"psychiatrie", re.I)}
+
+
+def champs_oublies(phrase, titre):
+    """Champs du titre officiel absents d'une phrase qui en énumère plusieurs autres."""
+    cites, vises = ({c for c, motif in RE_CHAMPS.items() if motif.search(t)} for t in (phrase, titre))
+    return vises - cites if len(cites & vises) >= 2 else set()
+
+
+def champs_du_titre(article):
+    """Champs de l'article, avec ceux que son titre officiel nomme (« Psychiatrie » y désigne souvent une spécialité)."""
+    nommes = {c for c in ("MCO", "SMR", "HAD") if RE_CHAMPS[c].search(article["titre"])}
+    return [c for c in config.CHAMPS if c in nommes or c in article["champs"]]
 
 
 # --- Dénombrements ------------------------------------------------------------------
@@ -287,6 +307,18 @@ def resume_lisible(resume, article):
 
 # --- Règles fixes, rejouées à chaque publication (sans effet la seconde fois) ---------
 
+def sans_champs_oublies(r, article):
+    faux = lambda phrase: champs_oublies(phrase, article["titre"])
+    for champ in ("titre_court", "justification"):
+        r[champ] = "" if faux(r[champ]) else r[champ]
+    for champ in ("points_cles", "actions"):
+        r[champ] = [x for x in r[champ] if not faux(x)]
+    r["dates"] = [{**d, "objet": "Entrée en vigueur" if re.search("vigueur", d["objet"], re.I) else "Échéance"}
+                  if faux(d["objet"]) else d for d in r["dates"]]
+    r["resume"] = " ".join(p for p in phrases(r["resume"]) if not faux(p)) or NON_CONFIRME
+    return r
+
+
 def appliquer_regles(r, article, texte):
     corriger_comptes(r, texte)
     for champ in ("titre_court", "justification"):
@@ -296,6 +328,7 @@ def appliquer_regles(r, article, texte):
         r[champ] = [x for x in r[champ] if not expressions_absentes(x, texte)]
     r["actions"] = [x for x in r["actions"] if RE_CONSIGNE.match(x.replace("’", "'"))]
     r["resume"] = " ".join(p for p in phrases(r["resume"]) if not expressions_absentes(p, texte)) or NON_CONFIRME
+    r = sans_champs_oublies(r, article)
     r["resume"] = resume_lisible(sans_liaison(r["resume"]), article)
     r = ajouter_date_relative(appliquer_avis(r, article, texte), article, texte)
     return sans_dates_passees(ajouter_debuts(r, texte), article)
