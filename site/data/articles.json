@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-26T05:48:02+00:00",
+ "maj": "2026-12-26T07:31:50+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-26T05:48:02+00:00"
+   "derniere_reussite": "2026-12-26T07:31:49+00:00"
   }
  },
  "semaines": [
@@ -40,7 +40,7 @@
    "lundi": "2026-12-21",
    "synthese": {
     "titre": "Radiation neuromodulateur et ajout implants cardiaques en LPP",
-    "resume": "Une nouvelle indication thérapeutique pour le produit VUTRISIRAN (amylose ATTR-CM) sera facturée à partir du 1er janvier 2027. Les définitions de recueil ont également été élargies pour inclure les séquences et épisodes de soins en HAD et réadaptation, tandis que la HAS partage son avis sur l'inscription d'un acte de séquençage génétique en psychiatrie et neurologie.",
+    "resume": "Une nouvelle indication thérapeutique pour le produit VUTRISIRAN (amylose ATTR-CM) sera facturée à partir du 1er janvier 2027.",
     "points_cles": [
      {
       "texte": "Radiation du code 3423161 (neuromodulateur INTERSTIM II) de la liste des produits pris en charge en sus des prestations d'hospitalisation.",
@@ -58,12 +58,6 @@
       "texte": "Extension de l'indication thérapeutique pour le produit VUTRISIRAN au traitement de l'amylose à transthyrétine chez les patients adultes avec cardiomyopathie, applicable dès le 1er janvier 2027.",
       "textes": [
        "80446bb620521f1c"
-      ]
-     },
-     {
-      "texte": "Modification des textes régissant le recueil des données HAD et SMR pour intégrer la notion de « séquences de soins » et d'« épisodes de soins ».",
-      "textes": [
-       "2c76598b27924909"
       ]
      },
      {
@@ -580,6 +574,7 @@
    "date": "2026-12-24",
    "extrait": "",
    "champs": [
+    "MCO",
     "SMR",
     "HAD"
    ],
@@ -587,8 +582,8 @@
    "ajoute_le": "2026-12-24",
    "synthese": {
     "pertinent": true,
-    "titre_court": "Modification des arrêtés relatifs au recueil des données HAD et SMR pour séquences et épisodes",
-    "resume": "Un nouvel arrêté du 21 décembre 2026 modifie les textes régissant le recueil des données d'activité pour l'HAD et les soins de réadaptation. Il intègre désormais la notion de « séquences de soins » et d'« épisodes de soins » aux côtés des séjours hospitaliers dans les définitions du champ de recueil. Ces modifications visent à adapter le périmètre des données transmises pour couvrir les prises en charge continues ou événementielles.",
+    "titre_court": "",
+    "resume": "Arrêté du 21 décembre 2026 modifiant l'arrêté du 23 décembre 2016 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité d'hospitalisation à domicile, en médecine, chirurgie, obstétrique et odontologie et l'arrêté du 27 décembre 2023 relatif au recueil et au traitement des données d'activité médicale des établissements de santé publics ou privés ayant une activité en soins médicaux et de réadaptation et à la transmission d'informations issues de ce traitement, dans les conditions définies aux articles L. 6113-7 et L. 6113-8 du code de la santé publique. Il intègre désormais la notion de « séquences de soins » et d'« épisodes de soins » aux côtés des séjours hospitaliers dans les définitions du champ de recueil. Ces modifications visent à adapter le périmètre des données transmises pour couvrir les prises en charge continues ou événementielles.",
     "points_cles": [
      "Ajout des « séquences de soins » et des « épisodes de soins » au champ de recueil",
      "Suppression de la mention relative à l'activité d'alternative à la dialyse en centre",
@@ -605,7 +600,7 @@
     "dates": [
      {
       "date": "2027-01-01",
-      "objet": "Entrée en vigueur des dispositions modifiant les arrêtés de recueil HAD et SMR"
+      "objet": "Entrée en vigueur"
      }
     ],
     "actions": [
