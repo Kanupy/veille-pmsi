@@ -108,3 +108,17 @@ def test_debut_de_periode_ajoute_et_dates_passees_ecartees():
         r = controles.sans_dates_passees(controles.ajouter_debuts(r, texte), {"date": "2026-12-15"})
     assert [(d["date"], d["objet"]) for d in r["dates"]] == [
         ("2027-02-01", "Début de la période qui se termine le 31 mars 2027"), ("2027-03-31", "Clôture")]
+
+
+def test_liste_de_champs_incomplete_retiree():
+    titre = ("Arrêté relatif au recueil en hospitalisation à domicile, en médecine, chirurgie, obstétrique et odontologie "
+             "et en soins médicaux et de réadaptation")
+    assert controles.champs_oublies("Le recueil HAD et SMR change.", titre) == {"MCO"}
+    assert not controles.champs_oublies("Le recueil MCO, HAD et SMR change.", titre)
+    assert not controles.champs_oublies("Le catalogue change en SMR.", titre)  # une disposition propre à un champ
+    assert not controles.champs_oublies("Le recueil HAD et SMR change.", "Arrêté relatif aux tarifs")
+    assert controles.champs_du_titre({"titre": titre, "champs": ["SMR", "HAD"]}) == ["MCO", "SMR", "HAD"]
+    h = {"resume": "Le recueil HAD et SMR change. La HAS est favorable.",
+         "points_cles": [{"texte": "Recueil HAD et SMR modifié.", "textes": ["a"]}, {"texte": "Avis favorable.", "textes": ["b"]}]}
+    hebdo.retirer_champs_oublies(h, {"a": titre, "b": "Avis"})
+    assert h["resume"] == "La HAS est favorable." and [p["textes"] for p in h["points_cles"]] == [["b"]]

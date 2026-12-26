@@ -141,6 +141,14 @@ def nettoyer_ancienne(h, textes):
     return {**propre, "resume": propre["resume"] or h["resume"], "actions": []}
 
 
+def retirer_champs_oublies(h, titres):
+    """Chaque point est comparé aux titres officiels des textes qu'il cite, le résumé à ceux de la semaine."""
+    oubli = lambda phrase, ids: any(controles.champs_oublies(phrase, titres[i]) for i in ids if i in titres)
+    h["points_cles"] = [p for p in h["points_cles"] if not oubli(p["texte"], p["textes"])]
+    gardees = [p for p in controles.phrases(h["resume"]) if not oubli(p, titres)]
+    h["resume"] = " ".join(gardees) or "Les points confirmés par la relecture sont listés ci-dessous."
+
+
 def semaines(articles, anciennes, cle, modele, maximum, fin=None, a_refaire=lambda a: False):
     """Met à jour la liste des semaines. Une synthèse n'est (re)rédigée que lorsque tous les textes
     pertinents de la semaine sont synthétisés (et à jour : `a_refaire`) et que cet ensemble a changé depuis la dernière rédaction."""
@@ -159,6 +167,7 @@ def semaines(articles, anciennes, cle, modele, maximum, fin=None, a_refaire=lamb
         if s["synthese"]:
             s["synthese"] = nettoyer_ancienne(s["synthese"], pertinents)
             s["synthese"]["resume"] = controles.sans_liaison(s["synthese"]["resume"])
+            retirer_champs_oublies(s["synthese"], {a["id"]: a["titre"] for a in pertinents})
             s["synthese"]["actions"] = [x for x in s["synthese"]["actions"] if controles.RE_CONSIGNE.match(x.replace("’", "'"))]
         s["textes"] = [a["id"] for a in sorted(textes, key=lambda a: a["date"], reverse=True)]
         s["en_attente"] = len(en_attente)
@@ -167,6 +176,7 @@ def semaines(articles, anciennes, cle, modele, maximum, fin=None, a_refaire=lamb
         if prets and not en_attente and not any(map(a_refaire, prets)) and s.get("empreinte") != empreinte and (cle or modele) and redigees < maximum and a_temps:
             try:
                 s["synthese"], s["empreinte"] = rediger(l, prets, cle, modele), empreinte
+                retirer_champs_oublies(s["synthese"], {a["id"]: a["titre"] for a in prets})
                 print(f"  Synthèse de la semaine du {l} ({len(prets)} textes)")
             except synthese.QuotaEpuise:
                 maximum = 0
