@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T07:31:50+00:00",
+ "maj": "2026-12-26T23:34:39+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -95,7 +95,7 @@
     "addfcda1c9d983a3",
     "4682ee6a181f70ae"
    ],
-   "en_attente": 1
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-14",
@@ -519,7 +519,29 @@
    "champs": [],
    "id": "5fd5ec993cee51b1",
    "ajoute_le": "2026-12-26",
-   "synthese": null
+   "synthese": {
+    "pertinent": false,
+    "titre_court": "Renouvellement de l'agrément du Conservatoire botanique national du Bassin parisien",
+    "resume": "L'arrêté du 20 décembre 2026 renouvelle pour dix ans l'agrément du service « conservatoire botanique du Bassin parisien » du Muséum national d'Histoire naturelle en tant que conservatoire botanique national. Cet agrément couvre un territoire spécifique incluant les régions Centre-Val de Loire, Grand Est et Île-de-France. Le renouvellement est subordonné au respect du cahier des charges annexé à l'arrêté du 18 février 2022.",
+    "points_cles": [
+     "Renouvellement de l'agrément pour une durée de dix ans",
+     "Territoire couvrant les régions Centre-Val de Loire, Grand Est et Île-de-France",
+     "Respect obligatoire du cahier des charges de 2022",
+     "Coordination biogéographique assurée par le service"
+    ],
+    "champs": [],
+    "theme": "Autre",
+    "importance": "faible",
+    "justification": "Il s'agit d'une information administrative concernant une institution non hospitalière sans impact sur le PMSI, la facturation ou les indicateurs hospitaliers.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 8,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
