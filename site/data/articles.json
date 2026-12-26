@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T23:01:04+00:00",
+ "maj": "2026-12-26T01:45:42+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -104,8 +104,58 @@
   },
   {
    "lundi": "2026-12-14",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "",
+    "resume": "Cette semaine marque l'adoption du PLFSS 2027 avec des financements jugés insuffisants par la FHF, nécessitant une vigilance accrue sur les arbitrages budgétaires. Parallèlement, le code de la sécurité sociale est modifié pour ajouter les implants mammaires à la liste des produits pris en charge et supprimer la pénalité financière liée aux indicateurs de qualité. L'ATIH publie les guides méthodologiques et nomenclatures pour la campagne PMSI 2027, incluant des mises à jour sur le regroupement GHM, la radiothérapie et la dialyse. Enfin, la HAS rend un avis favorable à l'inscription d'un nouvel acte anesthésique sous conditions spécifiques.",
+    "points_cles": [
+     {
+      "texte": "Suppression de la pénalité financière liée aux indicateurs de qualité et introduction d'un nouveau dispositif de valorisation des données transmises.",
+      "textes": [
+       "597dd402237bcca1"
+      ]
+     },
+     {
+      "texte": "Ajout du code LPP 3139879 correspondant aux implants mammaires à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "textes": [
+       "686c72cdd41cdbbc"
+      ]
+     },
+     {
+      "texte": "Publication des guides méthodologiques et nomenclatures (CIM-10 FR, CCAM descriptive CSAR) pour la campagne PMSI 2027 couvrant MCO, HAD, SMR et Psychiatrie.",
+      "textes": [
+       "46231e61710d5172"
+      ]
+     },
+     {
+      "texte": "Mise en ligne des données de 2027 pour le regroupement des racines GHM lié à la refonte CMD06K et aux réformes radiothérapie/dialyse.",
+      "textes": [
+       "10286f7052471c2f"
+      ]
+     },
+     {
+      "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale.",
+      "textes": [
+       "f7c88083531a9400"
+      ]
+     },
+     {
+      "texte": "L'enquête ATIH achat consommation médicaments 2026 concerne les achats, délivrances et rétrocessions de l'année avec transmission prévue entre février et mars 2027.",
+      "textes": [
+       "da8804ee4ff47b95"
+      ]
+     }
+    ],
+    "actions": [
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3139879",
+     "Informer les équipes de codage et de facturation de l'ajout des implants mammaires dans la liste des produits pris en charge",
+     "Surveiller l'application effective des moyens supplémentaires prévus pour les établissements publics de santé et médico-sociaux",
+     "Préparer la prochaine campagne budgétaire et tarifaire en identifiant les arbitrages nécessaires pour compenser les charges nouvelles (CNRACL, SMIC)",
+     "Mettre à jour les procédures internes pour cesser d'appliquer la pénalité financière liée aux indicateurs de qualité."
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
+   },
+   "empreinte": "16a5f7f30ba766c8",
    "textes": [
     "d5b4fe0f4e634019",
     "0752e0b36233bebd",
@@ -144,8 +194,63 @@
   },
   {
    "lundi": "2026-12-07",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Mises à jour MAGIC, radiations médicaments et guides 2027",
+    "resume": "Cette semaine, l'ATIH impose une mise à jour obligatoire des versions MAGIC (5.12.0 puis 5.12.1) pour les transmissions DRUIDES M11 2026, intégrant désormais le fichier MRC. Parallèlement, plusieurs arrêtés du Journal officiel radient des spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) de la liste des remboursements en sus des prestations d'hospitalisation à compter du 1er janvier 2027. L'ATIH publie également les versions provisoires des guides méthodologiques pour le SMR, l'HAD et le MCO 2027, ainsi que la nouvelle version du catalogue CSAR pour le codage de la réadaptation.",
+    "points_cles": [
+     {
+      "texte": "Mise à jour impérative des composants logiciels MAGIC vers les versions 5.12.0 et 5.12.1 pour les transmissions DRUIDES M11 2026.",
+      "textes": [
+       "f90241c5add95c51"
+      ]
+     },
+     {
+      "texte": "Radiation de multiples spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) du remboursement en sus des prestations d'hospitalisation.",
+      "textes": [
+       "cdd5e6b706f41e32",
+       "4f06effcc935d6ac",
+       "3bab5f680a21d40f",
+       "fe6787bc74eb9a84"
+      ]
+     },
+     {
+      "texte": "Publication des versions provisoires des guides méthodologiques SMR, HAD et MCO applicables au 1er janvier 2027.",
+      "textes": [
+       "50c2a15d19a43d9b",
+       "f41b9bc09f469480",
+       "d69813d3103010c3"
+      ]
+     },
+     {
+      "texte": "Mise en ligne de la version 2027 du catalogue CSAR comme nomenclature obligatoire pour le codage des actes de réadaptation.",
+      "textes": [
+       "43a2eb029a60d9b1"
+      ]
+     },
+     {
+      "texte": "Documentation centralisée disponible pour accompagner les réformes de financement de la dialyse et de la radiothérapie.",
+      "textes": [
+       "af3b80e14fd8ef25"
+      ]
+     },
+     {
+      "texte": "Modification définitive des montants de reversement pour les départements participant à l'expérimentation fusion soins-dépendance.",
+      "textes": [
+       "e51adb446b12becc"
+      ]
+     }
+    ],
+    "actions": [
+     "Autoriser l'accès au dépôt JFrog Artifactory (https://atih.jfrog.io) sur le port 443 via les dispositifs de sécurité de l'établissement",
+     "Mettre à jour les logiciels de recueil vers la version MAGIC 5.12.0 pour tous les établissements avant le M1 2026",
+     "Passer à la version MAGIC 5.12.1 pour les établissements psychiatriques Ex DAF avant le M3 2026",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour exclure les codes UCD 3400894062066 et 3400894062127 du champ 'prise en charge en sus'",
+     "Mettre à jour les listes de médicaments facturables en sus des prestations d'hospitalisation dans le logiciel de facturation"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
+   },
+   "empreinte": "781aeca4f629d203",
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -173,47 +278,60 @@
   {
    "lundi": "2026-11-30",
    "synthese": {
-    "titre": "Ajouts de spécialités et implants en sus : Ustékimab, Hémgenix, Implants ortho et cardiaques",
-    "resume": "Cette semaine marque l'ajout de plusieurs spécialités pharmaceutiques et implants à la liste des produits facturables en sus de l'hospitalisation. Les nouveaux produits incluent l'ustékimab (Steqeyma) pour la rectocolite hémorragique, HEMGENIX pour l'hémophilie B, ainsi que les implants orthopédiques et cardiaques. Par ailleurs, des restrictions d'éligibilité spécifiques sont introduites pour certaines spécialités liées aux déficits immunitaires ou aux réactions d'hypersensibilité. Enfin, la nomenclature CIM-10 2027 est mise à disposition par l'ATIH.",
+    "titre": "Ajouts Ustekinumab, HEMGENIX et implants facturables",
+    "resume": "Cette semaine marque l'arrivée de plusieurs nouvelles spécialités pharmaceutiques sur la liste des produits facturables en sus de l'hospitalisation, notamment l'ustekinumab (OTULFI et STEQEYMA), le hémegenix et les implants orthopédiques et cardiaques. Parallèlement, la nomenclature des actes IGRA en biologie médicale est modifiée pour restreindre leurs indications aux populations à risque spécifiques. Enfin, les dotations régionales et les crédits du FIR pour 2026 sont fixés par arrêté.",
     "points_cles": [
      {
-      "texte": "L'ustékimab (Steqeyma) et HEMGENIX sont ajoutés aux spécialités facturables en sus, sous conditions d'échec thérapeutique ou de prix supérieur au seuil réglementaire.",
+      "texte": "L'ustekinumab (OTULFI et STEQEYMA) est ajouté à la liste des spécialités facturables en sus de l'hospitalisation avec des indications thérapeutiques spécifiques pour la rectocolite hémorragique active.",
       "textes": [
        "ca7970d23871d47d",
-       "51224d24974755d5",
-       "39ffdbf50237d7ba"
+       "51224d24974755d5"
       ]
      },
      {
-      "texte": "Les implants orthopédiques (code LPP 3207581) et cardiaques (code LPP 3161229) sont désormais pris en charge en sus de l'hospitalisation.",
+      "texte": "Les implants orthopédiques (code LPP 3207581) et cardiaques (code LPP 3161229) sont désormais inclus dans la liste des produits pris en charge en sus de l'hospitalisation.",
       "textes": [
        "c2e45aa4c501c769",
        "09eb784bc8f4cd0b"
       ]
      },
      {
-      "texte": "Les libellés des actes IGRA (codes NABM 4103 et 4104) sont actualisés avec de nouvelles indications pour le dépistage de la tuberculose latente.",
+      "texte": "La spécialité HEMGENIX est inscrite sur la liste des médicaments pris en charge à l'hôpital pour le traitement de l'hémophilie B sévère ou modérément sévère.",
+      "textes": [
+       "39ffdbf50237d7ba"
+      ]
+     },
+     {
+      "texte": "Les indications et libellés des actes IGRA (codes NABM 4103 et 4104) sont modifiés pour préciser les conditions strictes de prise en charge par l'assurance maladie.",
       "textes": [
        "81e79ca7a8b11584"
       ]
      },
      {
-      "texte": "Les conditions d'éligibilité pour certaines spécialités en hospitalisation sont restreintes aux patients présentant un déficit complet en IgA et des réactions d'hypersensibilité majeures.",
+      "texte": "Les critères d'éligibilité pour certaines spécialités liées aux déficits immunitaires sont restreints aux patients présentant un déficit complet en IgA et des anticorps anti-IgA.",
       "textes": [
        "635916a58494dd06"
       ]
      },
      {
-      "texte": "La nomenclature CIM-10 2027 est publiée au format texte pour les secteurs HAD, MCO, PSY et SMR.",
+      "texte": "Les dotations régionales de financement et les crédits du FIR pour 2026 sont définis par arrêté, remplaçant les annexes antérieures.",
       "textes": [
-       "51c9b8b89725352f"
+       "478e699ec605c218",
+       "196a17a85bd03707"
       ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Mettre à jour les référentiels internes (logiciel de facturation ou recueil) pour inclure le code UCD 3400890043328",
+     "Former les coders et les équipes soignantes sur la nouvelle indication et les critères stricts d'éligibilité du médicament OTULFI",
+     "Mettre à jour les nomenclatures locales et les logiciels de codage pour refléter les nouveaux libellés des actes 4103 et 4104",
+     "Vérifier que les comptes rendus de biologie médicale incluent systématiquement les résultats quantitatifs et l'interprétation des tests IGRA",
+     "Mettre à jour les nomenclatures et logiciels de codage pour inclure le nouveau code UCD 3400890042550"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "bef28c6282b0aa71",
+   "empreinte": "5181ed24f4695205",
    "textes": [
     "09eb784bc8f4cd0b",
     "a2f39ba9aa09cd00",
@@ -233,44 +351,51 @@
   {
    "lundi": "2026-11-23",
    "synthese": {
-    "titre": "Mises à jour codage Spinraza, Tivdak, Breyanzi et test reflux",
-    "resume": "Cette semaine marque une activité réglementaire intense centrée sur l'ajout de nouvelles spécialités pharmaceutiques facturables en sus des prestations d'hospitalisation. Trois médicaments majeurs voient leur éligibilité ou leur liste de présentation étendue : Spinraza pour les amyotrophies spinales, Tivdak pour le cancer du col utérin et Breyanzi pour certains lymphomes réfractaires. Parallèlement, un nouveau dispositif médical, le système de test du reflux gastro-oesophagien, est intégré à la nomenclature des produits pris en charge. Enfin, le montant global des dotations ARH pour 2026 est fixé.",
+    "titre": "Mise à jour codage Tivdak, LISOCABTAGENE et nouveaux produits",
+    "resume": "Cette semaine, plusieurs textes modifient la liste des spécialités pharmaceutiques facturables en sus de l'hospitalisation. L'arrêté du 25 novembre ajoute Tivdak pour le cancer du col de l'utérus récidivant ou métastatique en progression, ainsi que les indications élargies pour LISOCABTAGENE, MARALEUCE et BREYANZI concernant certains lymphomes. Parallèlement, un nouveau produit, le système de test du reflux gastro-oesophagien, est intégré à la liste des prestations remboursables. Enfin, des nouvelles spécialités pour l'amyotrophie spinale 5q sont ajoutées aux médicaments pris en charge chez les nourrissons et enfants pré-symptomatiques.",
     "points_cles": [
      {
-      "texte": "Ajout de présentations de Spinraza et extension des indications thérapeutiques éligibles au remboursement en sus.",
-      "textes": [
-       "320851f00e86054f"
-      ]
-     },
-     {
-      "texte": "Inscription de la spécialité Tivdak sur la liste des médicaments facturables en hospitalisation pour le cancer du col utérin.",
+      "texte": "Tivdak est désormais facturable en monothérapie pour le cancer du col de l'utérus récidivant ou métastatique en progression.",
       "textes": [
        "235543e53d4b4350"
       ]
      },
      {
-      "texte": "Extension de l'indication remboursable en sus pour Breyanzi aux lymphomes folliculaire et à cellules du manteau réfractaires ou en rechute.",
+      "texte": "Les indications de LISOCABTAGENE, MARALEUCE et BREYANZI sont étendues aux lymphomes folliculaire et à cellules du manteau en rechute ou réfractaire.",
       "textes": [
        "6ac75d9fe767418f"
       ]
      },
      {
-      "texte": "Intégration du système de test du reflux gastro-oesophagien dans la liste des produits pris en charge en sus de l'hospitalisation.",
+      "texte": "Le système de test du reflux gastro-oesophagien (code 5458956) est ajouté à la liste des produits pris en charge en sus de l'hospitalisation.",
       "textes": [
        "04104a51c6d446cb"
       ]
      },
      {
-      "texte": "Fixation du montant de la dotation des régimes obligatoires de base au FIR pour l'année 2026.",
+      "texte": "Deux nouvelles inscriptions pour le traitement de l'amyotrophie spinale 5q (types I et II) chez les nourrissons et enfants pré-symptomatiques sont ajoutées à la liste des médicaments facturables.",
+      "textes": [
+       "320851f00e86054f"
+      ]
+     },
+     {
+      "texte": "Le montant de la dotation du FIRD pour 2026 est fixé à 5 197 923 500 € par arrêté du 26 novembre.",
       "textes": [
        "8f94dd3223e65908"
       ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Mettre à jour les référentiels de codage et de facturation pour inclure les deux nouvelles inscriptions (codes UCD 3400890054430 et 3400890054447).",
+     "Vérifier que les dossiers de séjour respectent les indications thérapeutiques strictes (types I et II, confirmation génétique SMN2) avant validation des factures.",
+     "Ajouter les nouvelles spécialités dans les listes de prix ou logiciels de gestion hospitalière si nécessaire.",
+     "Intégrer le nouveau code 5458956 dans les logiciels de facturation et de contrôle",
+     "Mettre à jour les référentiels produits internes pour inclure le « Système de test du reflux gastro-oesophagien »"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "ac1a9c27ffa15c25",
+   "empreinte": "eedc536a8bac2fe6",
    "textes": [
     "8f94dd3223e65908",
     "6ac75d9fe767418f",
@@ -285,26 +410,38 @@
   {
    "lundi": "2026-11-16",
    "synthese": {
-    "titre": "Nouvelle ponction ONDAM 2027 et codes LPP greffons",
-    "resume": "La semaine est marquée par une double pression financière et technique. D'un côté, la fragilisation du financement des établissements pour 2027 avec une nouvelle ponction de 100 M€ dans le PLFSS nécessite une vigilance accrue sur les prévisions budgétaires.",
+    "titre": "",
+    "resume": "Le PLFSS 2027 prévoit une nouvelle ponction de 100 M€ sur l'ONDAM établissements de santé, accentuant la pression financière alors que les tarifs restent stables. La HAS a également rendu un avis favorable à l'inscription du dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales.",
     "points_cles": [
      {
-      "texte": "Inscription au tarif du dosage sérique des chaînes légères libres kappa et lambda conditionnée à des indications précises (myélome multiple, amylose AL) et excluant les formes indolentes.",
-      "textes": [
-       "c0b489a3f96faa36"
-      ]
-     },
-     {
-      "texte": "Nouvelle ponction de 100 M€ sur le financement ONDAM Établissements de santé pour 2027 accentuant la pression financière malgré des tarifs stables.",
+      "texte": "Une ponction supplémentaire de 100 M€ est prévue sur l'ONDAM établissements de santé pour 2027, nécessitant une préparation de la restitution des crédits et un dialogue avec les financeurs.",
       "textes": [
        "a6a82c7a08dd78f9"
       ]
+     },
+     {
+      "texte": "Les greffons osseux (références LPP) sont désormais ajoutés à la liste des produits et prestations pris en charge en sus des prestations d'hospitalisation.",
+      "textes": [
+       "f207eec119b6e15c"
+      ]
+     },
+     {
+      "texte": "La HAS est favorable à l'inscription de l'acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales sur la liste des actes.",
+      "textes": [
+       "c0b489a3f96faa36"
+      ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Préparer la restitution des crédits mis en réserve au titre du coefficient prudentiel 2026 (0,7 %)",
+     "Engager un dialogue avec les instances de financement concernant l'abondement de l'ONDAM 2027",
+     "Mettre à jour la base de données des codes LPP dans le logiciel de facturation",
+     "Ajouter les nouvelles références (3397423, 3376071, etc.) au catalogue des produits facturables"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "baea2217dc65bd8f",
+   "empreinte": "1664e225c52dc215",
    "textes": [
     "f207eec119b6e15c",
     "a6a82c7a08dd78f9",
@@ -315,32 +452,23 @@
   {
    "lundi": "2026-11-02",
    "synthese": {
-    "titre": "Mise à jour des référentiels médicaments ATIH pour AAP AAC CPC",
-    "resume": "L'ATIH publie une mise à jour des référentiels relatifs aux médicaments en AAP, AAC et CPC. Ces documents concernent les anciens ATU et Post ATU. Les fichiers sont disponibles au format CSV et XLSX. Les équipes doivent intégrer ces nouvelles listes dans leurs processus de codage.",
+    "titre": "Mise à jour des référentiels AAP AAC MEDATU pour le M10",
+    "resume": "L'ATIH met à jour les référentiels AAP AAC MEDATU pour la période du M10. Ces documents concernent les médicaments en AAP, AAC et CPC, incluant les phases ATU et Post ATU. Ils sont disponibles au format CSV et XLSX pour faciliter leur intégration dans les processus de codage. L'action consiste à télécharger les référentiels mis à jour au format CSV ou XLSX.",
     "points_cles": [
      {
-      "texte": "Mise à jour des référentiels relatifs aux médicaments en AAP, AAC et CPC",
-      "textes": [
-       "9f1866e4d4173648"
-      ]
-     },
-     {
-      "texte": "Les documents actualisés sont disponibles au format CSV et XLSX",
-      "textes": [
-       "9f1866e4d4173648"
-      ]
-     },
-     {
-      "texte": "Intégration des nouvelles listes de médicaments dans les processus de codage",
+      "texte": "Mise à jour des référentiels AAP AAC MEDATU pour le M10",
       "textes": [
        "9f1866e4d4173648"
       ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Télécharger les référentiels mis à jour au format CSV ou XLSX"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "2f2059c66412da8b",
+   "empreinte": "f8e077976996399e",
    "textes": [
     "9f1866e4d4173648"
    ],
@@ -349,26 +477,33 @@
   {
    "lundi": "2026-10-26",
    "synthese": {
-    "titre": "Redressement tarifaire ONDAM 2027 et nouvelles prestations LAP",
-    "resume": "La semaine est marquée par des alertes récurrentes sur le déficit structurel des hôpitaux publics, attribué à un sous-financement plutôt qu'à une inefficience. Les fédérations hospitalières demandent un redressement des tarifs et une réforme de l'ONDAM 2027 pour éviter la fragilisation financière. Parallèlement, la HAS valide l'inscription d'une consultation infirmière dédiée au diabète de type 2 sur la liste des actes et prestations.",
+    "titre": "Redressement tarifaires ONDAM 2027 et avis HAS diabète",
+    "resume": "La FHF et les conférences hospitalières appellent à un redressement structurel des tarifs hospitaliers pour 2027 afin de combler le déficit lié aux chocs exogènes. Le PLFSS 2027 présente un manque de 1,3 Md€ nécessitant la réintégration de crédits gelés et une évolution de l'ONDAM pour revaloriser les activités sous-financées comme la réanimation. La HAS est favorable à l'inscription d'une consultation infirmière dédiée aux patients diabétiques de type 2 nouvellement insulino-traités sur la liste des actes et prestations.",
     "points_cles": [
      {
-      "texte": "Demande d'abondement de l'ONDAM pour couvrir un manque à gagner de 1,3 Md€ en 2027 via la réintégration de crédits MIGAC, FIR et la restitution du coefficient prudentiel.",
+      "texte": "Appel au redressement des tarifs hospitaliers et privilégier les leviers d'efficience territoriaux via les GHT pour l'ONDAM 2027.",
       "textes": [
-       "7932daadba43eb54"
+       "f8212bea7841c9a1"
       ]
      },
      {
-      "texte": "Validation par la HAS de la consultation infirmière pour diabète de type 2 nouvellement insulino-traités sur la liste des actes et prestations (LAP).",
+      "texte": "Nécessité de réintégrer dans l'ONDAM 2026 les crédits gelés sur la dotation Établissements de santé et le FIR, ainsi que le coefficient prudentiel.",
       "textes": [
-       "319c9066c84d8f9e"
+       "7932daadba43eb54"
       ]
      }
     ],
-    "actions": [],
-    "modele": "qwen3.5:9b"
+    "actions": [
+     "Veiller à ce que les décisions relatives à l'ONDAM 2027 intègrent un redressement des tarifs d'hospitalisation.",
+     "Privilégier les leviers d'efficience territoriaux (renforcement des GHT, optimisation des parcours) plutôt que les économies internes.",
+     "Surveiller la trajectoire pluriannuelle de programmation pour garantir l'accès aux soins et éviter les mesures simplistes.",
+     "Réintégrer dans l'ONDAM 2026 les 180 M€ de crédits mis en réserve sur la dotation Établissements de santé",
+     "Réintégrer dans l'ONDAM 2026 les 150 M€ de crédits mis en réserve sur la dotation du FIR"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
    },
-   "empreinte": "bf7c56b959358514",
+   "empreinte": "a9ef169a107f3795",
    "textes": [
     "f8212bea7841c9a1",
     "eb7c0c29e407a733",
