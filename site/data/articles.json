@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-28T06:06:36+00:00",
+ "maj": "2026-12-28T13:21:52+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T06:06:35+00:00"
+   "derniere_reussite": "2026-12-28T13:21:52+00:00"
   }
  },
  "semaines": [
