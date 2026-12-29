@@ -41,6 +41,52 @@ def appliquer_avis(r, article, texte):
     return r
 
 
+# --- Actions à la portée d'un DIM ---------------------------------------------------
+# Le LLM transforme volontiers une revendication (« réintégrer 180 M€ dans l'ONDAM ») ou une dotation nationale en
+# action, malgré la consigne. Un DIM n'a pas la main dessus : aucune action pour ces textes, puis un tri des autres.
+SOURCES_POSITIONS = {"FHF", "FHP"}  # fédérations : prises de position adressées aux pouvoirs publics
+RE_ENVELOPPE = re.compile(r"\bobjectif de dépenses|\bmontants? (?:total |annuel )*(?:de reversement|de la contribution|"
+                          r"des (?:dotations|crédits|transferts|dépenses))|^Avis n° HCFP", re.I)
+RE_METIER = re.compile(
+    r"\bcod(?:age|er|eurs?|ée?s?|es)\b|\bPMSI\b|\bDIM\b|\bATIH\b|recueil|group(?:age|eur)|\bGH[MST]\b|\bGMT\b|\bRS[SA]\b|\bRUM\b"
+    r"|séjour|séquence|nomenclature|référentiel|catalogue|\bCIM\b|\bCCAM\b|\bCSARR?\b|\bUCD\b|\bLPP\b|FICHCOMP|\bGENRHA\b"
+    r"|guides? (?:méthodologique|technique|PdG)|transmission|transmettre|e-?PMSI|DRUIDES|MAGIC|ANO-?HOSP|factur|en sus\b|valoris"
+    r"|indicateur|\bIVC\b|\bIFAQ\b|\bRTC\b|\bENC\b|qualité des données|données (?:d'activité|transmises)|spécifications|réformes? |pondéré d'achat|spécialité pharmaceutique", re.I)
+RE_HORS_PORTEE = re.compile(
+    # Décisions du Parlement, du Gouvernement, des tutelles ou de la direction.
+    r"\bP?LFSS\b|\bONDAM\b|gouvernement|ministère|coefficient prudentiel|campagne (?:budgétaire|tarifaire)|trésorerie|budgétaire"
+    r"|dotations? (?:régionale|populationnelle|nationale)|(?:calcul|répartition)s? régiona|\bvia les ARS\b|agences? régionales? de santé"
+    r"|^(?:Exiger|Négocier|Plaider|Appeler à|Demander (?:au|à l'État)|Veiller à ce que les décisions)\b"
+    # Réseau et sécurité informatique : service informatique.
+    r"|\bport \d+|pare-feu|\bproxy\b|dispositifs de sécurité"
+    # Pratique clinique ou biologique : services de soins et laboratoire.
+    r"|comptes rendus de biologie|former les biologistes|protocoles?\b|arrêt de la prescription", re.I)
+
+
+# « Le code UCD 130MG PERF » : le LLM prend parfois le dosage pour le code (7 ou 13 chiffres).
+RE_FAUX_CODE = re.compile(r"\bcodes? (?:UCD|LPP) (?!\d{7})(?=\S*\d)", re.I)
+
+
+def actions_dim(actions, article):
+    """Garde les actions qu'un DIM peut mener lui-même ; aucune pour une prise de position ou une enveloppe nationale."""
+    if article["source"] in SOURCES_POSITIONS or RE_ENVELOPPE.search(article["titre"].replace("’", "'")):
+        return []
+    return [x for x in actions if RE_METIER.search(x.replace("’", "'")) and not RE_HORS_PORTEE.search(x.replace("’", "'"))
+            and not RE_FAUX_CODE.search(x)]
+
+
+RE_EN_SUS = re.compile(r"liste des (spécialités pharmaceutiques|produits et prestations)\b.*\ben sus des prestations d'hospitalisation", re.I)
+
+
+def action_en_sus(article):
+    """Action fixe pour un arrêté sur la liste en sus dont le LLM n'a tiré aucune action."""
+    m = RE_EN_SUS.search(article["titre"].replace("’", "'")) if article["source"] == "Journal officiel" else None
+    if not m:
+        return []
+    objet = "médicaments (codes UCD)" if m[1].lower().startswith("spécialités") else "dispositifs médicaux (codes LPP)"
+    return [f"Mettre à jour les {objet} facturables en sus dans les référentiels de recueil et de facturation"]
+
+
 # --- Échéances relatives ----------------------------------------------------------
 
 ORDINAUX = {n: i for i, n in enumerate(
@@ -327,6 +373,7 @@ def appliquer_regles(r, article, texte):
     for champ in ("points_cles", "actions"):
         r[champ] = [x for x in r[champ] if not expressions_absentes(x, texte)]
     r["actions"] = [x for x in r["actions"] if RE_CONSIGNE.match(x.replace("’", "'"))]
+    r["actions"] = actions_dim(r["actions"], article) or action_en_sus(article)
     r["resume"] = " ".join(p for p in phrases(r["resume"]) if not expressions_absentes(p, texte)) or NON_CONFIRME
     r = sans_champs_oublies(r, article)
     r["resume"] = resume_lisible(sans_liaison(r["resume"]), article)

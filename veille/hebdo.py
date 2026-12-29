@@ -18,6 +18,7 @@ Règles :
   (par exemple plusieurs avis HAS du même type) au lieu de les énumérer un par un.
 - Un texte marqué AVIS n'est pas une décision : écris « la HAS est favorable à… », jamais « la HAS inscrit » ou « modifie ».
 - "actions" : les numéros des actions les plus utiles pour un DIM, choisis dans les listes « Actions ». Ne les réécris pas.
+  Varie les démarches : une seule action par type de mise à jour. Laisse la liste vide si aucune ne convient.
 
 Réponds par un objet JSON :
 {"titre": "titre de la semaine, 12 mots au maximum, qui nomme le fait le plus important",
@@ -168,7 +169,9 @@ def semaines(articles, anciennes, cle, modele, maximum, fin=None, a_refaire=lamb
             s["synthese"] = nettoyer_ancienne(s["synthese"], pertinents)
             s["synthese"]["resume"] = controles.sans_liaison(s["synthese"]["resume"])
             retirer_champs_oublies(s["synthese"], {a["id"]: a["titre"] for a in pertinents})
-            s["synthese"]["actions"] = [x for x in s["synthese"]["actions"] if controles.RE_CONSIGNE.match(x.replace("’", "'"))]
+            # Une action retirée d'un texte par les contrôles l'est aussi de sa semaine.
+            permises = {x for a in pertinents for x in (a.get("synthese") or {}).get("actions", [])}
+            s["synthese"]["actions"] = [x for x in s["synthese"]["actions"] if x in permises]
         s["textes"] = [a["id"] for a in sorted(textes, key=lambda a: a["date"], reverse=True)]
         s["en_attente"] = len(en_attente)
         empreinte = _empreinte(pertinents)

@@ -56,6 +56,7 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 - Une phrase qui énumère les champs concernés en oubliant un champ nommé dans le titre officiel est retirée.
 - Un avis de la HAS sur un acte est toujours étiqueté « Avis, pas encore applicable », sans impact fort ni action.
 - Dans la synthèse de la semaine, les actions sont recopiées de celles des textes, jamais rédigées par le modèle.
+- Les actions se limitent à ce qu'un DIM peut faire lui-même. Les textes des fédérations (FHF, FHP) et ceux qui fixent une enveloppe nationale ou régionale n'en ont aucune ; pour les autres, les actions qui relèvent de l'État, d'une ARS, de l'informatique ou des soignants sont retirées. Un arrêté sur la liste en sus garde toujours une action de mise à jour des codes LPP ou UCD (`actions_dim` et `action_en_sus` dans `veille/controles.py`). Une semaine peut donc ne pas avoir de rubrique « À faire ».
 - « Le treizième jour suivant la publication » au Journal officiel est converti en date dans les échéances.
 - Une date antérieure à la publication du texte n'est pas une échéance. Quand un texte annonce une période (« du 1er février au 31 mars 2027 »), son début est ajouté à côté de sa fin.
 - Après un changement de consigne ou de contrôle, augmentez `VERSION_SYNTHESE` dans `veille/config.py` : les synthèses sont refaites la nuit, les plus récentes d'abord.
