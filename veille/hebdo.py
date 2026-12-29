@@ -162,11 +162,14 @@ def retirer_champs_oublies(h, titres):
 
 
 def atih_en_tete(h, textes):
-    """Points clés et actions de l'ATIH en premier, quel que soit l'ordre choisi par le LLM."""
+    """Points clés et actions de l'ATIH en premier, quel que soit l'ordre choisi par le LLM ; titre de secours."""
     ids = {a["id"] for a in textes if config.prioritaire(a)}
     actions = {x for a in textes if config.prioritaire(a) for x in (a.get("synthese") or {}).get("actions", [])}
     h["points_cles"] = sorted(h["points_cles"], key=lambda p: not ids.intersection(p["textes"]))
     h["actions"] = sorted(h["actions"], key=lambda x: x not in actions)
+    if not h["titre"]:  # titre écarté par la relecture : celui du texte ATIH le plus important, recopié
+        rangs = sorted((a for a in textes if a["id"] in ids and a.get("synthese") and a["synthese"]["importance"] != "faible"), key=_rang)
+        h["titre"] = (rangs[0]["synthese"].get("titre_court") or rangs[0]["titre"]) if rangs else ""
 
 
 def semaines(articles, anciennes, cle, modele, maximum, fin=None, a_refaire=lambda a: False):

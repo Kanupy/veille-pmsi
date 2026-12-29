@@ -332,8 +332,11 @@ def test_atih_en_tete_de_la_semaine(monkeypatch):
     assert s[0]["synthese"]["actions"] == ["Coder selon le guide", "Mettre à jour la LPP"]
     # Une semaine déjà publiée est réordonnée sans appeler le modèle.
     s[0]["synthese"]["points_cles"].reverse()
+    s[0]["synthese"]["titre"] = ""
+    guide["synthese"]["titre_court"] = "Guide 2027"
     s = hebdo.semaines([jo, coquille, guide], s, None, None, 3)
     assert s[0]["synthese"]["points_cles"][0]["texte"] == "Guide" and len(demandes) == 1
+    assert s[0]["synthese"]["titre"] == "Guide 2027"
 
 
 def test_atih_en_tete_du_courriel_et_de_la_nuit(monkeypatch, tmp_path):
