@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-28T23:39:02+00:00",
+ "maj": "2026-12-29T06:42:25+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "derniere_reussite": "2026-12-29T06:42:25+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "derniere_reussite": "2026-12-29T06:42:25+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,26 +16,37 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "derniere_reussite": "2026-12-29T06:42:25+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "derniere_reussite": "2026-12-29T06:42:25+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "derniere_reussite": "2026-12-29T06:42:25+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "derniere_reussite": "2026-12-29T06:42:25+00:00"
   },
   "Ministère de la Santé": {
-   "ok": true,
-   "derniere_reussite": "2026-12-28T13:21:52+00:00"
+   "ok": false,
+   "derniere_reussite": "2026-12-28T13:21:52+00:00",
+   "echec_depuis": "2026-12-29T06:42:25+00:00"
   }
  },
  "semaines": [
+  {
+   "lundi": "2026-12-28",
+   "synthese": null,
+   "empreinte": null,
+   "textes": [
+    "4e268d9ddacf64a5",
+    "2f1569aa5b1e0547"
+   ],
+   "en_attente": 2
+  },
   {
    "lundi": "2026-12-21",
    "synthese": {
@@ -510,6 +521,28 @@
   }
  ],
  "articles": [
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 21 décembre 2026 fixant les modèles de présentation de l'état des prévisions de recettes et de dépenses et des décisions modificatives des établissements publics de santé et des établissements de santé privés mentionnés aux b et c de l'article L. 162-22 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364883",
+   "date": "2026-12-29",
+   "extrait": "",
+   "champs": [],
+   "id": "4e268d9ddacf64a5",
+   "ajoute_le": "2026-12-29",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 22 décembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-22-7 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364901",
+   "date": "2026-12-29",
+   "extrait": "",
+   "champs": [],
+   "id": "2f1569aa5b1e0547",
+   "ajoute_le": "2026-12-29",
+   "synthese": null
+  },
   {
    "source": "Journal officiel",
    "titre": "Arrêté du 20 décembre 2026 relatif à l'agrément du Muséum national d'histoire naturelle au titre des missions d'intérêt général exercées par son service « conservatoire botanique du Bassin parisien » en tant que conservatoire botanique national",
