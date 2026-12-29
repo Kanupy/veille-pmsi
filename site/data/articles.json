@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-29T18:08:23+00:00",
+ "maj": "2026-12-29T18:12:26+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-29T18:08:22+00:00"
+   "derniere_reussite": "2026-12-29T18:12:26+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-29T18:08:22+00:00"
+   "derniere_reussite": "2026-12-29T18:12:26+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,19 +16,19 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-29T18:08:22+00:00"
+   "derniere_reussite": "2026-12-29T18:12:26+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-29T18:08:22+00:00"
+   "derniere_reussite": "2026-12-29T18:12:26+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-29T18:08:22+00:00"
+   "derniere_reussite": "2026-12-29T18:12:26+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-29T18:08:22+00:00"
+   "derniere_reussite": "2026-12-29T18:12:26+00:00"
   },
   "Ministère de la Santé": {
    "ok": false,
@@ -54,6 +54,12 @@
     "resume": "Une nouvelle indication thérapeutique pour le produit VUTRISIRAN (amylose ATTR-CM) sera facturée à partir du 1er janvier 2027.",
     "points_cles": [
      {
+      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences basée sur les indicateurs appliqués aux données de 2024 et 2025.",
+      "textes": [
+       "c6253dbec49a5257"
+      ]
+     },
+     {
       "texte": "Radiation du code 3423161 (neuromodulateur INTERSTIM II) de la liste des produits pris en charge en sus des prestations d'hospitalisation.",
       "textes": [
        "6ca5bf9986ea0ab5"
@@ -75,12 +81,6 @@
       "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie.",
       "textes": [
        "4682ee6a181f70ae"
-      ]
-     },
-     {
-      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences basée sur les indicateurs appliqués aux données de 2024 et 2025.",
-      "textes": [
-       "c6253dbec49a5257"
       ]
      }
     ],
@@ -111,21 +111,9 @@
   {
    "lundi": "2026-12-14",
    "synthese": {
-    "titre": "",
+    "titre": "Guide Méthodologique Psychiatrie 2027 : Version provisoire",
     "resume": "Cette semaine marque l'adoption du PLFSS 2027 avec des financements jugés insuffisants par la FHF, nécessitant une vigilance accrue sur les arbitrages budgétaires. Parallèlement, le code de la sécurité sociale est modifié pour ajouter les implants mammaires à la liste des produits pris en charge et supprimer la pénalité financière liée aux indicateurs de qualité. L'ATIH publie les guides méthodologiques et nomenclatures pour la campagne PMSI 2027, incluant des mises à jour sur le regroupement GHM, la radiothérapie et la dialyse. Enfin, la HAS rend un avis favorable à l'inscription d'un nouvel acte anesthésique sous conditions spécifiques.",
     "points_cles": [
-     {
-      "texte": "Suppression de la pénalité financière liée aux indicateurs de qualité et introduction d'un nouveau dispositif de valorisation des données transmises.",
-      "textes": [
-       "597dd402237bcca1"
-      ]
-     },
-     {
-      "texte": "Ajout du code LPP 3139879 correspondant aux implants mammaires à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
-      "textes": [
-       "686c72cdd41cdbbc"
-      ]
-     },
      {
       "texte": "Publication des guides méthodologiques et nomenclatures (CIM-10 FR, CCAM descriptive CSAR) pour la campagne PMSI 2027 couvrant MCO, HAD, SMR et Psychiatrie.",
       "textes": [
@@ -136,6 +124,18 @@
       "texte": "Mise en ligne des données de 2027 pour le regroupement des racines GHM lié à la refonte CMD06K et aux réformes radiothérapie/dialyse.",
       "textes": [
        "10286f7052471c2f"
+      ]
+     },
+     {
+      "texte": "Suppression de la pénalité financière liée aux indicateurs de qualité et introduction d'un nouveau dispositif de valorisation des données transmises.",
+      "textes": [
+       "597dd402237bcca1"
+      ]
+     },
+     {
+      "texte": "Ajout du code LPP 3139879 correspondant aux implants mammaires à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "textes": [
+       "686c72cdd41cdbbc"
       ]
      },
      {
@@ -209,15 +209,6 @@
       ]
      },
      {
-      "texte": "Radiation de multiples spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) du remboursement en sus des prestations d'hospitalisation.",
-      "textes": [
-       "cdd5e6b706f41e32",
-       "4f06effcc935d6ac",
-       "3bab5f680a21d40f",
-       "fe6787bc74eb9a84"
-      ]
-     },
-     {
       "texte": "Publication des versions provisoires des guides méthodologiques SMR, HAD et MCO applicables au 1er janvier 2027.",
       "textes": [
        "50c2a15d19a43d9b",
@@ -235,6 +226,15 @@
       "texte": "Documentation centralisée disponible pour accompagner les réformes de financement de la dialyse et de la radiothérapie.",
       "textes": [
        "af3b80e14fd8ef25"
+      ]
+     },
+     {
+      "texte": "Radiation de multiples spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) du remboursement en sus des prestations d'hospitalisation.",
+      "textes": [
+       "cdd5e6b706f41e32",
+       "4f06effcc935d6ac",
+       "3bab5f680a21d40f",
+       "fe6787bc74eb9a84"
       ]
      },
      {
