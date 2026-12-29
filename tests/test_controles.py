@@ -134,6 +134,8 @@ def test_liste_de_champs_incomplete_retiree():
     ("ATIH", "Transmission DRUIDES", "Autoriser l'accès au dépôt sur le port 443 pour DRUIDES", False),
     ("ATIH", "Transmission DRUIDES", "Passer à la version MAGIC 5.12.1", True),
     ("ATIH", "CIM-10 2027", "Télécharger la nomenclature CIM-10 2027", True),
+    ("Journal officiel", "Arrêté", "Inclure le code UCD 130MG PERF FL26ML", False),
+    ("Journal officiel", "Arrêté", "Inclure les codes UCD 3400890054430 et 3400890054447", True),
     ("ATIH", "Actualité", "Consulter le replay du webinaire", False),
 ])
 def test_actions_a_la_portee_d_un_dim(source, titre, action, gardee):
@@ -146,3 +148,17 @@ def test_action_retiree_d_un_texte_l_est_de_sa_semaine():
     h = {"titre": "T", "resume": "R", "points_cles": [], "actions": ["Coder", "Redresser l'ONDAM"], "version": 2}
     s = hebdo.semaines([a], [{"lundi": "2026-10-26", "synthese": h, "empreinte": None}], None, None, 0)
     assert s[0]["synthese"]["actions"] == ["Coder"]
+
+
+@pytest.mark.parametrize("titre,code", [
+    ("Arrêté modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d’hospitalisation", "UCD"),
+    ("Arrêté fixant la liste des produits et prestations mentionnés à l'article L. 165-1 pris en charge en sus des prestations d'hospitalisation", "LPP"),
+])
+def test_liste_en_sus_garde_une_action(titre, code):
+    a = art(source="Journal officiel", titre=titre)
+    r = controles.appliquer_regles(synth(actions=["Prévenir les prescripteurs"]), a, "texte")
+    assert len(r["actions"]) == 1 and code in r["actions"][0]
+    assert controles.appliquer_regles(r, a, "texte")["actions"] == r["actions"]
+    r = controles.appliquer_regles(synth(actions=["Intégrer le code LPP 3139879"]), a, "texte 3139879")
+    assert r["actions"] == ["Intégrer le code LPP 3139879"]
+    assert controles.action_en_sus(art(titre="CIM-10 2027")) == []

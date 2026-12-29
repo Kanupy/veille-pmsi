@@ -63,11 +63,28 @@ RE_HORS_PORTEE = re.compile(
     r"|comptes rendus de biologie|former les biologistes|protocoles?\b|arrêt de la prescription", re.I)
 
 
+# « Le code UCD 130MG PERF » : le LLM prend parfois le dosage pour le code (7 ou 13 chiffres).
+RE_FAUX_CODE = re.compile(r"\bcodes? (?:UCD|LPP) (?!\d{7})(?=\S*\d)", re.I)
+
+
 def actions_dim(actions, article):
     """Garde les actions qu'un DIM peut mener lui-même ; aucune pour une prise de position ou une enveloppe nationale."""
     if article["source"] in SOURCES_POSITIONS or RE_ENVELOPPE.search(article["titre"].replace("’", "'")):
         return []
-    return [x for x in actions if RE_METIER.search(x.replace("’", "'")) and not RE_HORS_PORTEE.search(x.replace("’", "'"))]
+    return [x for x in actions if RE_METIER.search(x.replace("’", "'")) and not RE_HORS_PORTEE.search(x.replace("’", "'"))
+            and not RE_FAUX_CODE.search(x)]
+
+
+RE_EN_SUS = re.compile(r"liste des (spécialités pharmaceutiques|produits et prestations)\b.*\ben sus des prestations d'hospitalisation", re.I)
+
+
+def action_en_sus(article):
+    """Action fixe pour un arrêté sur la liste en sus dont le LLM n'a tiré aucune action."""
+    m = RE_EN_SUS.search(article["titre"].replace("’", "'")) if article["source"] == "Journal officiel" else None
+    if not m:
+        return []
+    objet = "médicaments (codes UCD)" if m[1].lower().startswith("spécialités") else "dispositifs médicaux (codes LPP)"
+    return [f"Mettre à jour les {objet} facturables en sus dans les référentiels de recueil et de facturation"]
 
 
 # --- Échéances relatives ----------------------------------------------------------
@@ -356,7 +373,7 @@ def appliquer_regles(r, article, texte):
     for champ in ("points_cles", "actions"):
         r[champ] = [x for x in r[champ] if not expressions_absentes(x, texte)]
     r["actions"] = [x for x in r["actions"] if RE_CONSIGNE.match(x.replace("’", "'"))]
-    r["actions"] = actions_dim(r["actions"], article)
+    r["actions"] = actions_dim(r["actions"], article) or action_en_sus(article)
     r["resume"] = " ".join(p for p in phrases(r["resume"]) if not expressions_absentes(p, texte)) or NON_CONFIRME
     r = sans_champs_oublies(r, article)
     r["resume"] = resume_lisible(sans_liaison(r["resume"]), article)

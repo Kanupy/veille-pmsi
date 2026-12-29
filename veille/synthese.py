@@ -21,7 +21,8 @@ Règles :
 - "dates" ne contient que des échéances ou entrées en vigueur écrites au jour près, pas les dates de publication ou de signature.
 - "actions" ne contient que ce que l'équipe du DIM peut faire elle-même d'après le texte : codage, recueil et
   transmission PMSI, groupage, contrôle des séjours, mise à jour des nomenclatures et référentiels, facturation des
-  séjours, analyse des indicateurs. Pas d'action générique (« se tenir informé », « informer les équipes »).
+  séjours, analyse des indicateurs. Un code LPP ou UCD ajouté, modifié ou radié de la liste en sus appelle toujours la
+  mise à jour des référentiels de facturation : cite le code. Pas d'action générique (« se tenir informé », « informer les équipes »).
 - Ne mets jamais dans "actions" ce qui dépend du Parlement, du Gouvernement, d'une ARS, d'une fédération, de la direction,
   du service informatique ou des soignants : budget national, dotations, tarifs à revaloriser, revendications, pare-feu,
   prescription. Si rien ne revient au DIM, "actions" est une liste vide : c'est fréquent et normal.
