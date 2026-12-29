@@ -76,8 +76,8 @@ def a_refaire(a):
 
 
 def priorite_refaite(a):
-    """Les avis de la HAS en dernier : les règles fixes les ont déjà corrigés."""
-    return a["synthese"].get("statut") != "avis", a["date"]
+    """L'ATIH d'abord ; les avis de la HAS en dernier : les règles fixes les ont déjà corrigés."""
+    return config.prioritaire(a), a["synthese"].get("statut") != "avis", a["date"]
 
 
 def lire_guides(base):
@@ -97,7 +97,7 @@ def texte_conserve(a):
 def completer_syntheses(articles, minutes=None):
     """Sans durée : un nombre fixe de synthèses. Avec une durée (collecte de nuit) : autant que possible."""
     cle, modele, local = fournisseur()
-    recent = lambda a: a["date"]
+    recent = lambda a: (config.prioritaire(a), a["date"])  # l'ATIH d'abord, puis les plus récents
     attente = sorted((a for a in articles if not a["synthese"] and not guides.concerne(a) and a.get("echecs", 0) < 5), key=recent, reverse=True)
     if not modele:
         print(f"Aucun LLM pour cette exécution : {len(attente)} article(s) sans synthèse.")
