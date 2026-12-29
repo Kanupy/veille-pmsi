@@ -122,3 +122,27 @@ def test_liste_de_champs_incomplete_retiree():
          "points_cles": [{"texte": "Recueil HAD et SMR modifié.", "textes": ["a"]}, {"texte": "Avis favorable.", "textes": ["b"]}]}
     hebdo.retirer_champs_oublies(h, {"a": titre, "b": "Avis"})
     assert h["resume"] == "La HAS est favorable." and [p["textes"] for p in h["points_cles"]] == [["b"]]
+
+
+@pytest.mark.parametrize("source,titre,action,gardee", [
+    ("FHF", "PLFSS 2027", "Mettre à jour les tarifs des séjours", False),
+    ("Journal officiel", "Arrêté fixant pour l'année 2026 le montant des dotations régionales", "Vérifier les logiciels de facturation", False),
+    ("Journal officiel", "Arrêté fixant pour l'année 2026 l'objectif de dépenses d'assurance maladie", "Vérifier les logiciels de facturation", False),
+    ("Journal officiel", "Arrêté fixant les tarifs nationaux des prestations d'hospitalisation", "Mettre à jour les tarifs des GHS", True),
+    ("Journal officiel", "Décret relatif au financement", "Réintégrer dans l’ONDAM 2026 les crédits des séjours", False),
+    ("Journal officiel", "Décret relatif au financement", "Vérifier que le recueil des données d’activité est conforme", True),
+    ("ATIH", "Transmission DRUIDES", "Autoriser l'accès au dépôt sur le port 443 pour DRUIDES", False),
+    ("ATIH", "Transmission DRUIDES", "Passer à la version MAGIC 5.12.1", True),
+    ("ATIH", "CIM-10 2027", "Télécharger la nomenclature CIM-10 2027", True),
+    ("ATIH", "Actualité", "Consulter le replay du webinaire", False),
+])
+def test_actions_a_la_portee_d_un_dim(source, titre, action, gardee):
+    assert controles.actions_dim([action], {"source": source, "titre": titre}) == ([action] if gardee else [])
+
+
+def test_action_retiree_d_un_texte_l_est_de_sa_semaine():
+    from veille import hebdo
+    a = {"id": "a", "source": "ATIH", "titre": "T", "date": "2026-10-27", "synthese": synth(actions=["Coder"])}
+    h = {"titre": "T", "resume": "R", "points_cles": [], "actions": ["Coder", "Redresser l'ONDAM"], "version": 2}
+    s = hebdo.semaines([a], [{"lundi": "2026-10-26", "synthese": h, "empreinte": None}], None, None, 0)
+    assert s[0]["synthese"]["actions"] == ["Coder"]
