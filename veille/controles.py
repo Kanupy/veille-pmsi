@@ -50,7 +50,7 @@ RE_ENVELOPPE = re.compile(r"\bobjectif de dépenses|\bmontants? (?:total |annuel
 RE_METIER = re.compile(
     r"\bcod(?:age|er|eurs?|ée?s?|es)\b|\bPMSI\b|\bDIM\b|\bATIH\b|recueil|group(?:age|eur)|\bGH[MST]\b|\bGMT\b|\bRS[SA]\b|\bRUM\b"
     r"|séjour|séquence|nomenclature|référentiel|catalogue|\bCIM\b|\bCCAM\b|\bCSARR?\b|\bUCD\b|\bLPP\b|FICHCOMP|\bGENRHA\b"
-    r"|guides? (?:méthodologique|technique|PdG)|transmission|transmettre|e-?PMSI|DRUIDES|MAGIC|factur|en sus\b|valoris"
+    r"|guides? (?:méthodologique|technique|PdG)|transmission|transmettre|e-?PMSI|DRUIDES|MAGIC|ANO-?HOSP|factur|en sus\b|valoris"
     r"|indicateur|\bIVC\b|\bIFAQ\b|\bRTC\b|\bENC\b|qualité des données|données (?:d'activité|transmises)|spécifications|réformes? |pondéré d'achat|spécialité pharmaceutique", re.I)
 RE_HORS_PORTEE = re.compile(
     # Décisions du Parlement, du Gouvernement, des tutelles ou de la direction.
