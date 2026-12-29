@@ -77,8 +77,15 @@ VERSION_SYNTHESE = 2
 SYNTHESES_MAX_LOCAL = 15
 CARACTERES_MAX_HEBDO = 9_000   # synthèses des textes transmises pour rédiger celle de la semaine
 HEBDO_MAX = 3                  # synthèses hebdomadaires rédigées par exécution
+# Source mise en avant partout (synthèse de la semaine, ordre de passage la nuit, e-mail, flux) : le plus souvent,
+# ce sont ses textes qui changent la pratique d'un DIM.
+SOURCE_PRIORITAIRE = "ATIH"
 PANNE_HEURES = 24              # au-delà, une source en échec fait ouvrir une issue GitHub
 FUSEAU = ZoneInfo("Europe/Paris")
+
+
+def prioritaire(article):
+    return article["source"] == SOURCE_PRIORITAIRE
 
 
 def est_pertinent(texte):

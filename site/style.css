@@ -116,6 +116,14 @@ aside h2 { font-size: 1.25rem; font-weight: 560; }
 .a-faire ul { padding-left: 20px; }
 .a-faire li + li { margin-top: 4px; }
 
+/* L'ATIH, source prioritaire : ses points et ses textes restent visibles, dans la couleur du bandeau. */
+.atih { padding: 4px 16px 14px; border: 1px solid var(--trait); border-top: 4px solid light-dark(var(--bande), var(--accent)); border-radius: 4px; }
+.atih h4, .semaine > .autres { margin: 12px 0 6px; font-size: 1.0625rem; font-weight: 650; }
+.semaine > .autres { margin: 6px 0 -6px; }
+.atih .points { margin-bottom: 14px; }
+.atih .contenu h4 { margin: 6px 0 -4px; font-size: .9375rem; }
+.atih .suite { margin-top: 8px; }
+
 /* Les textes de la semaine : menu déroulant, puis une ligne dépliable par texte. */
 .sources > summary { font-weight: 600; }
 .groupes h4 { color: var(--discret); font-size: .875rem; text-transform: uppercase; letter-spacing: .04em; margin-top: 18px; }

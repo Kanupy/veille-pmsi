@@ -312,3 +312,41 @@ def test_exclusion_retire_les_textes_deja_publies(monkeypatch, tmp_path):
     principal.publier({}, [exclu, art(id="g", source="Journal officiel"), art(id="h", titre="Arrêté portant nomination")], {})
     d = json.loads(principal.ARTICLES.read_text("utf-8"))
     assert {a["id"] for a in d["articles"]} == {"g", "h"} and "e" not in d["semaines"][0]["textes"]
+
+
+def test_atih_en_tete_de_la_semaine(monkeypatch):
+    from veille import hebdo
+    demandes = []
+    def appeler(consigne, demande, cle, modele, reflexion=None):
+        demandes.append(demande)
+        return {"titre": "T", "resume": "R", "points_cles": [{"texte": "Arrêté", "textes": [2]}, {"texte": "Guide", "textes": [1]}],
+                "actions": ["2.1", "1.1"]}
+    monkeypatch.setattr(synthese, "appeler", appeler)
+    monkeypatch.setattr(hebdo.controles, "confirmees", lambda affirmations, *a: (set(range(len(affirmations))), set()))
+    jo = art(id="j", source="Journal officiel", date="2026-12-15", synthese=synth(importance="forte", actions=["Mettre à jour la LPP"]))
+    guide = art(id="g", source="ATIH", date="2026-12-16", synthese=synth(importance="moyenne", actions=["Coder selon le guide"]))
+    coquille = art(id="c", source="ATIH", date="2026-12-17", synthese=synth(importance="faible"))
+    s = hebdo.semaines([jo, coquille, guide], [], None, "m", 3)
+    assert [l[:9] for l in demandes[0].splitlines() if l.startswith("[")] == ["[1] ATIH,", "[2] Journ", "[3] ATIH,"]
+    assert [p["texte"] for p in s[0]["synthese"]["points_cles"]] == ["Guide", "Arrêté"]
+    assert s[0]["synthese"]["actions"] == ["Coder selon le guide", "Mettre à jour la LPP"]
+    # Une semaine déjà publiée est réordonnée sans appeler le modèle.
+    s[0]["synthese"]["points_cles"].reverse()
+    s = hebdo.semaines([jo, coquille, guide], s, None, None, 3)
+    assert s[0]["synthese"]["points_cles"][0]["texte"] == "Guide" and len(demandes) == 1
+
+
+def test_atih_en_tete_du_courriel_et_de_la_nuit(monkeypatch, tmp_path):
+    from datetime import date
+    jo = art(id="j", source="Journal officiel", date="2026-12-16", ajoute_le="2026-12-16", synthese=synth(importance="forte"))
+    atih = art(id="a", source="ATIH", date="2026-12-15", ajoute_le="2026-12-16", synthese=synth(importance="moyenne"))
+    assert [a["id"] for a in sorties.selection_semaine([jo, atih], date(2026, 12, 18))] == ["a", "j"]
+    ordre = []
+    monkeypatch.setattr(principal, "ATTENTE", tmp_path)
+    monkeypatch.setattr(principal, "lire_texte", lambda a: "texte")
+    monkeypatch.setenv("LLM_LOCAL", "1")
+    monkeypatch.delenv("GROQ_API_KEY", raising=False)
+    monkeypatch.delenv("LLM_MODEL", raising=False)
+    monkeypatch.setattr(synthese, "synthetiser", lambda a, *_: ordre.append(a["id"]) or synth())
+    principal.completer_syntheses([{**jo, "synthese": None}, {**atih, "synthese": None}], minutes=5)
+    assert ordre == ["a", "j"]

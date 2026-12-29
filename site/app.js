@@ -1,6 +1,8 @@
 "use strict";
 const PAR_PAGE = 6; // semaines par page
 const PAR_JOUR = 3; // échéances montrées par jour avant « autres textes »
+const PRIORITAIRE = "ATIH"; // source mise en avant dans chaque semaine
+const ATIH_VISIBLES = 5; // textes ATIH montrés avant « autres textes »
 const CHAMPS = ["MCO", "SMR", "HAD", "Psychiatrie"];
 const IMPACT = { forte: "Impact fort", moyenne: "Impact moyen", faible: "Impact faible" };
 const $ = (s) => document.querySelector(s);
@@ -151,10 +153,32 @@ function carteTexte(a) {
   return n;
 }
 
+const parImpact = (textes) => [...textes].sort((x, y) => rang(x) - rang(y) || y.date.localeCompare(x.date));
+
+// Points clés d'une semaine, chacun suivi des liens vers ses textes.
+function listePoints(points, parId) {
+  return el("ul", { class: "points" }, ...points.map((p) => {
+    const refs = p.textes.map((i) => parId.get(i)).filter(Boolean);
+    return el("li", {}, p.texte + (refs.length ? " " : ""), ...refs.flatMap((a, n) => [n ? ", " : "", lien(a.url, a.source)]));
+  }));
+}
+
+// Points clés et textes de l'ATIH, visibles sans rien déplier : le plus souvent, ce sont eux qui changent la pratique du DIM.
+function blocAtih(points, textes, parId, deplier) {
+  if (!points.length && !textes.length) return null;
+  const reste = textes.slice(ATIH_VISIBLES), s = reste.length > 1 ? "s" : "";
+  const suite = reste.length ? el("details", { class: "suite" },
+    el("summary", {}, `${reste.length} autre${s} texte${s} de l'ATIH`), ...reste.map(carteTexte)) : null;
+  if (suite) suite.open = deplier;
+  return el("div", { class: "atih" }, el("h4", {}, "À retenir de l'ATIH"),
+    points.length ? listePoints(points, parId) : null, ...textes.slice(0, ATIH_VISIBLES).map(carteTexte), suite);
+}
+
 function carteSemaine(l, textes, deplier) {
   const sem = semaines.get(l) ?? {}, h = sem.synthese;
   const forts = textes.filter((a) => a.synthese?.importance === "forte").length;
-  const sources = [...new Set(textes.map((a) => a.source))];
+  const atih = parImpact(textes.filter((a) => a.source === PRIORITAIRE)), autres = textes.filter((a) => a.source !== PRIORITAIRE);
+  const sources = [...new Set([...atih, ...autres].map((a) => a.source))];
   const marque = textes.length ? ["forte", "moyenne", "faible"][Math.min(...textes.map(rang))] ?? "attente" : "attente";
   const section = el("section", { class: "semaine", id: `semaine-${l}`, "data-impact": marque, "aria-labelledby": `t-${l}` },
     el("h2", { id: `t-${l}` }, `Semaine du ${periode(l)}`),
@@ -164,28 +188,38 @@ function carteSemaine(l, textes, deplier) {
   section.textes = textes;
   const parId = new Map(textes.map((a) => [a.id, a]));
   if (h) {
+    const idsAtih = new Set(articles.filter((a) => a.source === PRIORITAIRE).map((a) => a.id));
+    const deAtih = (p) => p.textes.some((id) => idsAtih.has(id));
+    const pointsAutres = h.points_cles.filter((p) => !deAtih(p));
+    const bloc = blocAtih(h.points_cles.filter(deAtih), atih, parId, deplier);
     section.append(el("h3", {}, h.titre || `Semaine du ${periode(l)}`), el("p", { class: "resume" }, h.resume));
-    if (h.points_cles.length) section.append(el("ul", { class: "points" }, ...h.points_cles.map((p) => {
-      const refs = p.textes.map((i) => parId.get(i)).filter(Boolean);
-      return el("li", {}, p.texte + (refs.length ? " " : ""), ...refs.flatMap((a, n) => [n ? ", " : "", lien(a.url, a.source)]));
-    })));
+    if (bloc) section.append(bloc);
+    if (pointsAutres.length) {
+      if (bloc) section.append(el("h4", { class: "autres" }, "Autres sources"));
+      section.append(listePoints(pointsAutres, parId));
+    }
     if (h.actions.length) section.append(el("div", { class: "a-faire" }, ...liste("À faire cette semaine", h.actions)));
   } else {
     const attente = sem.en_attente ?? textes.filter((a) => !a.synthese).length;
     section.append(el("p", { class: "infos" }, el("span", { class: "attente" }, attente
       ? `Synthèse de la semaine en préparation : ${attente} texte${attente > 1 ? "s" : ""} encore à synthétiser.`
       : "Synthèse de la semaine en préparation.")));
+    const bloc = blocAtih([], atih, parId, deplier);
+    if (bloc) section.append(bloc);
   }
   const groupes = el("div", { class: "groupes" });
-  for (const source of sources.sort((x, y) => x.localeCompare(y, "fr"))) {
-    const du = textes.filter((a) => a.source === source).sort((x, y) => rang(x) - rang(y) || y.date.localeCompare(x.date));
+  for (const source of [...new Set(autres.map((a) => a.source))].sort((x, y) => x.localeCompare(y, "fr"))) {
+    const du = parImpact(autres.filter((a) => a.source === source));
     groupes.append(el("h4", {}, `${source} (${du.length})`), ...du.map(carteTexte));
   }
-  const tous = el("details", { class: "sources" }, el("summary", {}, textes.length > 1 ? `Voir les ${textes.length} textes de la semaine, par source` : "Voir le texte de la semaine"), groupes);
+  const s = autres.length > 1 ? "s" : "", precision = atih.length ? (s ? "autres " : "autre ") : "";
+  const tous = el("details", { class: "sources" }, el("summary", {}, s
+    ? `Voir les ${autres.length} ${precision}textes de la semaine, par source` : `Voir l${precision ? "'autre " : "e "}texte de la semaine`), groupes);
   tous.open = deplier;
   const toutLu = el("button", { type: "button", class: "tout-lu lien" }, "Marquer la semaine comme lue");
   toutLu.addEventListener("click", () => marquer(textes, true));
-  section.append(tous, toutLu);
+  if (autres.length) section.append(tous);
+  section.append(toutLu);
   etatSemaine(section);
   return section;
 }
@@ -224,7 +258,7 @@ function bilanLecture() {
 function afficherDates(maximum) {
   const aujourdhui = isoLocal(new Date());
   const dates = articles.filter(visible).flatMap((a) => (a.synthese?.dates ?? []).map((d) => ({ ...d, a })))
-    .filter((d) => d.date >= aujourdhui).sort((x, y) => x.date.localeCompare(y.date));
+    .filter((d) => d.date >= aujourdhui).sort((x, y) => x.date.localeCompare(y.date) || (y.a.source === PRIORITAIRE) - (x.a.source === PRIORITAIRE));
   // Une entrée par jour : au 1er janvier, une dizaine de textes entrent en vigueur ensemble.
   const parJour = new Map();
   for (const d of dates) parJour.set(d.date, [...(parJour.get(d.date) ?? []), d]);
@@ -295,6 +329,7 @@ $("#nouveautes").addEventListener("click", () => {
   limite = PAR_PAGE;
   afficher();
   document.querySelector(".semaine .sources")?.setAttribute("open", "");
+  document.querySelector(".semaine .suite")?.setAttribute("open", "");
 });
 $("#tout-lu").addEventListener("click", () => marquer(articles.filter(visible), true));
 $("#effacer").addEventListener("click", () => { form.reset(); limite = PAR_PAGE; afficher(); form.elements.q.focus(); });

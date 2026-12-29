@@ -49,6 +49,7 @@ Testez avec **Actions > Récapitulatif hebdomadaire > Run workflow**.
 - Seuls des textes déjà publics sont transmis au LLM.
 - L'offre gratuite de Groq permet environ 30 synthèses par jour (200 000 jetons). Un arriéré se résorbe donc en quelques jours.
 - Guides méthodologiques de l'ATIH : le site reproduit mot pour mot les passages surlignés en jaune (ajoutés) et barrés (supprimés) du PDF, page par page (`veille/guides.py`). Le modèle n'intervient pas : ses reformulations contenaient trop de contresens. Les corrections de coquilles, les fichiers Excel et les autres documents joints ne sont pas analysés.
+- L'ATIH est la source prioritaire (`SOURCE_PRIORITAIRE` dans `veille/config.py`, `PRIORITAIRE` dans `site/app.js`) : ses textes passent en premier la nuit, dans la synthèse de la semaine, l'e-mail et le flux RSS, et chaque semaine les montre dans un encadré « À retenir de l'ATIH ». Leur niveau d'impact n'est pas modifié. Un texte ATIH d'impact faible (correction de coquille) ne passe pas en tête de la synthèse.
 - Les textes longs sont tronqués à 15 000 caractères avant la synthèse.
 - Les dates absentes du texte source sont supprimées des synthèses.
 - Chaque synthèse est relue par le même modèle avec une autre consigne : pour chaque phrase, il doit citer le passage du texte source qui la prouve. Le programme vérifie que ce passage existe et retire ce qui n'est pas confirmé (`veille/controles.py`). Cela réduit les erreurs sans les exclure : le texte source fait foi.

@@ -8,6 +8,8 @@ from email.message import EmailMessage
 from email.utils import format_datetime
 from html import escape
 
+from . import config
+
 ORDRE = {"forte": 0, "moyenne": 1, None: 2, "faible": 3}
 IMPACT = {"forte": "impact fort", "moyenne": "impact moyen", "faible": "impact faible"}
 
@@ -60,6 +62,7 @@ def flux_rss(semaines, articles, site):
         if not textes:
             continue
         h = sem.get("synthese")
+        textes.sort(key=lambda a: not config.prioritaire(a))
         i = ET.SubElement(canal, "item")
         ET.SubElement(i, "title").text = f"Semaine du {periode(sem['lundi'])}" + (f" : {h['titre']}" if h and h["titre"] else "")
         ET.SubElement(i, "link").text = f"{site}#semaine-{sem['lundi']}" if site else textes[0]["url"]
@@ -79,7 +82,7 @@ def selection_semaine(articles, aujourdhui=None):
     ajout, publication = (j - timedelta(days=7)).isoformat(), (j - timedelta(days=14)).isoformat()
     # « > » et non « >= » : un article ne figure jamais dans deux envois hebdomadaires.
     return sorted((a for a in articles if visible(a) and a["ajoute_le"] > ajout and a["date"] >= publication),
-                  key=lambda a: (ORDRE[importance(a)], -date.fromisoformat(a["date"]).toordinal()))
+                  key=lambda a: (not config.prioritaire(a), ORDRE[importance(a)], -date.fromisoformat(a["date"]).toordinal()))
 
 
 def echeances(articles, aujourdhui=None, jours=60):
