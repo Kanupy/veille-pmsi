@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T18:12:26+00:00",
+ "maj": "2026-12-30T01:27:26+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -39,62 +39,91 @@
  "semaines": [
   {
    "lundi": "2026-12-28",
-   "synthese": null,
-   "empreinte": null,
+   "synthese": {
+    "titre": "Nouveaux modèles budgétaires et ajout Nexviadyme",
+    "resume": "La spécialité NEXVIADYME est officiellement inscrite sur la liste des médicaments facturables en sus, spécifiquement pour le traitement enzymatique substitutif des formes infantiles de la maladie de Pompe. Il conviendra d'adapter les outils internes et les référentiels pour intégrer ces nouvelles données avant le 15 février 2027.",
+    "points_cles": [
+     {
+      "texte": "Un nouvel arrêté définit les modèles de présentation des états de prévisions de recettes et dépenses, remplaçant l'arrêté du 16 décembre 2025.",
+      "textes": [
+       "4e268d9ddacf64a5"
+      ]
+     },
+     {
+      "texte": "La spécialité NEXVIADYME est ajoutée à la liste des médicaments remboursables en sus des prestations d'hospitalisation.",
+      "textes": [
+       "2f1569aa5b1e0547"
+      ]
+     }
+    ],
+    "actions": [
+     "Mettre à jour les référentiels de facturation pour inclure le code UCD 3400890016223 (NEXVIADYME)",
+     "Intégrer la nouvelle spécialité dans les nomenclatures internes du logiciel de facturation"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2
+   },
+   "empreinte": "9b8ca26df82f7d75",
    "textes": [
     "4e268d9ddacf64a5",
     "2f1569aa5b1e0547"
    ],
-   "en_attente": 2
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-21",
    "synthese": {
-    "titre": "Radiation neuromodulateur et ajout implants cardiaques en LPP",
-    "resume": "Une nouvelle indication thérapeutique pour le produit VUTRISIRAN (amylose ATTR-CM) sera facturée à partir du 1er janvier 2027.",
+    "titre": "Radiation du neuromodulateur sacré et ajout des implants cardiaques",
+    "resume": "Le périmètre du recueil PMSI s'élargit avec l'intégration des notions de « séquences » et d'« épisodes de soins », tandis qu'un avis HAS valide l'inscription d'un acte de séquençage génétique en psychiatrie et neurologie.",
     "points_cles": [
      {
-      "texte": "Publication des résultats 2026 de la dotation complémentaire qualité urgences basée sur les indicateurs appliqués aux données de 2024 et 2025.",
+      "texte": "Publication du fichier de restitution détaillant les dotations DCQ 2026 par entité géographique et analyse des indicateurs de qualité (SHQ).",
       "textes": [
        "c6253dbec49a5257"
       ]
      },
      {
-      "texte": "Radiation du code 3423161 (neuromodulateur INTERSTIM II) de la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "texte": "Radiation du code 3423161 (neuromodulateur des racines sacrées) de la liste LPP suite à l'avis favorable de la CNEDiMTS.",
       "textes": [
        "6ca5bf9986ea0ab5"
       ]
      },
      {
-      "texte": "Ajout du code LPP 3145153 correspondant aux implants cardiaques à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "texte": "Ajout du code 3145153 correspondant aux implants cardiaques à la liste LPP pour facturation en sus des prestations d'hospitalisation.",
       "textes": [
        "2350f071f1c2b58b"
       ]
      },
      {
-      "texte": "Extension de l'indication thérapeutique pour le produit VUTRISIRAN au traitement de l'amylose à transthyrétine chez les patients adultes avec cardiomyopathie, applicable dès le 1er janvier 2027.",
+      "texte": "Modification du cadre de recueil PMSI intégrant les définitions de « séquences de soins » et d'« épisodes de soins » aux côtés des séjours hospitaliers.",
       "textes": [
-       "80446bb620521f1c"
+       "2c76598b27924909"
       ]
      },
      {
-      "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie.",
+      "texte": "Fixation du plafond des dépenses pour les établissements médico-sociaux en 2026 à 1 088 425 633 €.",
+      "textes": [
+       "156017e489bfe393"
+      ]
+     },
+     {
+      "texte": "Avis favorable de la HAS à l'inscription de l'acte de séquençage haut débit ciblé pour les traitements de psychiatrie et neurologie.",
       "textes": [
        "4682ee6a181f70ae"
       ]
      }
     ],
     "actions": [
+     "Accéder au fichier de restitution sur la plateforme eTransfert avec les identifiants appropriés (rôle superviseur QUALHAS, gestionnaire de fichier PMSI ou ANCRE)",
      "Mettre à jour les nomenclatures et logiciels de facturation pour exclure ce code du remboursement en sus des prestations d'hospitalisation",
      "Mettre à jour le référentiel LPP dans le logiciel de facturation pour inclure le code 3145153",
-     "Paramétrer les logiciels de recueil (RSS) pour permettre la saisie du nouveau produit",
-     "Informer les équipes cliniques et codage que les implants cardiaques sont désormais facturables en sus des prestations d'hospitalisation",
+     "Mettre à jour les définitions des champs de recueil pour inclure les séquences et épisodes de soins",
      "Mettre à jour les bases de données des logiciels de facturation pour inclure l'indication ATTR-CM pour le code UCD 3400890028462"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "c35e041ad38f1c63",
+   "empreinte": "de6cc5f965984f4e",
    "textes": [
     "5fd5ec993cee51b1",
     "80446bb620521f1c",
@@ -111,55 +140,57 @@
   {
    "lundi": "2026-12-14",
    "synthese": {
-    "titre": "Guide Méthodologique Psychiatrie 2027 : Version provisoire",
-    "resume": "Cette semaine marque l'adoption du PLFSS 2027 avec des financements jugés insuffisants par la FHF, nécessitant une vigilance accrue sur les arbitrages budgétaires. Parallèlement, le code de la sécurité sociale est modifié pour ajouter les implants mammaires à la liste des produits pris en charge et supprimer la pénalité financière liée aux indicateurs de qualité. L'ATIH publie les guides méthodologiques et nomenclatures pour la campagne PMSI 2027, incluant des mises à jour sur le regroupement GHM, la radiothérapie et la dialyse. Enfin, la HAS rend un avis favorable à l'inscription d'un nouvel acte anesthésique sous conditions spécifiques.",
+    "titre": "Guide Psychiatrie 2027 et regroupement GHM mis à jour",
+    "resume": "Un changement majeur concerne la suppression de la pénalité financière liée aux indicateurs de qualité et l'introduction d'un nouveau dispositif de valorisation des données transmises. Enfin, la HAS a rendu un avis favorable à l'inscription d'un nouvel acte sur la liste des prestations.",
     "points_cles": [
      {
-      "texte": "Publication des guides méthodologiques et nomenclatures (CIM-10 FR, CCAM descriptive CSAR) pour la campagne PMSI 2027 couvrant MCO, HAD, SMR et Psychiatrie.",
+      "texte": "Publication du guide méthodologique provisoire pour la production du recueil en psychiatrie applicable au 1er janvier 2027.",
       "textes": [
-       "46231e61710d5172"
+       "991df5fe83668d67"
       ]
      },
      {
-      "texte": "Mise en ligne des données de 2027 pour le regroupement des racines GHM lié à la refonte CMD06K et aux réformes radiothérapie/dialyse.",
+      "texte": "Mise à jour des données de regroupement des racines GHM pour 2027 liée à la refonte de la nomenclature CMD06K et aux réformes radiothérapie/dialyse.",
       "textes": [
        "10286f7052471c2f"
       ]
      },
      {
-      "texte": "Suppression de la pénalité financière liée aux indicateurs de qualité et introduction d'un nouveau dispositif de valorisation des données transmises.",
+      "texte": "Suppression de la pénalité financière sur les indicateurs de qualité et instauration d'un nouveau mécanisme de valorisation des données d'activité.",
       "textes": [
        "597dd402237bcca1"
       ]
      },
      {
-      "texte": "Ajout du code LPP 3139879 correspondant aux implants mammaires à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
+      "texte": "Ajout du code LPP 3139879 (implants mammaires) à la liste des produits pris en charge en sus des prestations d'hospitalisation.",
       "textes": [
        "686c72cdd41cdbbc"
       ]
      },
      {
-      "texte": "La HAS est favorable à l'inscription sur la liste des actes et prestations de l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale.",
+      "texte": "Avis favorable de la HAS pour l'inscription de l'examen de l'anus et du rectum sous anesthésie locorégionale par voie anale sur la liste des actes et prestations.",
       "textes": [
        "f7c88083531a9400"
       ]
      },
      {
-      "texte": "L'enquête ATIH achat consommation médicaments 2026 concerne les achats, délivrances et rétrocessions de l'année avec transmission prévue entre février et mars 2027.",
+      "texte": "Lancement de l'enquête ATIH achat-consommation médicaments 2026 avec transmission prévue entre février et mars 2027.",
       "textes": [
        "da8804ee4ff47b95"
       ]
      }
     ],
     "actions": [
-     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3139879",
-     "Informer les équipes de codage et de facturation de l'ajout des implants mammaires dans la liste des produits pris en charge",
-     "Mettre à jour les procédures internes pour cesser d'appliquer la pénalité financière liée aux indicateurs de qualité."
+     "Accéder aux guides techniques via les liens ATIH pour le groupage MCO, HAD et SMR 2026",
+     "Vérifier la compatibilité des logiciels actuels avec les spécifications 2026",
+     "Télécharger les guides méthodologiques par secteur d'activité",
+     "Consulter les nomenclatures CIM-10 FR et CCAM descriptive CSAR",
+     "Accéder aux pages dédiées sur le site atih.sante.fr pour télécharger les guides PdG MCO, HAD et SMR 2027"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "16a5f7f30ba766c8",
+   "empreinte": "21255554b4f2a5b5",
    "textes": [
     "d5b4fe0f4e634019",
     "0752e0b36233bebd",
@@ -199,17 +230,17 @@
   {
    "lundi": "2026-12-07",
    "synthese": {
-    "titre": "Mises à jour MAGIC, radiations médicaments et guides 2027",
-    "resume": "Cette semaine, l'ATIH impose une mise à jour obligatoire des versions MAGIC (5.12.0 puis 5.12.1) pour les transmissions DRUIDES M11 2026, intégrant désormais le fichier MRC. Parallèlement, plusieurs arrêtés du Journal officiel radient des spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) de la liste des remboursements en sus des prestations d'hospitalisation à compter du 1er janvier 2027. L'ATIH publie également les versions provisoires des guides méthodologiques pour le SMR, l'HAD et le MCO 2027, ainsi que la nouvelle version du catalogue CSAR pour le codage de la réadaptation.",
+    "titre": "Mise à jour MAGIC 5.12 et guides SMR/HAD/MCO 2027",
+    "resume": "La semaine est dominée par l'obligation de mise à jour des versions MAGIC (5.12.0 puis 5.12.1) pour les transmissions DRUIDES M11 2026, affectant tous les établissements et spécifiquement les psychiatries Ex DAF. Enfin, plusieurs arrêtés radient des spécialités pharmaceutiques (yttrium, tocilizumab, etc.) du remboursement en sus des prestations d'hospitalisation au 1er janvier 2027.",
     "points_cles": [
      {
-      "texte": "Mise à jour impérative des composants logiciels MAGIC vers les versions 5.12.0 et 5.12.1 pour les transmissions DRUIDES M11 2026.",
+      "texte": "Mise à jour obligatoire des composants logiciels vers la version MAGIC 5.12.0 (et 5.12.1 pour Ex DAF) pour les transmissions DRUIDES M11 2026",
       "textes": [
        "f90241c5add95c51"
       ]
      },
      {
-      "texte": "Publication des versions provisoires des guides méthodologiques SMR, HAD et MCO applicables au 1er janvier 2027.",
+      "texte": "Publication des versions provisoires des guides méthodologiques SMR, HAD et MCO applicables au 1er janvier 2027",
       "textes": [
        "50c2a15d19a43d9b",
        "f41b9bc09f469480",
@@ -217,43 +248,37 @@
       ]
      },
      {
-      "texte": "Mise en ligne de la version 2027 du catalogue CSAR comme nomenclature obligatoire pour le codage des actes de réadaptation.",
+      "texte": "Le catalogue CSAR 2027 devient la nomenclature de référence obligatoire pour le codage des actes de réadaptation dès le 1er janvier 2027",
       "textes": [
        "43a2eb029a60d9b1"
       ]
      },
      {
-      "texte": "Documentation centralisée disponible pour accompagner les réformes de financement de la dialyse et de la radiothérapie.",
-      "textes": [
-       "af3b80e14fd8ef25"
-      ]
-     },
-     {
-      "texte": "Radiation de multiples spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine, Zevalin) du remboursement en sus des prestations d'hospitalisation.",
+      "texte": "Radiation de plusieurs spécialités pharmaceutiques (yttrium, tocilizumab, lanadelumab, trabectedine, inotuzumab ozogamicine) du remboursement en sus des prestations d'hospitalisation",
       "textes": [
        "cdd5e6b706f41e32",
        "4f06effcc935d6ac",
-       "3bab5f680a21d40f",
-       "fe6787bc74eb9a84"
+       "3bab5f680a21d40f"
       ]
      },
      {
-      "texte": "Modification définitive des montants de reversement pour les départements participant à l'expérimentation fusion soins-dépendance.",
+      "texte": "Radiation de la spécialité Zevalin du remboursement en sus suite à l'expiration de son AMM",
       "textes": [
-       "e51adb446b12becc"
+       "fe6787bc74eb9a84"
       ]
      }
     ],
     "actions": [
      "Mettre à jour les logiciels de recueil vers la version MAGIC 5.12.0 pour tous les établissements avant le M1 2026",
      "Passer à la version MAGIC 5.12.1 pour les établissements psychiatriques Ex DAF avant le M3 2026",
-     "Mettre à jour les nomenclatures et logiciels de facturation pour exclure les codes UCD 3400894062066 et 3400894062127 du champ 'prise en charge en sus'",
-     "Mettre à jour les listes de médicaments facturables en sus des prestations d'hospitalisation dans le logiciel de facturation"
+     "Mettre à jour les logiciels de codage et de groupage pour intégrer le catalogue CSAR 2027",
+     "Prévenir les équipes de réadaptation de l'interdiction d'utiliser le CSARR après le dimanche 27 juin 2027",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour exclure les codes UCD 3400894062066 et 3400894062127 du champ 'prise en charge en sus'"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "781aeca4f629d203",
+   "empreinte": "d790fa946b2eb9ed",
    "textes": [
     "e33f94be9cef50cd",
     "b18194b91f35c010",
@@ -281,58 +306,53 @@
   {
    "lundi": "2026-11-30",
    "synthese": {
-    "titre": "Ajouts Ustekinumab, HEMGENIX et implants facturables",
-    "resume": "Cette semaine marque l'arrivée de plusieurs nouvelles spécialités pharmaceutiques sur la liste des produits facturables en sus de l'hospitalisation, notamment l'ustekinumab (OTULFI et STEQEYMA), le hémegenix et les implants orthopédiques et cardiaques. Parallèlement, la nomenclature des actes IGRA en biologie médicale est modifiée pour restreindre leurs indications aux populations à risque spécifiques. Enfin, les dotations régionales et les crédits du FIR pour 2026 sont fixés par arrêté.",
+    "titre": "Ajout d'ustekinumab, implants orthopédiques et cardiaques facturables en sus",
+    "resume": "Cette semaine est marquée par l'ajout de plusieurs spécialités pharmaceutiques et dispositifs médicaux à la liste des produits remboursables en sus de l'hospitalisation, notamment l'ustekinumab (deux indications), le hemgenix, ainsi que les implants orthopédiques et cardiaques. Des mises à jour techniques concernent également la nomenclature CIM-10 2027 et la préparation de la campagne RTC 2026.",
     "points_cles": [
      {
-      "texte": "L'ustekinumab (OTULFI et STEQEYMA) est ajouté à la liste des spécialités facturables en sus de l'hospitalisation avec des indications thérapeutiques spécifiques pour la rectocolite hémorragique active.",
+      "texte": "La nomenclature CIM-10 2027 est mise à disposition au format texte pour préparer la version 2027.",
+      "textes": [
+       "51c9b8b89725352f"
+      ]
+     },
+     {
+      "texte": "L'ustekinumab (OTULFI et STEQEYMA) est ajouté à la liste des spécialités facturables en sus de l'hospitalisation pour la rectocolite hémorragique active, sous conditions d'éligibilité spécifiques.",
       "textes": [
        "ca7970d23871d47d",
        "51224d24974755d5"
       ]
      },
      {
-      "texte": "Les implants orthopédiques (code LPP 3207581) et cardiaques (code LPP 3161229) sont désormais inclus dans la liste des produits pris en charge en sus de l'hospitalisation.",
+      "texte": "Les implants orthopédiques (code LPP 3207581) et cardiaques (code LPP 3161229) sont désormais inclus dans la liste des produits pris en charge en sus des frais d'hospitalisation.",
       "textes": [
        "c2e45aa4c501c769",
        "09eb784bc8f4cd0b"
       ]
      },
      {
-      "texte": "La spécialité HEMGENIX est inscrite sur la liste des médicaments pris en charge à l'hôpital pour le traitement de l'hémophilie B sévère ou modérément sévère.",
+      "texte": "Le hemgenix est inscrit sur la liste des médicaments pris en charge à l'hôpital pour le traitement de l'hémophilie B sévère ou modérément sévère.",
       "textes": [
        "39ffdbf50237d7ba"
       ]
      },
      {
-      "texte": "Les indications et libellés des actes IGRA (codes NABM 4103 et 4104) sont modifiés pour préciser les conditions strictes de prise en charge par l'assurance maladie.",
-      "textes": [
-       "81e79ca7a8b11584"
-      ]
-     },
-     {
-      "texte": "Les critères d'éligibilité pour certaines spécialités liées aux déficits immunitaires sont restreints aux patients présentant un déficit complet en IgA et des anticorps anti-IgA.",
+      "texte": "Les critères d'éligibilité aux spécialités DIP/DIS sont restreints aux patients présentant un déficit complet en IgA et des anticorps anti-IgA.",
       "textes": [
        "635916a58494dd06"
-      ]
-     },
-     {
-      "texte": "Les dotations régionales de financement et les crédits du FIR pour 2026 sont définis par arrêté, remplaçant les annexes antérieures.",
-      "textes": [
-       "478e699ec605c218",
-       "196a17a85bd03707"
       ]
      }
     ],
     "actions": [
      "Mettre à jour les référentiels internes (logiciel de facturation ou recueil) pour inclure le code UCD 3400890043328",
      "Mettre à jour les nomenclatures locales et les logiciels de codage pour refléter les nouveaux libellés des actes 4103 et 4104",
-     "Mettre à jour les nomenclatures et logiciels de codage pour inclure le nouveau code UCD 3400890042550"
+     "Mettre à jour les nomenclatures et logiciels de codage pour inclure le nouveau code UCD 3400890042550",
+     "Mettre à jour les nomenclatures et logiciels de facturation pour inclure le code LPP 3207581",
+     "Mettre à jour les listes de médicaments pris en charge dans le logiciel de facturation hospitalière"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "5181ed24f4695205",
+   "empreinte": "7226827724e2821d",
    "textes": [
     "09eb784bc8f4cd0b",
     "a2f39ba9aa09cd00",
@@ -451,7 +471,7 @@
    "lundi": "2026-11-02",
    "synthese": {
     "titre": "Mise à jour des référentiels AAP AAC MEDATU pour le M10",
-    "resume": "L'ATIH met à jour les référentiels AAP AAC MEDATU pour la période du M10. Ces documents concernent les médicaments en AAP, AAC et CPC, incluant les phases ATU et Post ATU. Ils sont disponibles au format CSV et XLSX pour faciliter leur intégration dans les processus de codage. L'action consiste à télécharger les référentiels mis à jour au format CSV ou XLSX.",
+    "resume": "L'ATIH publie une mise à jour des référentiels AAP AAC MEDATU pour la période du M10.",
     "points_cles": [
      {
       "texte": "Mise à jour des référentiels AAP AAC MEDATU pour le M10",
@@ -466,7 +486,7 @@
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "f8e077976996399e",
+   "empreinte": "d1383c4c1f7f6030",
    "textes": [
     "9f1866e4d4173648"
    ],
@@ -516,7 +536,28 @@
    "champs": [],
    "id": "4e268d9ddacf64a5",
    "ajoute_le": "2026-12-29",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Nouveaux modèles pour les prévisions budgétaires des établissements de santé",
+    "resume": "Un nouvel arrêté du 21 décembre 2026 définit les modèles de présentation des états de prévisions de recettes et dépenses ainsi que des décisions modificatives. Il remplace l'arrêté du 16 décembre 2025 et s'applique à compter de l'exercice budgétaire 2027.",
+    "points_cles": [
+     "Abrogation de l'arrêté du 16 décembre 2025",
+     "Fixation des modèles pour les prévisions et décisions modificatives",
+     "Application effective au titre 2027"
+    ],
+    "champs": [],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une mise à jour administrative des formats de reporting budgétaire sans impact direct sur les règles de codage, de facturation ou de contrôle des séjours.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 6,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -524,10 +565,43 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364901",
    "date": "2026-12-29",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "SMR"
+   ],
    "id": "2f1569aa5b1e0547",
    "ajoute_le": "2026-12-29",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Inscription de Nexviadyme sur la liste des spécialités pharmaceutiques facturables en sus",
+    "resume": "Un arrêté du 22 décembre 2026 inscrit la spécialité NEXVIADYME à la liste des médicaments remboursables en sus des prestations d'hospitalisation. Cette mesure concerne spécifiquement le traitement enzymatique substitutif des formes infantiles de la maladie de Pompe. L'entrée en vigueur de cette modification est prévue au 15 février 2027.",
+    "points_cles": [
+     "Inscription de NEXVIADYME (UCD 3400890016223) sur la liste des spécialités pharmaceutiques",
+     "Prise en charge limitée à l'indication thérapeutique du déficit en α-glucosidase acide",
+     "Entrée en vigueur effective le 15 février 2027"
+    ],
+    "champs": [
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Cette information met à jour la nomenclature des produits facturables en sus de l'hospitalisation, impactant les référentiels de facturation.",
+    "dates": [
+     {
+      "date": "2027-02-15",
+      "objet": "Entrée en vigueur de la nouvelle inscription dans la liste des spécialités facturables"
+     }
+    ],
+    "actions": [
+     "Mettre à jour les référentiels de facturation pour inclure le code UCD 3400890016223 (NEXVIADYME)",
+     "Intégrer la nouvelle spécialité dans les nomenclatures internes du logiciel de facturation"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 2
+    }
+   }
   },
   {
    "source": "Journal officiel",
