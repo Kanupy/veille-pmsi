@@ -1,13 +1,13 @@
 {
- "maj": "2026-12-31T00:14:52+00:00",
+ "maj": "2026-12-31T05:58:58+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-30T13:13:01+00:00"
+   "derniere_reussite": "2026-12-31T05:58:57+00:00"
   }
  },
  "semaines": [
@@ -79,13 +79,16 @@
    },
    "empreinte": "7bd7d98de485682b",
    "textes": [
+    "28c47714aee6c09d",
+    "265d9996febe75eb",
+    "0e48ad91b984e458",
     "f07ca6f509ee6e86",
     "a22eaac5ea7a44a2",
     "9eaaa19ad26f2cb2",
     "4e268d9ddacf64a5",
     "2f1569aa5b1e0547"
    ],
-   "en_attente": 0
+   "en_attente": 3
   },
   {
    "lundi": "2026-12-21",
@@ -544,6 +547,39 @@
   }
  ],
  "articles": [
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 29 décembre 2026 modifiant la liste des spécialités pharmaceutiques prises en charge en sus des prestations d'hospitalisation mentionnée à l'article L. 162-23-6 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401941",
+   "date": "2026-12-31",
+   "extrait": "",
+   "champs": [],
+   "id": "28c47714aee6c09d",
+   "ajoute_le": "2026-12-31",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "Arrêté du 29 décembre 2026 modifiant l'arrêté du 28 décembre 2026 fixant pour l'année 2026 le montant des crédits à verser aux établissements de santé au titre de l'article L. 162-22-3-2 du code de la sécurité sociale",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401954",
+   "date": "2026-12-31",
+   "extrait": "",
+   "champs": [],
+   "id": "265d9996febe75eb",
+   "ajoute_le": "2026-12-31",
+   "synthese": null
+  },
+  {
+   "source": "Journal officiel",
+   "titre": "LOI n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027 (1)",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
+   "date": "2026-12-31",
+   "extrait": "",
+   "champs": [],
+   "id": "0e48ad91b984e458",
+   "ajoute_le": "2026-12-31",
+   "synthese": null
+  },
   {
    "source": "Journal officiel",
    "titre": "Arrêté du 23 décembre 2026 relatif aux modalités de financement mentionnées à l'article L. 162-22-5-1, à l'article L. 162-22-5-3 et aux 3° et 4° de l'article L. 162-22-8-2 du code de la sécurité sociale",
