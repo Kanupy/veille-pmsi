@@ -23,6 +23,9 @@
   --faible: light-dark(#7a8793, #6f7f8c);
   font: 16px/1.6 "Figtree", "Segoe UI", system-ui, sans-serif;
 }
+/* Choix du lecteur (theme.js) : il l'emporte sur le réglage de l'appareil. */
+:root[data-theme=clair] { color-scheme: light; }
+:root[data-theme=sombre] { color-scheme: dark; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0 auto; max-width: 1240px; padding: 0 clamp(16px, 4vw, 40px); background: var(--fond); color: var(--encre); }
@@ -46,8 +49,17 @@ h1 { display: flex; align-items: center; gap: .3em; }
 h1 .logo { width: 1.25em; height: 1.25em; flex: none; margin-left: -.18em; }
 .entete .sous-titre { grid-column: 1; max-width: 60ch; color: var(--sur-bande-discret); font-size: 1.0625rem; }
 .entete #maj { grid-column: 1; color: var(--sur-bande-discret); font-size: .875rem; }
-.entete .rss { grid-column: 2; grid-row: 1; align-self: start; color: var(--sur-bande); }
+.entete .rss { grid-column: 2; grid-row: 1; align-self: start; justify-self: end; color: var(--sur-bande); }
 .entete :focus-visible { outline-color: var(--sur-bande); }
+
+/* Clair / sombre : mêmes pastilles que les filtres, aux couleurs du bandeau. */
+.theme { grid-column: 2; grid-row: 2 / span 2; align-self: end; }
+.theme legend { color: var(--sur-bande-discret); }
+.theme .choix { flex-wrap: nowrap; }
+.theme .choix span { color: var(--sur-bande); background: transparent; border-color: var(--sur-bande-discret); }
+.theme .choix label:hover span { border-color: var(--sur-bande); }
+.theme .choix input:checked + span { color: #1b3a57; background: var(--sur-bande); border-color: var(--sur-bande); }
+.theme .choix input:focus-visible + span { outline-color: var(--sur-bande); }
 
 .alerte { margin-top: 24px; padding: 12px 16px; border-left: 4px solid var(--fort); background: var(--plan); color: var(--encre); }
 
@@ -62,6 +74,7 @@ input[type=search], select, button, .choix span {
 }
 input[type=search], select { width: 100%; }
 input[type=search] { background: var(--plan); border-color: transparent; }
+input[type=search]::placeholder { color: var(--discret); opacity: 1; }
 input[type=search]:focus { background: var(--fond); border-color: var(--accent); }
 select:disabled { opacity: .55; }
 button { cursor: pointer; color: var(--accent); }
@@ -168,6 +181,7 @@ footer, noscript { display: block; padding: 20px 0 40px; border-top: 1px solid v
 
 @media (max-width: 860px) {
   .entete { padding: 28px 0 24px; }
+  .theme { grid-column: 1 / -1; grid-row: auto; }
   .corps { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 20px; }
   aside { order: 0; position: static; max-height: none; }
   .semaine { padding-left: 16px; }
@@ -178,4 +192,5 @@ footer, noscript { display: block; padding: 20px 0 40px; border-top: 1px solid v
 @media (forced-colors: active) {
   .semaine, .texte { border-left: 4px solid CanvasText; }
   .infos .nouveau { border: 1px solid CanvasText; }
+  .choix input:checked + span { forced-color-adjust: none; color: HighlightText; background: Highlight; border-color: Highlight; }
 }
