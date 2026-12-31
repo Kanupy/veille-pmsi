@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T13:13:01+00:00",
+ "maj": "2026-12-31T00:14:52+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -39,30 +39,45 @@
   {
    "lundi": "2026-12-28",
    "synthese": {
-    "titre": "Nouveaux modèles budgétaires et ajout Nexviadyme",
-    "resume": "La spécialité NEXVIADYME est officiellement inscrite sur la liste des médicaments facturables en sus, spécifiquement pour le traitement enzymatique substitutif des formes infantiles de la maladie de Pompe. Il conviendra d'adapter les outils internes et les référentiels pour intégrer ces nouvelles données avant le 15 février 2027.",
+    "titre": "Financement urgence 2027 et nouveaux forfaits SEQ/EPI",
+    "resume": "La semaine est marquée par l'entrée en vigueur d'un arrêté fixant les modalités de financement des activités d'urgence pour 2027, conditionné à l'atteinte de seuils de qualité stricts. Enfin, une modification majeure touche la nomenclature avec l'introduction de nouveaux forfaits SEQ et EPI ainsi que des suppléments spécifiques pour la facturation.",
     "points_cles": [
      {
-      "texte": "Un nouvel arrêté définit les modèles de présentation des états de prévisions de recettes et dépenses, remplaçant l'arrêté du 16 décembre 2025.",
+      "texte": "L'arrêté du 23 décembre 2026 définit la répartition de la dotation complémentaire de 88,5 millions d'euros pour 2027, conditionnée par l'atteinte de seuils sur cinq indicateurs et le taux de renseignement des variables.",
+      "textes": [
+       "f07ca6f509ee6e86"
+      ]
+     },
+     {
+      "texte": "L'arrêté du 28 décembre 2026 modifie la classification des prestations d'hospitalisation en introduisant les nouveaux forfaits SEQ et EPI tout en abrogeant l'article 6 de l'arrêté du 4 décembre 2023.",
+      "textes": [
+       "9eaaa19ad26f2cb2"
+      ]
+     },
+     {
+      "texte": "Un nouvel arrêté du 21 décembre 2026 remplace le précédent pour définir les modèles de présentation des états de prévisions budgétaires applicables à l'exercice 2027.",
       "textes": [
        "4e268d9ddacf64a5"
       ]
      },
      {
-      "texte": "La spécialité NEXVIADYME est ajoutée à la liste des médicaments remboursables en sus des prestations d'hospitalisation.",
+      "texte": "L'arrêté du 28 décembre 2026 fixe le montant global des crédits d'activité hospitalière pour 2026, soit 162 millions d'euros, répartis par région et type d'établissement.",
       "textes": [
-       "2f1569aa5b1e0547"
+       "a22eaac5ea7a44a2"
       ]
      }
     ],
     "actions": [
+     "Surveiller la progression des résultats sur les indicateurs a, c et d par rapport à l'avant dernière année.",
+     "Analyser les écarts aux seuils fixés pour les indicateurs b, d et e afin de maximiser la valorisation financière.",
+     "Mettre à jour les référentiels de facturation pour intégrer les nouveaux codes SEQ, EPI et les suppléments SDR, SDT, DTP",
      "Mettre à jour les référentiels de facturation pour inclure le code UCD 3400890016223 (NEXVIADYME)",
      "Intégrer la nouvelle spécialité dans les nomenclatures internes du logiciel de facturation"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "9b8ca26df82f7d75",
+   "empreinte": "7bd7d98de485682b",
    "textes": [
     "f07ca6f509ee6e86",
     "a22eaac5ea7a44a2",
@@ -70,7 +85,7 @@
     "4e268d9ddacf64a5",
     "2f1569aa5b1e0547"
    ],
-   "en_attente": 3
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-21",
@@ -535,10 +550,39 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378665",
    "date": "2026-12-30",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "f07ca6f509ee6e86",
    "ajoute_le": "2026-12-30",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Arrêté fixant les modalités de financement des activités d'urgence pour 2027",
+    "resume": "L'arrêté du 23 décembre 2026 définit la répartition de la dotation complémentaire de 88,5 millions d'euros allouée aux établissements pour l'année 2027. Le financement est conditionné par l'atteinte de seuils de qualité sur cinq indicateurs spécifiques liés au recueil des données (diagnostic principal, discontinuités), à la disponibilité du SMUR et à la prise en charge des patients âgés. La rémunération dépend de la progression des résultats ou de l'écart à un seuil national, sous réserve du respect de conditions d'éligibilité strictes concernant le taux de renseignement des variables (80 %).",
+    "points_cles": [
+     "Dotation nationale de 88,5 millions d'euros répartie entre structure d'urgence et SMUR pour 2027.",
+     "Cinq indicateurs de qualité conditionnent la rémunération : exploitabilité du diagnostic, discontinuités, heures SMUR, durée séjour >75 ans, hospitalisation courte durée >75 ans.",
+     "Conditions d'éligibilité à la valorisation : 80 % des variables du résumé de passage aux urgences doivent être renseignées.",
+     "Seuils de haute qualité et règles de progression définis pour chaque indicateur déterminent le gain théorique et la rémunération intermédiaire."
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet arrêté modifie directement les recettes des établissements via un nouveau système de financement à la qualité pour l'année 2027.",
+    "dates": [],
+    "actions": [
+     "Surveiller la progression des résultats sur les indicateurs a, c et d par rapport à l'avant dernière année.",
+     "Analyser les écarts aux seuils fixés pour les indicateurs b, d et e afin de maximiser la valorisation financière."
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 1
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -546,10 +590,42 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378852",
    "date": "2026-12-30",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR",
+    "HAD",
+    "Psychiatrie"
+   ],
    "id": "a22eaac5ea7a44a2",
    "ajoute_le": "2026-12-30",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Fixation des crédits d'activité hospitalière pour l'année 2026",
+    "resume": "L'arrêté du 28 décembre 2026 fixe le montant global des crédits à verser aux établissements de santé au titre de l'article L. 162-22-3-2 du code de la sécurité sociale pour l'année 2026, soit 162 millions d'euros. Ces fonds sont répartis par région et entre les différents types d'établissements (a, b, c et d). Le versement aux établissements civils intervient le 20 du mois suivant la notification de l'arrêté.",
+    "points_cles": [
+     "Montant global des crédits fixé à 162 millions d'euros pour 2026",
+     "Répartition régionale détaillée des fonds alloués",
+     "Échéance de versement fixée au 20 du mois suivant la notification",
+     "Crédit spécifique de 392 585 euros pour le service de santé des armées"
+    ],
+    "champs": [
+     "MCO",
+     "SMR",
+     "HAD",
+     "Psychiatrie"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet arrêté définit les recettes globales disponibles pour l'activité hospitalière de l'année 2026, impactant directement la trésorerie des établissements.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -564,7 +640,34 @@
    ],
    "id": "9eaaa19ad26f2cb2",
    "ajoute_le": "2026-12-30",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Modification des forfaits SEQ, EPI et introduction de suppléments SDR, SDT, DTP",
+    "resume": "L'arrêté du 28 décembre 2026 modifie la classification et la prise en charge des prestations d'hospitalisation pour les activités médicales et de réadaptation. Il introduit de nouveaux forfaits (SEQ, EPI) et abroge l'article 6 de l'arrêté du 4 décembre 2023. Des suppléments spécifiques (SDR, SDT, DTP) sont désormais codifiés pour la facturation en sus des forfaits principaux.",
+    "points_cles": [
+     "Abrogation de l'article 6 de l'arrêté du 4 décembre 2023 relatif aux forfaits de dialyse péritonéale à domicile",
+     "Introduction des nouveaux forfaits SEQ (séquence) et EPI (épisode) dans la nomenclature",
+     "Création de suppléments facturables : SDR (repli hospitalisation), SDT (transition technique), DTP (tierce personne)",
+     "Règles de cumul et d'exclusion précisées entre les nouveaux forfaits et les GHS existants"
+    ],
+    "champs": [
+     "MCO",
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "forte",
+    "justification": "Cet arrêté redéfinit la structure tarifaire (forfaits SEQ/EPI) et ajoute de nouvelles lignes de facturation (suppléments), impactant directement le recueil, le codage et les recettes.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les référentiels de facturation pour intégrer les nouveaux codes SEQ, EPI et les suppléments SDR, SDT, DTP"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 11,
+     "retirees": 2
+    }
+   }
   },
   {
    "source": "Journal officiel",
