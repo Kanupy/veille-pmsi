@@ -4,8 +4,8 @@
 (() => {
   const CLE = "veille-pmsi.theme", MODES = ["clair", "sombre"];
   const appliquer = (mode) => {
-    if (MODES.includes(mode)) document.documentElement.dataset.theme = mode;
-    else delete document.documentElement.dataset.theme;
+    // Posé directement sur la page : le choix agit même si le navigateur a gardé une ancienne feuille de style.
+    document.documentElement.style.colorScheme = { clair: "light", sombre: "dark" }[mode] ?? "";
   };
   let choix = null;
   try { choix = localStorage.getItem(CLE); } catch { /* stockage refusé */ }

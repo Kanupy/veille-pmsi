@@ -66,6 +66,12 @@ jobs:
           elif [ -n "$numero" ]; then
             gh issue close "$numero" --comment "Toutes les sources répondent de nouveau."
           fi
+      # Une adresse par version : le navigateur ne mélange pas la nouvelle page et d'anciens fichiers gardés en cache.
+      - name: Dater les fichiers du site
+        run: |
+          version=$(git rev-parse --short HEAD)
+          sed -i -E "s/(href|src)=\"(style\.css|theme\.js|app\.js)\"/\1=\"\2?v=$version\"/" site/index.html
+          test "$(grep -c "?v=$version" site/index.html)" = 3
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
