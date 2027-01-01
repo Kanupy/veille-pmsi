@@ -1,13 +1,13 @@
 {
- "maj": "2027-01-01T00:48:15+00:00",
+ "maj": "2027-01-01T06:01:15+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   },
   "Journal officiel": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   },
   "Assurance Maladie": {
    "ok": false,
@@ -16,23 +16,23 @@
   },
   "HAS": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   },
   "FHF": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   },
   "FHP": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   },
   "BO Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   },
   "Ministère de la Santé": {
    "ok": true,
-   "derniere_reussite": "2026-12-31T13:11:02+00:00"
+   "derniere_reussite": "2027-01-01T06:01:15+00:00"
   }
  },
  "semaines": [
@@ -159,9 +159,10 @@
     "c6253dbec49a5257",
     "6ca5bf9986ea0ab5",
     "addfcda1c9d983a3",
+    "6d21e2f39263e36f",
     "4682ee6a181f70ae"
    ],
-   "en_attente": 0
+   "en_attente": 1
   },
   {
    "lundi": "2026-12-14",
@@ -223,23 +224,37 @@
     "cde9164434a22baf",
     "5d8739cfd9c62c7a",
     "597dd402237bcca1",
+    "fd6f73014ea3a527",
+    "f7f635a493b5e723",
     "f7c88083531a9400",
     "f59513454b2ace1f",
+    "ee729af86e2580c1",
     "ea2ee6b788d21ab6",
     "e9f256b920b326ea",
+    "e920a6a2fc6a983b",
     "e678f9b1a9d3af50",
     "e3b4a8ede65c2632",
     "e295ec3d45544761",
+    "e1e43c7d731ea656",
+    "bd86a97f86fb9ddb",
+    "b6725b0576ad73b0",
     "ad7e20ae2a09776a",
     "a6b41aeef8840520",
+    "9de0965b440bb8d0",
     "9d3753a2875a69cf",
+    "8219895add041ec4",
     "7b613409e98a9e8b",
+    "745941eb392615a2",
     "6d89cd0f90ecbc9f",
     "69784d7b1377f35c",
+    "5d874f1395ae2e0b",
     "5bd37c28bec2dbed",
     "583a8370a7d2971b",
+    "55956c5a498fd66f",
     "4f76bbd838f95a77",
     "3a97e0a4acc64e0f",
+    "29cbf232a251669d",
+    "172678405e3924ad",
     "b6df58d359bd1a54",
     "686c72cdd41cdbbc",
     "2cff43a1bd6fdb1f",
@@ -251,7 +266,7 @@
     "693cef3b9fdce017",
     "46231e61710d5172"
    ],
-   "en_attente": 0
+   "en_attente": 14
   },
   {
    "lundi": "2026-12-07",
@@ -306,11 +321,15 @@
    },
    "empreinte": "d790fa946b2eb9ed",
    "textes": [
+    "f5c3def0e4eb24ad",
     "e33f94be9cef50cd",
     "b18194b91f35c010",
     "af3b80e14fd8ef25",
+    "9d24fa0a8b050ef9",
     "984efb1ced7c00ce",
+    "93adbcb92323684c",
     "0f2f3ed0ba160705",
+    "0505f55e92045893",
     "f41b9bc09f469480",
     "d69813d3103010c3",
     "43a2eb029a60d9b1",
@@ -324,10 +343,11 @@
     "549aa88342835746",
     "4f06effcc935d6ac",
     "3bab5f680a21d40f",
+    "2acd45ff65cb7e82",
     "087b7f3689cd882d",
     "f90241c5add95c51"
    ],
-   "en_attente": 0
+   "en_attente": 5
   },
   {
    "lundi": "2026-11-30",
@@ -489,9 +509,10 @@
    "textes": [
     "f207eec119b6e15c",
     "a6a82c7a08dd78f9",
-    "c0b489a3f96faa36"
+    "c0b489a3f96faa36",
+    "31ec0f7a0d70aca9"
    ],
-   "en_attente": 0
+   "en_attente": 1
   },
   {
    "lundi": "2026-11-02",
@@ -1198,6 +1219,19 @@
   {
    "source": "HAS",
    "titre": "Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie",
+   "url": "https://has-sante.fr/jcms/p_4641984/fr/avis-n2026-0091/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-de-sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie",
+   "date": "2026-12-21",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la…",
+   "champs": [
+    "Psychiatrie"
+   ],
+   "id": "6d21e2f39263e36f",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0091/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la pharmacogénétique des traitements de psychiatrie et de neurologie",
    "url": "https://www.has-sante.fr/jcms/p_4641984/fr/avis-n2026-0091/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-de-sequencage-haut-debit-cible-des-panels-de-genes-impliques-dans-la-pharmacogenetique-des-traitements-de-psychiatrie-et-de-neurologie",
    "date": "2026-12-21",
    "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé des panels de gènes impliqués dans la…",
@@ -1426,6 +1460,28 @@
   },
   {
    "source": "HAS",
+   "titre": "Avis n°2026.0077/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, du traitement d’un sinus pilonidal périnéo-fessier par excision d’une ou plusieurs fossettes cutanées, puis curetage et sclérose du ou des kystes sous-jacents, avec ou sans procédé physique (laser ou autre)",
+   "url": "https://has-sante.fr/jcms/p_4640836/fr/avis-n2026-0077/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-traitement-d-un-sinus-pilonidal-perineo-fessier-par-excision-d-une-ou-plusieurs-fossettes-cutanees-puis-curetage-et-sclerose-du-ou-des-kystes-sous-jacents-avec-ou-sans-procede-physique-laser-ou-autre",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, du traitement d’un sinus pilonidal périnéo-fessier par excision d’une ou plusieurs fossettes…",
+   "champs": [],
+   "id": "fd6f73014ea3a527",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0074/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’interruption par résection entre deux ligatures du trajet d'une fistule anale par un abord inter-sphinctérien (LIFT)",
+   "url": "https://has-sante.fr/jcms/p_4640744/fr/avis-n2026-0074/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-interruption-par-resection-entre-deux-ligatures-du-trajet-d-une-fistule-anale-par-un-abord-inter-sphincterien-lift",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’interruption par résection entre deux ligatures du trajet d'une fistule anale par un abord…",
+   "champs": [],
+   "id": "f7f635a493b5e723",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
    "titre": "Avis n°2026.0083/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
    "url": "https://www.has-sante.fr/jcms/p_4640951/fr/avis-n2026-0083/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale",
    "date": "2026-12-18",
@@ -1498,6 +1554,17 @@
      "retirees": 0
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0079/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’injection sous-fissuraire de l'anus",
+   "url": "https://has-sante.fr/jcms/p_4640990/fr/avis-n2026-0079/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-injection-sous-fissuraire-de-l-anus",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’injection sous-fissuraire de l'anus",
+   "champs": [],
+   "id": "ee729af86e2580c1",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -1573,6 +1640,17 @@
      "retirees": 2
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0076/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle postérieure de la musculeuse par voie anale",
+   "url": "https://has-sante.fr/jcms/p_4640796/fr/avis-n2026-0076/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-posterieure-de-la-musculeuse-par-voie-anale",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la résection de la muqueuse rectale avec plicature hémicirconférentielle postérieure de la…",
+   "champs": [],
+   "id": "e920a6a2fc6a983b",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "HAS",
@@ -1692,6 +1770,39 @@
   },
   {
    "source": "HAS",
+   "titre": "Avis n°2026.0092/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la chirurgie d’exérèse d’une hernie discale lombaire par endoscopie",
+   "url": "https://has-sante.fr/jcms/p_4641596/fr/avis-n2026-0092/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-chirurgie-d-exerese-d-une-hernie-discale-lombaire-par-endoscopie",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la chirurgie d’exérèse d’une hernie discale lombaire par endoscopie",
+   "champs": [],
+   "id": "e1e43c7d731ea656",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0078/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la thermoablation hémorroïdaire par radiofréquence ou laser",
+   "url": "https://has-sante.fr/jcms/p_4640863/fr/avis-n2026-0078/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-thermoablation-hemorroidaire-par-radiofrequence-ou-laser",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la thermoablation hémorroïdaire par radiofréquence ou laser",
+   "champs": [],
+   "id": "bd86a97f86fb9ddb",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0075/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’obturation d’un trajet de fistule anale sans destruction de sa paroi, par injection (instillation) locale dans le trajet d’un agent physique ou biologique",
+   "url": "https://has-sante.fr/jcms/p_4640775/fr/avis-n2026-0075/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-obturation-d-un-trajet-de-fistule-anale-sans-destruction-de-sa-paroi-par-injection-instillation-locale-dans-le-trajet-d-un-agent-physique-ou-biologique",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’obturation d’un trajet de fistule anale sans destruction de sa paroi, par injection…",
+   "champs": [],
+   "id": "b6725b0576ad73b0",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
    "titre": "Avis n°2026.0076/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle postérieure de la musculeuse par voie anale",
    "url": "https://www.has-sante.fr/jcms/p_4640796/fr/avis-n2026-0076/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-posterieure-de-la-musculeuse-par-voie-anale",
    "date": "2026-12-18",
@@ -1766,6 +1877,17 @@
   },
   {
    "source": "HAS",
+   "titre": "Avis n°2026.0082/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus",
+   "url": "https://has-sante.fr/jcms/p_4641024/fr/avis-n2026-0082/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-pre-anale-et-retro-anale-des-muscles-elevateurs-de-l-anus",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la myorraphie pré-anale et rétro-anale des muscles élévateurs de l'anus",
+   "champs": [],
+   "id": "9de0965b440bb8d0",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
    "titre": "Avis n°2026.0086/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des tumeurs kystiques pancréatiques",
    "url": "https://www.has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques",
    "date": "2026-12-18",
@@ -1804,6 +1926,17 @@
   },
   {
    "source": "HAS",
+   "titre": "Avis n°2026.0086/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des tumeurs kystiques pancréatiques",
+   "url": "https://has-sante.fr/jcms/p_4641063/fr/avis-n2026-0086/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-d-endomicroscopie-confocale-par-aiguille-de-ponction-pour-la-caracterisation-des-tumeurs-kystiques-pancreatiques",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte d’endomicroscopie confocale par aiguille de ponction pour la caractérisation des…",
+   "champs": [],
+   "id": "8219895add041ec4",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
    "titre": "Avis n°2026.0079/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’injection sous-fissuraire de l'anus",
    "url": "https://www.has-sante.fr/jcms/p_4640990/fr/avis-n2026-0079/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-injection-sous-fissuraire-de-l-anus",
    "date": "2026-12-18",
@@ -1838,6 +1971,17 @@
      "retirees": 2
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0081/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la musculeuse par voie anale, avec anoplastie muqueuse postérieure",
+   "url": "https://has-sante.fr/jcms/p_4641036/fr/avis-n2026-0081/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-anterieure-de-la-musculeuse-par-voie-anale-avec-anoplastie-muqueuse-posterieure",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la…",
+   "champs": [],
+   "id": "745941eb392615a2",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "HAS",
@@ -1915,6 +2059,17 @@
   },
   {
    "source": "HAS",
+   "titre": "Avis n°2026.0083/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
+   "url": "https://has-sante.fr/jcms/p_4640951/fr/avis-n2026-0083/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-examen-de-l-anus-et-du-rectum-sous-anesthesie-locoregionale-par-voie-anale",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’examen de l’anus et du rectum sous anesthésie locorégionale par voie anale",
+   "champs": [],
+   "id": "5d874f1395ae2e0b",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
    "titre": "Avis n°2026.0081/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la résection de la muqueuse rectale avec plicature hémicirconférentielle antérieure de la musculeuse par voie anale, avec anoplastie muqueuse postérieure",
    "url": "https://www.has-sante.fr/jcms/p_4641036/fr/avis-n2026-0081/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-resection-de-la-muqueuse-rectale-avec-plicature-hemicirconferentielle-anterieure-de-la-musculeuse-par-voie-anale-avec-anoplastie-muqueuse-posterieure",
    "date": "2026-12-18",
@@ -1987,6 +2142,17 @@
      "retirees": 0
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0089/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’anuscopie haute résolution",
+   "url": "https://has-sante.fr/jcms/p_4640702/fr/avis-n2026-0089/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-anuscopie-haute-resolution",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’anuscopie haute résolution",
+   "champs": [],
+   "id": "55956c5a498fd66f",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -2065,6 +2231,28 @@
      "retirees": 2
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0088/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, du recouvrement ou élargissement du canal anal par abaissement d’un lambeau muqueux rectal (anoplastie muqueuse)",
+   "url": "https://has-sante.fr/jcms/p_4640687/fr/avis-n2026-0088/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-du-recouvrement-ou-elargissement-du-canal-anal-par-abaissement-d-un-lambeau-muqueux-rectal-anoplastie-muqueuse",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, du recouvrement ou élargissement du canal anal par abaissement d’un lambeau muqueux rectal…",
+   "champs": [],
+   "id": "29cbf232a251669d",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0080/AC/SEAP du 17 décembre 2026 du collège de la HAS relatif à la désinscription de la LAP mentionnée à l’article L. 162-1-7 du CSS, de la myorraphie rétro-anale des muscles élévateurs de l'anus",
+   "url": "https://has-sante.fr/jcms/p_4641006/fr/avis-n2026-0080/ac/seap-du-17-decembre-2026-du-college-de-la-has-relatif-a-la-desinscription-de-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-la-myorraphie-retro-anale-des-muscles-elevateurs-de-l-anus",
+   "date": "2026-12-18",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à la désinscription de la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de la myorraphie rétro-anale des muscles élévateurs de l'anus",
+   "champs": [],
+   "id": "172678405e3924ad",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -2877,6 +3065,17 @@
   {
    "source": "HAS",
    "titre": "Avis n°2026.0073/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, des actes d’amplification des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes",
+   "url": "https://has-sante.fr/jcms/p_4633235/fr/avis-n2026-0073/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-des-actes-d-amplification-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes",
+   "date": "2026-12-11",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, des actes d’amplification des acides nucléiques (TAAN) dans la prise en charge médicale des…",
+   "champs": [],
+   "id": "f5c3def0e4eb24ad",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0073/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, des actes d’amplification des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes",
    "url": "https://www.has-sante.fr/jcms/p_4633235/fr/avis-n2026-0073/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-des-actes-d-amplification-des-acides-nucleiques-taan-dans-la-prise-en-charge-medicale-des-personnes-migrantes",
    "date": "2026-12-11",
    "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, des actes d’amplification des acides nucléiques (TAAN) dans la prise en charge médicale des…",
@@ -3003,6 +3202,17 @@
   {
    "source": "HAS",
    "titre": "Décision n°2026.0240/DC/MD du 10 décembre 2026 du collège de la Haute Autorité de santé approuvant le projet de convention de coopération 2027 entre la Haute Autorité de santé et l’Agence technique de l’information sur l’hospitalisation",
+   "url": "https://has-sante.fr/jcms/p_4633250/fr/decision-n2026-0240/dc/md-du-10-decembre-2026-du-college-de-la-haute-autorite-de-sante-approuvant-le-projet-de-convention-de-cooperation-2027-entre-la-haute-autorite-de-sante-et-l-agence-technique-de-l-information-sur-l-hospitalisation",
+   "date": "2026-12-11",
+   "extrait": "",
+   "champs": [],
+   "id": "9d24fa0a8b050ef9",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
+   "source": "HAS",
+   "titre": "Décision n°2026.0240/DC/MD du 10 décembre 2026 du collège de la Haute Autorité de santé approuvant le projet de convention de coopération 2027 entre la Haute Autorité de santé et l’Agence technique de l’information sur l’hospitalisation",
    "url": "https://www.has-sante.fr/jcms/p_4633250/fr/decision-n2026-0240/dc/md-du-10-decembre-2026-du-college-de-la-haute-autorite-de-sante-approuvant-le-projet-de-convention-de-cooperation-2027-entre-la-haute-autorite-de-sante-et-l-agence-technique-de-l-information-sur-l-hospitalisation",
    "date": "2026-12-11",
    "extrait": "",
@@ -3031,6 +3241,17 @@
      "retirees": 1
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0072/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la fluorocholine couplée à une tomodensitométrie (TDM) sans injection de produit de contraste iodé",
+   "url": "https://has-sante.fr/jcms/p_4633219/fr/avis-n2026-0072/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-tomographie-par-emission-de-positons-tep-des-glandes-parathyroides-a-la-fluorocholine-couplee-a-une-tomodensitometrie-tdm-sans-injection-de-produit-de-contraste-iode",
+   "date": "2026-12-11",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de tomographie par émission de positons (TEP) des glandes parathyroïdes à la…",
+   "champs": [],
+   "id": "93adbcb92323684c",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "HAS",
@@ -3071,6 +3292,17 @@
      "retirees": 1
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0071/AC/SEAP du 10 décembre 2026 du collège de la HAS relatif à l’inscription sur la LAP mentionnée à l’article L. 162-1-7 du CSS, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez les apparentés lors du diagnostic de maladies rares",
+   "url": "https://has-sante.fr/jcms/p_4633202/fr/avis-n2026-0071/ac/seap-du-10-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-lap-mentionnee-a-l-article-l-162-1-7-du-css-de-l-acte-de-sequencage-par-methode-de-sanger-en-genetique-constitutionnelle-post-natale-chez-les-apparentes-lors-du-diagnostic-de-maladies-rares",
+   "date": "2026-12-11",
+   "extrait": "Le document ci-dessous est l'avis du Collège de la Haute Autorité de santé relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage par méthode de Sanger en génétique constitutionnelle post-natale chez…",
+   "champs": [],
+   "id": "0505f55e92045893",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "ATIH",
@@ -5223,6 +5455,17 @@
    }
   },
   {
+   "source": "HAS",
+   "titre": "Avis n°2026.0069/AC/SEAP du 3 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs, et anti-infectieux",
+   "url": "https://has-sante.fr/jcms/p_4630234/fr/avis-n2026-0069/ac/seap-du-3-decembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-du-sequencage-haut-debit-cible-des-panels-de-genes-en-pharmacogenetique-des-traitements-des-immunomodulateurs-immunosuppresseurs-et-anti-infectieux",
+   "date": "2026-12-08",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des…",
+   "champs": [],
+   "id": "2acd45ff65cb7e82",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
+  },
+  {
    "source": "ATIH",
    "titre": "Médicament en AAP, AAC et CPC (Ex ATU et Post ATU) : Mise à jour des référentiels AAP AAC MEDATU",
    "url": "https://www.atih.sante.fr/recueillir-les-donnees/guides-et-documentations/medicament-en-aap-aac-et-cpc-ex-atu-et-post-atu#section-mise-en-ligne-du-08-12-26-mise-a-jour-des-referentiels-aap-aac-medatu",
@@ -6188,6 +6431,17 @@
      "retirees": 2
     }
    }
+  },
+  {
+   "source": "HAS",
+   "titre": "Avis n°2026.0064/AC/SEAP du 12 novembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les gammapathies monoclonales",
+   "url": "https://has-sante.fr/jcms/p_4611911/fr/avis-n2026-0064/ac/seap-du-12-novembre-2026-du-college-de-la-has-relatif-a-l-inscription-sur-la-liste-des-actes-et-prestations-mentionnee-a-l-article-l-162-1-7-du-code-de-la-securite-sociale-de-l-acte-relatif-au-dosage-serique-des-chaines-legeres-libres-kappa-et-lambda-dans-les-gammapathies-monoclonales",
+   "date": "2026-11-18",
+   "extrait": "Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte relatif au dosage sérique des chaînes légères libres kappa et lambda dans les…",
+   "champs": [],
+   "id": "31ec0f7a0d70aca9",
+   "ajoute_le": "2027-01-01",
+   "synthese": null
   },
   {
    "source": "ATIH",
