@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T13:11:03+00:00",
+ "maj": "2027-01-01T00:48:15+00:00",
  "sources": {
   "ATIH": {
    "ok": true,
@@ -39,31 +39,37 @@
   {
    "lundi": "2026-12-28",
    "synthese": {
-    "titre": "Financement urgence 2027 et nouveaux forfaits SEQ/EPI",
-    "resume": "La semaine est marquée par l'entrée en vigueur d'un arrêté fixant les modalités de financement des activités d'urgence pour 2027, conditionné à l'atteinte de seuils de qualité stricts. Enfin, une modification majeure touche la nomenclature avec l'introduction de nouveaux forfaits SEQ et EPI ainsi que des suppléments spécifiques pour la facturation.",
+    "titre": "Financement urgence 2027 : nouveaux seuils et forfaits SEQ/EPI",
+    "resume": "La semaine est marquée par la publication de l'arrêté fixant les modalités de financement des activités d'urgence pour 2027, conditionné à l'atteinte de seuils de qualité stricts. Parallèlement, les crédits d'activité hospitalière pour 2026 sont confirmés avec une rectification des montants par région. L'ATIH modifie également la nomenclature en introduisant de nouveaux forfaits (SEQ, EPI) et suppléments (SDR, SDT, DTP).",
     "points_cles": [
      {
-      "texte": "L'arrêté du 23 décembre 2026 définit la répartition de la dotation complémentaire de 88,5 millions d'euros pour 2027, conditionnée par l'atteinte de seuils sur cinq indicateurs et le taux de renseignement des variables.",
-      "textes": [
-       "f07ca6f509ee6e86"
-      ]
-     },
-     {
-      "texte": "L'arrêté du 28 décembre 2026 modifie la classification des prestations d'hospitalisation en introduisant les nouveaux forfaits SEQ et EPI tout en abrogeant l'article 6 de l'arrêté du 4 décembre 2023.",
+      "texte": "Les nouveaux forfaits SEQ et EPI remplacent partiellement l'ancien article 6 de décembre 2023 pour les activités médicales et de réadaptation.",
       "textes": [
        "9eaaa19ad26f2cb2"
       ]
      },
      {
-      "texte": "Un nouvel arrêté du 21 décembre 2026 remplace le précédent pour définir les modèles de présentation des états de prévisions budgétaires applicables à l'exercice 2027.",
+      "texte": "La spécialité Nexviadyme est inscrite à la liste des produits facturables en sus avec une entrée en vigueur prévue au 15 février 2027.",
+      "textes": [
+       "2f1569aa5b1e0547"
+      ]
+     },
+     {
+      "texte": "Les spécialités Bespensa et Takhzryo sont désormais codifiées pour la facturation en sus de l'hospitalisation.",
+      "textes": [
+       "28c47714aee6c09d"
+      ]
+     },
+     {
+      "texte": "Un nouvel arrêté définit les modèles de présentation des états de prévisions budgétaires applicables à compter de l'exercice 2027.",
       "textes": [
        "4e268d9ddacf64a5"
       ]
      },
      {
-      "texte": "L'arrêté du 28 décembre 2026 fixe le montant global des crédits d'activité hospitalière pour 2026, soit 162 millions d'euros, répartis par région et type d'établissement.",
+      "texte": "La loi de financement 2027 rectifie l'ODNAM à 273,3 milliards d'euros et institue des exonérations fiscales pour les zones sinistrées.",
       "textes": [
-       "a22eaac5ea7a44a2"
+       "0e48ad91b984e458"
       ]
      }
     ],
@@ -72,12 +78,12 @@
      "Analyser les écarts aux seuils fixés pour les indicateurs b, d et e afin de maximiser la valorisation financière.",
      "Mettre à jour les référentiels de facturation pour intégrer les nouveaux codes SEQ, EPI et les suppléments SDR, SDT, DTP",
      "Mettre à jour les référentiels de facturation pour inclure le code UCD 3400890016223 (NEXVIADYME)",
-     "Intégrer la nouvelle spécialité dans les nomenclatures internes du logiciel de facturation"
+     "Mettre à jour les référentiels de facturation avec les nouveaux codes UCD : 3400894280538 (BESPONSA) et 3400890006644 (TAKHZYRO)"
     ],
     "modele": "qwen3.5:9b",
     "version": 2
    },
-   "empreinte": "7bd7d98de485682b",
+   "empreinte": "00742fd2fb05909e",
    "textes": [
     "28c47714aee6c09d",
     "265d9996febe75eb",
@@ -88,7 +94,7 @@
     "4e268d9ddacf64a5",
     "2f1569aa5b1e0547"
    ],
-   "en_attente": 3
+   "en_attente": 0
   },
   {
    "lundi": "2026-12-21",
@@ -553,10 +559,40 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401941",
    "date": "2026-12-31",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO"
+   ],
    "id": "28c47714aee6c09d",
    "ajoute_le": "2026-12-31",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Ajout de spécialités pharmaceutiques à la liste des produits facturables en sus de l'hospitalisation",
+    "resume": "Un arrêté du 29 décembre 2026 modifie la liste des spécialités pharmaceutiques prises en charge par l'assurance maladie en sus des prestations d'hospitalisation. Deux inscriptions sont ajoutées : Inotuzumab Ozogamicine (Bespensa) pour le traitement de la LAL à précurseurs B et Lanadelumab (Takhzryo) pour le traitement de fond de l'angioedème héréditaire. Ces produits font désormais partie des prestations facturables selon les dispositions de l'article L. 162-23-6 du code de la sécurité sociale.",
+    "points_cles": [
+     "Des nouvelles spécialités sont ajoutées à la liste des produits facturables en sus de l'hospitalisation",
+     "Inotuzumab Ozogamicine (Bespensa) : indication LAL à précurseurs B, CD22+, Phi-",
+     "Lanadelumab (Takhzryo) : indication angioedème héréditaire chez les patients de 12 ans et plus",
+     "Ces produits relèvent du champ MCO (séjours hospitaliers)",
+     "La prise en charge concerne uniquement l'indication thérapeutique spécifiée pour chaque spécialité"
+    ],
+    "champs": [
+     "MCO"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "L'ajout de codes UCD à la liste des produits facturables nécessite une mise à jour des référentiels de facturation pour assurer le bon codage et la valorisation correcte des séjours concernés.",
+    "dates": [],
+    "actions": [
+     "Mettre à jour les référentiels de facturation avec les nouveaux codes UCD : 3400894280538 (BESPONSA) et 3400890006644 (TAKHZYRO)",
+     "Intégrer les nouvelles spécialités dans les nomenclatures de facturation hospitalière"
+    ],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 12,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -567,7 +603,28 @@
    "champs": [],
    "id": "265d9996febe75eb",
    "ajoute_le": "2026-12-31",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Modification des crédits versés aux établissements de santé pour l'année 2026",
+    "resume": "Un arrêté du 29 décembre 2026 modifie le montant des crédits à verser aux établissements de santé au titre de l'article L. 162-22-3-2 du code de la sécurité sociale pour l'année 2026. Le nouveau tableau récapitule les montants alloués par région, remplaçant celui de l'arrêté du 28 décembre 2026.",
+    "points_cles": [
+     "Remplacement du tableau des crédits par région dans l'arrêté du 28 décembre 2026",
+     "Montants actualisés pour chaque région française et territoires d'outre-mer",
+     "Base légale : article L. 162-22-3-2 du code de la sécurité sociale"
+    ],
+    "champs": [],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Il s'agit d'une information concernant les dotations financières nationales qui ne nécessite pas d'action immédiate du DIM (pas de changement de nomenclature, de tarif ou de procédure de codage).",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 7,
+     "retirees": 0
+    }
+   }
   },
   {
    "source": "Journal officiel",
@@ -575,10 +632,38 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
    "date": "2026-12-31",
    "extrait": "",
-   "champs": [],
+   "champs": [
+    "MCO",
+    "SMR"
+   ],
    "id": "0e48ad91b984e458",
    "ajoute_le": "2026-12-31",
-   "synthese": null
+   "synthese": {
+    "pertinent": true,
+    "titre_court": "Loi de financement 2027 : rectification des objectifs ODNAM et exonérations fiscales",
+    "resume": "La loi n° 2026-1331 du 30 décembre 2026 rectifie les prévisions financières de la sécurité sociale pour 2026 et 2027, notamment l'objectif national de dépenses d'assurance maladie (ODNAM) à 273,3 milliards d'euros. Elle institue également des exonérations de cotisations et aides forfaitaires pour les entreprises et travailleurs situés dans des zones sinistrées par des incendies en Gironde, Landes et Var.",
+    "points_cles": [
+     "Rectification des prévisions de recettes et dépenses de la sécurité sociale pour 2026-2027",
+     "Révision de l'ODNAM à 273,3 milliards d'euros pour 2026",
+     "Exonération de cotisations et aides forfaitaires liées aux incendies dans le sud-ouest",
+     "Création de taxes additionnelles pour compenser les pertes de recettes"
+    ],
+    "champs": [
+     "MCO",
+     "SMR"
+    ],
+    "theme": "Financement et tarifs",
+    "importance": "moyenne",
+    "justification": "Ces dispositions modifient le cadre financier global (ODNAM) et concernent des exonérations fiscales spécifiques, sans impact direct sur les règles de codage ou de facturation hospitalière.",
+    "dates": [],
+    "actions": [],
+    "modele": "qwen3.5:9b",
+    "version": 2,
+    "relecture": {
+     "controlees": 9,
+     "retirees": 1
+    }
+   }
   },
   {
    "source": "Journal officiel",
