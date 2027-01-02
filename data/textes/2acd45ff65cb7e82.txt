@@ -1,0 +1,159 @@
+Validation : décembre 2026 Documents : 1 Télécharger l'avis Ajouter à ma selection Partager Partager sur Partager sur Facebook - facebook.com - Nouvelle fenêtre Partager sur Tweeter - Partager sur Twitter - twitter.com - Nouvelle fenêtre Partager sur LinkedIn - linkedin.com - Nouvelle fenêtre Impression Avis n°2026.0069/AC/SEAP du 3 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs, et anti-infectieux Avis et décisions de la HAS - 
+
+
+
+	
+		Mis en ligne le 
+	
+		
+		
+			08 déc. 2026 Le document ci-dessous est l'avis du collège de la Haute Autorité de santé relatif à l'inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs, et anti-infectieux . Documents Avis n°2026.0069/AC/SEAP du 3 décembre 2026 du collège de la HAS relatif à l’inscription sur la liste des actes et prestations mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements des immunomodulateurs, immunosuppresseurs, et anti-infectieux Voir aussi Evaluation des technologies de santé 08/12/2026 Séquençage haut débit ciblé des panels de gènes en pharmacogénétique des traitements immunomodulateurs, immunos... Avis et décisions de la HAS 08/12/2026 Décision n°2026.0235/DC/SEAP du 3 décembre 2026 du collège de la HAS portant adoption du rapport d’évaluation t... Toutes nos publications sur Anémie et hémoglobinopathies Biologie Déficits immunitaires Douleur - Inflammation Enfants - Adolescents Foie Insuffisance cardiaque Maladies auto-immunes Maladies digestives - divers Maladies immunitaires - divers Maladies système nerveux - divers Maladies urologiques - divers Œsophage, estomac, intestin Parasites et mycoses Peau et tissu conjonctif Rein Techniques et procédures de diagnostic - divers Traitement médicamenteux
+
+Document joint :
+5 avenue du Stade de France - F 93218 Saint-Denis La Plaine CEDEX - Tél. : +33(0) 1 55 93 70 00
+www.has-sante.fr  -  N° SIRET : 110 000 445 00020 - code APE : 8411 Z
+Avis n°2026.0069/AC/SEAP du 3 décembre 2026 du collège de la Haute 
+Autorité de santé relatif à l’inscription sur la liste des actes et prestations 
+mentionnée à l’article L. 162-1-7 du code de la sécurité sociale, de l’acte du 
+séquençage haut débit ciblé des panels de gènes en pharmacogénétique 
+des traitements des immunomodulateurs, immunosuppresseurs, et anti-
+infectieux
+Le collège de la Haute Autorité de santé ayant valablement délibéré en sa séance du 3 décembre 2026,
+Vu le code de la sécurité sociale, notamment son article L. 162-1-7 ;
+Vu la liste des actes et prestations adoptée par la décision de l’Union nationale des caisses d’assurance maladie 
+du 11 mars 2005, modifiée ;
+Vu la liste des actes et prestations pour la partie relative aux actes de biologie médicale, telle qu'elle a été définie 
+par la décision de l’Union nationale des caisses d’assurance maladie du 4 mai 2006, modifiée ; 
+Vu la saisine pluriannuelle de la Direction générale de l’offre de soins (DGOS) du 27 octobre 2021 ; 
+Vu  le  rapport  d’évaluation  technologique  intitulé  « Séquençage  haut  débit  ciblé  des  panels  de  gènes  en 
+pharmacogénétique des traitements immunomodulateurs, immunosuppresseurs, et anti-infectieux » adopté par la 
+décision n°2026.0235/DC/SEAP du 3 décembre 2026 du collège de la Haute Autorité de santé ;
+ADOPTE L’AVIS SUIVANT :
+Considérant l’ensemble des éléments recueillis et analysés dans le rapport d’évaluation technologique susvisé, 
+notamment :
+– les conclusions de l’analyse critique de la littérature synthétique ;
+– les avis favorables de la Commission de la transparence de la Haute Autorité de santé ou, selon les données 
+figurant dans les résumés de caractéristiques de produits des médicaments concernés ;
+– le niveau de preuve élevé des variants génétiques constitutionnels selon les classifications CPIC ou ClinPGx ;
+– la position des experts consultés ainsi que les points de vue des organismes professionnels, des associations 
+de patients et d’usagers, des syndicats des industriels et l’avis de l’Agence de la biomédecine ;
+la Haute Autorité de santé donne un avis favorable à l’inscription sur la liste des actes et prestations, mentionnée à 
+l’article L. 162-1-7 du code de la sécurité sociale, de l’acte de séquençage haut débit ciblé d’un gène ou d’un panel 
+de  gènes  à  visée  pharmacogénétique  réalisé  chez  des  patients  devant  recevoir  les  traitements 
+immunomodulateurs,  immunosuppresseurs  ou  anti-infectieux  suivants :  l’azathioprine,  le  tacrolimus  et  le 
+voriconazole, dans les situations suivantes :
+1. Dans le cadre d’un traitement avec azathioprine : 
+L’analyse  pharmacogénétique  permet  d’identifier  les  variants  génétiques  constitutionnels  associés, 
+susceptibles  d’altérer  le  métabolisme  de  l’azathioprine  et  d’accroître  le  risque  de  toxicité,  notamment 
+hématologique.
+Les  gènes  TPMT et  NUDT15 sont  ceux  pour  lequel  une  association  pharmacogénétique  forte  avec 
+l’azathioprine est établie. Les principaux variants à rechercher sont les allèles TPMT : *2 (rs1800462), *3A 
+(rs1800460), *3B (rs1142345), *3C (rs1800584) ainsi que les principaux allèles fonctionnels de NUDT15 : *3 
+(rs116855232),  *6  (rs746071566)  et  *9  (rs746071566).  Leur  analyse  est  réalisée  à  partir  de  l’ADN 
+constitutionnel du patient.
+Avant l’initiation d’un traitement par azathioprine, le génotypage de TPMT et de NUDT15 est obligatoire chez 
+l’enfant et l’adulte y compris les femmes en âge de procréer atteintes de maladies systémiques, notamment 
+Page 2 / 4
+dans le contexte des maladies inflammatoires chroniques de l’intestin (MICI) et dans les populations asiatiques 
+où les variants de NUDT15 sont plus fréquents. Ce génotypage permet d’identifier les patients présentant un 
+risque accru de toxicité hématologique sévère et de permettre, le cas échéant, une adaptation de la stratégie 
+thérapeutique et de la posologie [service attendu (SA) suffisant et amélioration du service attendu de niveau 
+(ASA) de niveau III].
+Après initiation du traitement, un suivi thérapeutique pharmacologique (STP) fondé sur le dosage des 
+métabolites de l’azathioprine, en particulier les nucléotides de 6-thioguanine (6-TGN) et les nucléotides de 6-
+méthylmercaptopurine (6-MMP), est préconisé afin de guider les adaptations posologiques, chez les patients 
+porteurs de variants des gènes TPMT ou NUDT15 [SA suffisant et ASA de niveau III].
+Le génotypage pharmacogénétique est également recommandé dans le cadre du bilan pré-greffe, notamment 
+avant une allogreffe de cellules souches hématopoïétiques, une greffe de la moelle, ou une transplantation 
+hépatique [SA suffisant et ASA de niveau III].
+2. Dans le cadre d’un traitement avec le tacrolimus : [SA suffisant et ASA de niveau III].
+L’analyse pharmacogénétique permet d’identifier les variants génétiques constitutionnels susceptibles de 
+modifier  le  métabolisme  du  tacrolimus  et,  par  conséquent,  l’exposition  au  médicament  et  les  besoins 
+posologiques.
+Le gène CYP3A5 est celui  pour lequel une association forte avec tacrolimus  est établie.  Les principaux 
+variants à rechercher sont les allèles *3 (rs776746), *6 (rs1026472), *7 (rs41303343), analysés à partir de 
+l’ADN constitutionnel du patient.
+Avant initiation d’un traitement par tacrolimus, chez la population adulte et pédiatrique transplantés ou en 
+attente de transplantation, le génotypage de CYP3A5 peut être réalisé dans le cadre du bilan pré-greffe ou au 
+moment de la greffe, afin de contribuer à la détermination de la posologie initiale du tacrolimus et à l’atteinte 
+plus rapide de l’exposition thérapeutique cible [SA suffisant et ASA de niveau III].
+Après initiation du traitement, le STP, fondé sur la mesure des concentrations résiduelles dans le sang total, 
+corrélées à l’aire sous la courbe (ASC), est obligatoire pour toute adaptation posologique [SA suffisant et ASA 
+de niveau III].
+En complément de ce suivi, le génotypage de CYP3A5 peut être envisagé après transplantation, de manière 
+optionnelle [SA suffisant et ASA de niveau III], notamment pour :
+– expliquer  un  besoin  inhabituel  d’augmentation  posologique  du  tacrolimus,  pouvant  évoquer  un 
+métabolisme rapide ;
+– explorer une suspicion de métabolisme lent du tacrolimus, voire d’autres immunosuppresseurs, après 
+exclusion  des  autres  facteurs  susceptibles  d’altérer  l’exposition  au  médicament,  notamment  une 
+interaction médicamenteuse liée à la prise d’inhibiteurs enzymatiques ou un trouble de l’absorption. 
+3. Dans le cadre d’un traitement par voriconazole : 
+En l’état actuel des connaissances, chez les patients adultes et pédiatriques traités par voriconazole, le 
+recours systématique au génotypage du gène CYP2C19 avant l’initiation du médicament n’est pas justifié [SA 
+insuffisant].
+En effet, bien qu’une association pharmacogénétique forte soit établie entre les variants du CYP2C19 et la 
+pharmacocinétique du voriconazole, les données analysées ne permettent pas, à ce jour, d’établir l’utilité 
+clinique d’un génotypage systématique pour guider la prise en charge thérapeutique.
+En revanche, un génotypage du CYP2C19 peut être envisagé de manière optionnelle, au cas par cas, après 
+initiation du traitement [SA suffisant et ASA de niveau III], notamment pour :
+– rechercher une cause génétique en présence de concentrations de voriconazole anormalement basses 
+ou élevées, situées en dehors de la zone thérapeutique ;
+– aider à interpréter des difficultés d’adaptation thérapeutique, après exclusion des principales causes non 
+génétiques susceptibles d’influencer l’exposition au voriconazole, notamment l’inflammation, l’insuffisance 
+hépatique et les interactions médicamenteuses.
+Page 3 / 4
+Les principaux  variants  à rechercher sont  les  allèles  CYP2C19*2  (rs4244285),  *3  (rs4986893) et  *17 
+(rs12248560), analysés à partir de l’ADN constitutionnel du patient.
+Le STP, fondé sur la mesure de la concentration résiduelle à l’état d’équilibre, constitue l’approche de première 
+intention et est obligatoire pour guider toute adaptation posologique [SA suffisant et ASA de niveau III].
+En cas de concentrations anormalement basses ou élevées, en dehors de la zone thérapeutique, le résultat 
+du génotypage, lorsqu’il est disponible, peut contribuer à orienter la conduite thérapeutique. Il est proposé :
+– chez les métaboliseurs ultrarapides ou lents (environ 7 % des patients), d’envisager le recours à un 
+antifongique alternatif ;
+– chez les métaboliseurs rapides, de privilégier une adaptation posologique du voriconazole, associée à un 
+suivi thérapeutique pharmacologique.
+Toutefois, le recours à une alternative thérapeutique doit prendre en compte l’ensemble des données cliniques 
+et biologiques disponibles, notamment les concentrations plasmatiques du voriconazole, la réponse aux 
+adaptations posologiques et les facteurs susceptibles de modifier le phénotype métabolique au cours du 
+traitement.
+La Haute Autorité de santé précise que les gènes analysés comprennent :
+– des séquences codantes (CDS) et/ou des régions ciblées (« hot spots ») comportant des variants d’intérêt 
+connus ; 
+– les jonctions exons codants - introns, et ;
+– si nécessaire, les régions non codantes comprenant des variants pathogènes connus.
+En l’absence de preuves formelles dans la littérature analysée, attestant de la supériorité du séquençage haut 
+débit en termes de rendement diagnostique par rapport aux techniques ciblées de discrimination allélique (telles 
+que la PCR ou le séquençage Sanger), la HAS recommande, selon les conditions définies ci-dessus, l’analyse 
+des gènes ou des panels de gènes pour lesquels une association forte avec les médicaments concernés est 
+établie et laisse aux laboratoires le choix de la technique la mieux adaptée à leur organisation.
+Concernant les conditions de réalisation, la HAS rappelle le cadre juridique1 applicable aux analyses de variants 
+génétiques constitutionnels et eu égard au contexte clinique particulier de la pharmacogénétique, préconise que : 
+– les analyses soient réalisées dans le respect du cadre juridique en vigueur, par des laboratoires autorisés et 
+des praticiens agréés ;
+– les analyses soient réalisées dans des laboratoires disposant des compétences techniques et biologiques 
+requises ainsi que d’une expertise en pharmacogénétique ;
+– la prescription et l’interprétation des résultats s’inscrivent dans un cadre pluridisciplinaire, reposant sur une 
+coordination  étroite  entre  les  prescripteurs  disposant  de  compétences  en  pharmacogénétique  et  les 
+laboratoires réalisant les analyses. L’expertise du RNPGx peut être sollicitée, le cas échéant ;
+– les résultats de l’analyse soient rendus dans un délai compatible avec leur prise en compte dans la décision 
+thérapeutique, afin de ne pas retarder la prise en charge du patient et de permettre, le cas échéant, le choix 
+du traitement et l’adaptation de sa posologie.
+Remarques complémentaires
+La Haute Autorité de santé précise que la composition des panels de gènes par la technique du séquençage haut 
+débit ciblé pourra être amenée à évoluer en fonction d’évaluations favorables à de nouvelles altérations géniques. 
+Ces nouvelles évaluations seront menées de manière dynamique en réponse à l’évolution des connaissances 
+scientifiques (identification de nouvelles données probantes et/ou publication de nouveaux avis de la Commission 
+de  la  transparence  de  la  Haute  Autorité  de  santé  et/ou  modification  des  données  dans  les  résumés  de 
+caractéristiques de produits des médicaments concernés le cas échéant). Les modalités de cette actualisation 
+seront détaillées dans un document dédié établi par la Haute Autorité de santé.
+1 Elles sont encadrées en particulier par i) la loi n°2021-1017 du 2 août 2021 relative à la bioéthique (lien), ii) les agences régionales de santé 
+qui délivrent les autorisations d’activité aux laboratoires de biologie médicale pour réaliser des examens de génétique à des fins médicales en 
+application de l’article L. 1131-2-1 du code de la santé (lien) et iii) l’Agence de la biomédecine (ABM) qui définit les règles de bonnes pratiques 
+en génétique constitutionnelle à des fins médicales et délivre les agréments aux professionnels de santé pour les activités de génétique (lien).
+Page 4 / 4
+Le présent avis sera publié au Bulletin officiel de la Haute Autorité de santé.
+Fait le 3 décembre 2026.
+Pour le collège :
+La présidente de séance, 
+PR  ANNE-CLAUDE CREMIEUX
+Signé
